@@ -1,0 +1,1394 @@
+tren_id,numar,rang,eticheta,operator,de_la_id,de_la,plecare,pana_la_id,pana_la,sosire,zile_peste_miezul_noptii,durata_min,km,viteza_medie_kmh,opriri,sursa_pagini,titlu_tabel
+1934-00001,201,P,pers,,cfr:10017,București Nord Gr.A,00:05,cfr:20658,Sibiu,12:05,0,720,402.4,33.5,67,40/tab.1 49/tab.8 50/tab.8,București Nord-Timișoara-Jimbolia
+1934-00002,103,P,pers,,cfr:10017,București Nord Gr.A,06:40,cfr:10770,Craiova,14:14,0,454,253.7,33.5,41,40/tab.1,București Nord-Timișoara-Jimbolia
+1934-00003,101,P,pers,,cfr:10017,București Nord Gr.A,07:35,cfr:13667,Curtea de Argeș,11:28,0,233,150.5,38.7,18,40/tab.1 47/tab.4,București Nord-Timișoara-Jimbolia
+1934-00004,1,R,rap,,cfr:10017,București Nord Gr.A,08:00,cfr:12039,Jimbolia,19:24,0,684,659.0,57.8,33,40/tab.1 41/tab.1 42/tab.1,București Nord-Timișoara-Jimbolia
+1934-00005,11,A,accl,,cfr:10017,București Nord Gr.A,13:10,cfr:11877,Timișoara Est,23:50,0,640,609.5,57.1,33,40/tab.1 41/tab.1 42/tab.1,București Nord-Timișoara-Jimbolia
+1934-00006,105,P,pers,,cfr:10017,București Nord Gr.A,14:25,cfr:10770,Craiova,21:55,0,450,253.5,33.8,41,40/tab.1,București Nord-Timișoara-Jimbolia
+1934-00007,121,P,pers,,cfr:10017,București Nord Gr.A,14:50,cfr:13332,Pietroșița Hm.,17:57,0,187,125.3,40.2,14,40/tab.1 47/tab.2,București Nord-Timișoara-Jimbolia
+1934-00008,107,P,pers,,cfr:10017,București Nord Gr.A,18:30,cfr:13514,Câmpulung,23:37,0,307,158.6,31.0,26,40/tab.1 47/tab.3,București Nord-Timișoara-Jimbolia
+1934-00009,127,P,pers,,cfr:12596,Golești,22:02,cfr:13667,Curtea de Argeș,23:15,0,73,46.9,38.6,7,40/tab.1 47/tab.4,București Nord-Timișoara-Jimbolia
+1934-00010,15,A,accl,,cfr:10017,București Nord Gr.A,19:20,cfr:11877,Timișoara Est,07:40,1,740,603.5,48.9,37,40/tab.1 41/tab.1 42/tab.1,București Nord-Timișoara-Jimbolia
+1934-00011,109,P,pers,,cfr:10017,București Nord Gr.A,22:00,cfr:11140,Drobeta Tr. Severin,08:47,1,647,373.0,34.6,56,40/tab.1 41/tab.1,București Nord-Timișoara-Jimbolia
+1934-00012,25,A,accl,,cfr:10017,București Nord Gr.A,23:00,cfr:20658,Sibiu,09:41,1,641,417.5,39.1,30,40/tab.1 49/tab.8 50/tab.8,București Nord-Timișoara-Jimbolia
+1934-00013,129,P,pers,,cfr:10902,Filiași,05:12,cfr:11140,Drobeta Tr. Severin,07:10,0,118,81.1,41.2,10,41/tab.1,
+1934-00014,103a,P,pers,,cfr:10770,Craiova,18:55,cfr:11140,Drobeta Tr. Severin,22:00,0,185,119.5,38.8,16,41/tab.1,
+1934-00015,111,P,pers,,cfr:11140,Drobeta Tr. Severin,01:00,cfr:11528,Caransebeș haltă h.,04:40,0,220,113.0,30.8,20,41/tab.1,
+1934-00016,113,P,pers,,cfr:11554,Caransebeș,05:00,cfr:11877,Timișoara Est,07:18,0,138,102.2,44.4,21,41/tab.1 42/tab.1,
+1934-00017,109a,P,pers,,cfr:11140,Drobeta Tr. Severin,12:25,cfr:11877,Timișoara Est,18:10,0,345,215.5,37.5,41,41/tab.1 42/tab.1,
+1934-00018,115,P,pers,,cfr:11554,Caransebeș,10:20,cfr:11877,Timișoara Est,12:41,0,141,102.2,43.5,21,41/tab.1 42/tab.1,
+1934-00019,1137,P,mixt,,cfr:11877,Timișoara Est,01:17,cfr:12039,Jimbolia,02:26,0,69,51.7,45.0,2,42/tab.1,
+1934-00020,155,P,pers,,cfr:11877,Timișoara Est,08:00,cfr:12039,Jimbolia,08:48,0,48,45.0,56.3,6,42/tab.1,
+1934-00021,1139,P,mixt,,cfr:11877,Timișoara Est,13:30,cfr:12039,Jimbolia,14:50,0,80,45.0,33.8,8,42/tab.1,
+1934-00022,157,P,pers,,cfr:11877,Timișoara Est,19:15,cfr:12039,Jimbolia,20:20,0,65,45.0,41.6,8,42/tab.1,
+1934-00023,110a,P,pers,,cfr:11877,Timișoara Est,13:21,cfr:11140,Drobeta Tr. Severin,19:33,0,372,215.7,34.8,41,43/tab.1 44/tab.1,Jimbolia-Timișoara-București Nord
+1934-00024,1140,P,mixt,,cfr:12039,Jimbolia,15:30,cfr:15914,Timișoara Sud,17:01,0,91,39.9,26.3,8,43/tab.1,Jimbolia-Timișoara-București Nord
+1934-00025,156,P,pers,,cfr:12039,Jimbolia,21:06,cfr:15914,Timișoara Sud,21:42,0,36,42.5,70.9,5,43/tab.1,Jimbolia-Timișoara-București Nord
+1934-00026,116,P,pers,,cfr:11877,Timișoara Est,18:25,cfr:11554,Caransebeș,21:05,0,160,101.8,38.2,20,43/tab.1 44/tab.1,Jimbolia-Timișoara-București Nord
+1934-00027,16,A,accl,,cfr:11877,Timișoara Est,21:53,cfr:10017,București Nord Gr.A,10:00,1,727,613.6,50.6,39,43/tab.1 44/tab.1 45/tab.1,Jimbolia-Timișoara-București Nord
+1934-00028,114,P,pers,,cfr:11877,Timișoara Est,05:05,cfr:11554,Caransebeș,07:42,0,157,101.8,38.9,21,43/tab.1 44/tab.1,Jimbolia-Timișoara-București Nord
+1934-00029,1138,P,mixt,,cfr:12039,Jimbolia,05:00,cfr:15914,Timișoara Sud,06:25,0,85,39.9,28.2,8,43/tab.1,Jimbolia-Timișoara-București Nord
+1934-00030,12,A,accl,,cfr:11877,Timișoara Est,07:55,cfr:11695,Lugoj,08:53,0,58,60.9,63.0,3,43/tab.1,Jimbolia-Timișoara-București Nord
+1934-00031,158,P,pers,,cfr:12039,Jimbolia,09:00,cfr:15914,Timișoara Sud,09:50,0,50,39.9,47.9,6,43/tab.1,Jimbolia-Timișoara-București Nord
+1934-00032,2,R,rap,,cfr:12039,Jimbolia,11:49,cfr:10017,București Nord Gr.A,23:25,0,696,670.4,57.8,32,43/tab.1 44/tab.1 45/tab.1,Jimbolia-Timișoara-București Nord
+1934-00033,110,P,pers,,cfr:11140,Drobeta Tr. Severin,20:50,cfr:10017,București Nord Gr.A,07:30,1,640,373.6,35.0,56,44/tab.1 45/tab.1,
+1934-00034,112,P,pers,,cfr:11554,Caransebeș,02:10,cfr:11140,Drobeta Tr. Severin,05:36,0,206,113.8,33.2,20,44/tab.1,
+1934-00035,104a,P,pers,,cfr:11140,Drobeta Tr. Severin,05:50,cfr:10770,Craiova,08:42,0,172,116.1,40.5,16,44/tab.1,
+1934-00036,12,A,accl,,cfr:11695,Lugoj,08:55,cfr:10770,Craiova,14:21,0,326,287.6,52.9,16,44/tab.1,
+1934-00037,130,P,pers,,cfr:11140,Drobeta Tr. Severin,16:15,cfr:10902,Filiași,18:05,0,110,78.0,42.5,10,44/tab.1,
+1934-00038,106,P,pers,,cfr:10770,Craiova,09:30,cfr:10017,București Nord Gr.A,17:15,0,465,257.0,33.2,41,45/tab.1,
+1934-00039,12,A,accl,,cfr:10770,Craiova,14:31,cfr:10017,București Nord Gr.A,19:00,0,269,269.9,60.2,16,45/tab.1,
+1934-00040,104,P,pers,,cfr:10770,Craiova,13:50,cfr:10017,București Nord Gr.A,21:40,0,470,257.0,32.8,41,45/tab.1,
+1934-00041,117,P,pers,,cfr:12431,Titu,08:15,cfr:13332,Pietroșița Hm.,10:20,0,125,67.2,32.2,13,47/tab.2,Titu-Pietroșița
+1934-00042,119,P,pers,,cfr:12431,Titu,20:26,cfr:13332,Pietroșița Hm.,22:30,0,124,67.2,32.5,13,47/tab.2,Titu-Pietroșița
+1934-00043,120,P,pers,,cfr:13332,Pietroșița Hm.,06:00,cfr:12431,Titu,07:50,0,110,66.8,36.4,13,47/tab.2,Titu-Pietroșița
+1934-00044,122,P,pers,,cfr:13332,Pietroșița Hm.,12:01,cfr:10017,București Nord Gr.A,15:10,0,189,117.0,37.2,20,47/tab.2 45/tab.1,Titu-Pietroșița
+1934-00045,118,P,pers,,cfr:13332,Pietroșița Hm.,18:15,cfr:12431,Titu,20:05,0,110,66.8,36.4,13,47/tab.2,Titu-Pietroșița
+1934-00046,123,P,pers,,cfr:12596,Golești,10:15,cfr:13514,Câmpulung,11:48,0,93,55.1,35.6,10,47/tab.3,Golești-Câmpulung
+1934-00047,125,P,pers,,cfr:12596,Golești,17:40,cfr:13514,Câmpulung,19:15,0,95,55.1,34.8,10,47/tab.3,Golești-Câmpulung
+1934-00048,108,P,pers,,cfr:13514,Câmpulung,05:25,cfr:10017,București Nord Gr.A,09:30,0,245,160.8,39.4,26,47/tab.3 45/tab.1,Golești-Câmpulung
+1934-00049,124,P,pers,,cfr:13514,Câmpulung,13:00,cfr:12596,Golești,14:12,0,72,56.3,46.9,10,47/tab.3,Golești-Câmpulung
+1934-00050,126,P,pers,,cfr:13514,Câmpulung,18:50,cfr:12596,Golești,20:06,0,76,56.3,44.5,10,47/tab.3,Golești-Câmpulung
+1934-00051,M 113,P,auto pers.,,cfr:12613,Pitești,07:20,cfr:13667,Curtea de Argeș,08:22,0,62,38.0,36.8,6,47/tab.4,Golești-Curtea de Argeș
+1934-00052,M 115,P,auto pers.,,cfr:12613,Pitești,15:05,cfr:13667,Curtea de Argeș,16:06,0,61,38.0,37.4,6,47/tab.4,Golești-Curtea de Argeș
+1934-00053,M 117,P,auto pers.,,cfr:12613,Pitești,17:45,cfr:13667,Curtea de Argeș,18:47,0,62,38.0,36.8,6,47/tab.4,Golești-Curtea de Argeș
+1934-00054,128,P,pers,,cfr:13667,Curtea de Argeș,05:30,cfr:12596,Golești,06:34,0,64,48.6,45.5,7,47/tab.4,Golești-Curtea de Argeș
+1934-00055,M 114,P,auto pers.,,cfr:13667,Curtea de Argeș,08:42,cfr:12613,Pitești,09:30,0,48,41.6,52.0,6,47/tab.4,Golești-Curtea de Argeș
+1934-00056,M 116,P,auto pers.,,cfr:13667,Curtea de Argeș,16:25,cfr:12613,Pitești,17:13,0,48,41.6,52.0,6,47/tab.4,Golești-Curtea de Argeș
+1934-00057,102,P,pers,,cfr:13667,Curtea de Argeș,19:05,cfr:10017,București Nord Gr.A,22:47,0,222,153.7,41.5,18,47/tab.4 45/tab.1,Golești-Curtea de Argeș
+1934-00058,M 118,P,auto pers.,,cfr:13667,Curtea de Argeș,20:30,cfr:12613,Pitești,21:18,0,48,41.6,52.0,6,47/tab.4,Golești-Curtea de Argeș
+1934-00059,131,P,pers,,cfr:12728,Costești,04:10,cfr:14427,Turnu Măgurele,07:19,0,189,130.8,41.5,13,48/tab.5,Costești-Roșiori-T. Măgurele
+1934-00060,133,P,pers,,cfr:12728,Costești,10:57,cfr:14427,Turnu Măgurele,14:07,0,190,132.9,42.0,11,48/tab.5,Costești-Roșiori-T. Măgurele
+1934-00061,135,P,pers,,cfr:12728,Costești,18:30,cfr:14427,Turnu Măgurele,21:30,0,180,130.8,43.6,13,48/tab.5,Costești-Roșiori-T. Măgurele
+1934-00062,136,P,pers,,cfr:14427,Turnu Măgurele,21:30,cfr:12728,Costești,01:35,1,245,117.4,28.8,14,48/tab.5,Costești-Roșiori-T. Măgurele
+1934-00063,132,P,pers,,cfr:14427,Turnu Măgurele,03:40,cfr:12728,Costești,07:20,0,220,117.4,32.0,14,48/tab.5,Costești-Roșiori-T. Măgurele
+1934-00064,134,P,pers,,cfr:14427,Turnu Măgurele,13:10,cfr:12728,Costești,16:50,0,220,117.4,32.0,14,48/tab.5,Costești-Roșiori-T. Măgurele
+1934-00065,137,P,pers,,cfr:14312,Roșiori Hm.,06:02,cfr:14623,Zimnicea,07:47,0,105,75.4,43.1,10,48/tab.6,Roșiori-Zimnicea
+1934-00066,197,P,pers,,cfr:14312,Roșiori Hm.,20:15,cfr:14623,Zimnicea,22:01,0,106,75.4,42.7,10,48/tab.6,Roșiori-Zimnicea
+1934-00067,139,P,pers,,cfr:14312,Roșiori Hm.,23:47,cfr:14623,Zimnicea,01:20,1,93,75.4,48.6,10,48/tab.6,Roșiori-Zimnicea
+1934-00068,138,P,pers,,cfr:14623,Zimnicea,03:35,cfr:14312,Roșiori Hm.,05:20,0,105,72.6,41.5,10,48/tab.6,Roșiori-Zimnicea
+1934-00069,140,P,pers,,cfr:14623,Zimnicea,18:10,cfr:14312,Roșiori Hm.,19:55,0,105,72.6,41.5,10,48/tab.6,Roșiori-Zimnicea
+1934-00070,198,P,pers,,cfr:14623,Zimnicea,21:34,cfr:14312,Roșiori Hm.,23:20,0,106,72.6,41.1,10,48/tab.6,Roșiori-Zimnicea
+1934-00071,143,P,pers,,cfr:12948,Piatra Olt,00:05,cfr:10574,Caracal,01:05,0,60,36.2,36.2,5,49/tab.7,Piatra Olt-Corabia
+1934-00072,141,P,pers,,cfr:12948,Piatra Olt,06:25,cfr:14855,Corabia,08:55,0,150,75.8,30.3,11,49/tab.7,Piatra Olt-Corabia
+1934-00073,1163,P,mixt,,cfr:12948,Piatra Olt,11:50,cfr:14855,Corabia,15:10,0,200,77.2,23.2,10,49/tab.7,Piatra Olt-Corabia
+1934-00074,1165,P,mixt,,cfr:12948,Piatra Olt,17:00,cfr:14855,Corabia,20:20,0,200,77.2,23.2,10,49/tab.7,Piatra Olt-Corabia
+1934-00075,144,P,pers,,cfr:10574,Caracal,04:35,cfr:12948,Piatra Olt,05:35,0,60,32.0,32.0,5,49/tab.7,Piatra Olt-Corabia
+1934-00076,1164,P,mixt,,cfr:14855,Corabia,06:00,cfr:12948,Piatra Olt,10:15,0,255,76.3,18.0,10,49/tab.7,Piatra Olt-Corabia
+1934-00077,1166,P,mixt,,cfr:14855,Corabia,10:55,cfr:12948,Piatra Olt,14:30,0,215,76.3,21.3,10,49/tab.7,Piatra Olt-Corabia
+1934-00078,142,P,pers,,cfr:14855,Corabia,20:50,cfr:12948,Piatra Olt,23:20,0,150,76.3,30.5,11,49/tab.7,Piatra Olt-Corabia
+1934-00079,229,P,pers,,cfr:12948,Piatra Olt,11:40,cfr:20658,Sibiu,16:30,0,290,198.7,41.1,17,49/tab.8 50/tab.8,Piatra Olt-Sibiu
+1934-00080,203,P,pers,,cfr:12948,Piatra Olt,17:03,cfr:20658,Sibiu,23:00,0,357,194.3,32.7,33,49/tab.8 50/tab.8,Piatra Olt-Sibiu
+1934-00081,199,P,pers,,cfr:12948,Piatra Olt,20:46,cfr:22436,Râmnicu Vâlcea,23:10,0,144,93.2,38.8,15,49/tab.8,Piatra Olt-Sibiu
+1934-00082,200,P,pers,,cfr:22436,Râmnicu Vâlcea,08:08,cfr:12948,Piatra Olt,10:33,0,145,87.3,36.1,15,49/tab.8,Piatra Olt-Sibiu
+1934-00083,26,A,accl,,cfr:20658,Sibiu,20:00,cfr:10017,București Nord Gr.A,06:15,1,615,400.9,39.1,31,50/tab.8 49/tab.8 45/tab.1,
+1934-00084,204,P,pers,,cfr:20658,Sibiu,08:55,cfr:12948,Piatra Olt,14:50,0,355,186.5,31.5,33,50/tab.8 49/tab.8,
+1934-00085,230,P,pers,,cfr:20658,Sibiu,14:58,cfr:12948,Piatra Olt,19:40,0,282,189.3,40.3,16,50/tab.8 49/tab.8,
+1934-00086,202,P,pers,,cfr:20658,Sibiu,17:45,cfr:10017,București Nord Gr.A,06:00,1,735,398.3,32.5,67,50/tab.8 49/tab.8 45/tab.1,
+1934-00087,2114/2109,P,mixt,,cfr:22436,Râmnicu Vâlcea,06:15,loc:4096,Ocnița,07:10,0,55,13.1,14.3,4,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00088,2101,P,mixt,,cfr:22400,Râureni,08:40,loc:4096,Ocnița,09:05,0,25,6.0,14.4,3,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00089,2116/2111,P,mixt,,cfr:22436,Râmnicu Vâlcea,14:00,loc:4096,Ocnița,14:45,0,45,13.1,17.5,4,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00090,2103,P,mixt,,cfr:22400,Râureni,19:30,loc:4096,Ocnița,19:55,0,25,6.0,14.4,3,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00091,2105,P,mixt,,cfr:22400,Râureni,21:40,loc:4096,Ocnița,22:05,0,25,6.0,14.4,3,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00092,2102,P,mixt,,loc:4096,Ocnița,07:55,cfr:22400,Râureni,08:15,0,20,9.0,26.9,3,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00093,2110/2113,P,mixt,,loc:4096,Ocnița,11:45,cfr:22436,Râmnicu Vâlcea,12:25,0,40,14.0,21.0,4,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00094,2104,P,mixt,,loc:4096,Ocnița,17:20,cfr:22400,Râureni,17:40,0,20,9.0,26.9,3,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00095,2106,P,mixt,,loc:4096,Ocnița,20:55,cfr:22400,Râureni,21:15,0,20,9.0,26.9,3,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00096,2112/2115,P,mixt,,loc:4096,Ocnița,22:30,cfr:22436,Râmnicu Vâlcea,23:30,0,60,14.0,14.0,4,50/tab.9,R. Vâlcii-Râureni-Ocnița
+1934-00097,2128/2125,P,mixt,,cfr:20658,Sibiu,08:14,osm:n4540973876,Cisnădie,08:51,0,37,11.7,19.0,3,51/tab.10,Sibiu-Cisnădie
+1934-00098,2126/2127,P,mixt,,osm:n4540973876,Cisnădie,11:58,cfr:20658,Sibiu,12:31,0,33,12.5,22.7,3,51/tab.10,Sibiu-Cisnădie
+1934-00099,145,P,pers,,cfr:10770,Craiova,06:00,cfr:15172,Calafat,08:15,0,135,108.1,48.0,12,51/tab.11,Craiova-Calafat
+1934-00100,147,P,pers,,cfr:10770,Craiova,12:40,cfr:15172,Calafat,14:55,0,135,108.1,48.0,12,51/tab.11,Craiova-Calafat
+1934-00101,149,P,pers,,cfr:10770,Craiova,19:05,cfr:15172,Calafat,21:20,0,135,108.1,48.0,12,51/tab.11,Craiova-Calafat
+1934-00102,146,P,pers,,cfr:15172,Calafat,05:20,cfr:10770,Craiova,07:45,0,145,106.0,43.9,12,51/tab.11,Craiova-Calafat
+1934-00103,148,P,pers,,cfr:15172,Calafat,10:45,cfr:10770,Craiova,13:15,0,150,106.0,42.4,12,51/tab.11,Craiova-Calafat
+1934-00104,150,P,pers,,cfr:15172,Calafat,16:20,cfr:10770,Craiova,18:45,0,145,106.0,43.9,12,51/tab.11,Craiova-Calafat
+1934-00105,M 119,P,pers,,cfr:10902,Filiași,02:00,cfr:23428,Târgu Jiu,03:58,0,118,71.6,36.4,9,51/tab.12,Filiași-Bumbești
+1934-00106,M 121,P,pers,,cfr:10902,Filiași,05:05,cfr:23428,Târgu Jiu,07:02,0,117,71.6,36.7,9,51/tab.12,Filiași-Bumbești
+1934-00107,151,P,pers,,cfr:10902,Filiași,08:05,cfr:23428,Târgu Jiu,10:10,0,125,71.6,34.4,9,51/tab.12,Filiași-Bumbești
+1934-00108,M 123,P,pers,,cfr:10902,Filiași,13:55,cfr:23428,Târgu Jiu,15:48,0,113,71.6,38.0,9,51/tab.12,Filiași-Bumbești
+1934-00109,M 125,P,pers,,cfr:10902,Filiași,20:10,cfr:23428,Târgu Jiu,22:02,0,112,71.6,38.4,9,51/tab.12,Filiași-Bumbești
+1934-00110,M 120,P,pers,,cfr:23428,Târgu Jiu,01:38,cfr:10902,Filiași,03:30,0,112,70.0,37.5,9,51/tab.12,Filiași-Bumbești
+1934-00111,M 122,P,pers,,cfr:23428,Târgu Jiu,04:42,cfr:10902,Filiași,06:30,0,108,70.0,38.9,9,51/tab.12,Filiași-Bumbești
+1934-00112,M 124,P,pers,,cfr:23428,Târgu Jiu,10:57,cfr:10902,Filiași,12:45,0,108,70.0,38.9,9,51/tab.12,Filiași-Bumbești
+1934-00113,M 126,P,pers,,cfr:23428,Târgu Jiu,16:10,cfr:10902,Filiași,17:53,0,103,70.0,40.8,9,51/tab.12,Filiași-Bumbești
+1934-00114,152,P,pers,,cfr:23428,Târgu Jiu,20:38,cfr:10902,Filiași,22:40,0,122,70.0,34.4,9,51/tab.12,Filiași-Bumbești
+1934-00115,2197a,P,mixt,,osm:n7640206582,Hațeg,07:20,cfr:23894,Subcetate,07:30,0,10,4.0,24.0,2,52/tab.13,Caransebeș - Subcetate
+1934-00116,2197,P,mixt,,osm:n5545199839,Bouțar,02:50,cfr:23894,Subcetate,05:22,0,152,39.0,15.4,11,52/tab.13,Caransebeș - Subcetate
+1934-00117,2193a,P,mixt,,osm:n7640206582,Hațeg,14:40,cfr:23894,Subcetate,14:50,0,10,4.0,24.0,2,52/tab.13,Caransebeș - Subcetate
+1934-00118,2193,P,mixt,,cfr:11554,Caransebeș,12:20,cfr:23894,Subcetate,17:17,0,297,76.3,15.4,21,52/tab.13,Caransebeș - Subcetate
+1934-00119,2195,P,mixt,,cfr:11554,Caransebeș,17:05,osm:n5545199839,Bouțar,19:12,0,127,37.3,17.6,11,52/tab.13,Caransebeș - Subcetate
+1934-00120,2196,P,mixt,,osm:n5545199839,Bouțar,05:00,cfr:11554,Caransebeș,06:40,0,100,37.0,22.2,11,52/tab.13,Caransebeș - Subcetate
+1934-00121,2198a,P,mixt,,cfr:23894,Subcetate,07:00,osm:n7640206582,Hațeg,07:10,0,10,4.3,25.6,2,52/tab.13,Caransebeș - Subcetate
+1934-00122,2194,P,mixt,,cfr:23894,Subcetate,05:40,cfr:11554,Caransebeș,10:02,0,262,77.3,17.7,21,52/tab.13,Caransebeș - Subcetate
+1934-00123,2196a,P,mixt,,cfr:23894,Subcetate,14:00,osm:n7640206582,Hațeg,14:10,0,10,4.3,25.6,2,52/tab.13,Caransebeș - Subcetate
+1934-00124,2198,P,mixt,,cfr:23894,Subcetate,17:40,osm:n5545199839,Bouțar,20:14,0,154,40.3,15.7,11,52/tab.13,Caransebeș - Subcetate
+1934-00125,2205,P,mixt,,cfr:21406,Ilia,03:10,cfr:11695,Lugoj,06:27,0,197,84.0,25.6,22,53/tab.14,Ilia - Lugoj - Buziaș - Gătaia - Jamul Mare
+1934-00126,1103,P,mixt,,cfr:11695,Lugoj,06:50,cfr:15885,Jamu Mare hcv.,10:50,0,240,87.2,21.8,15,53/tab.14,Ilia - Lugoj - Buziaș - Gătaia - Jamul Mare
+1934-00127,2209,P,mixt,,cfr:24941,Margina,06:40,cfr:11695,Lugoj,08:36,0,116,47.0,24.3,16,53/tab.14,Ilia - Lugoj - Buziaș - Gătaia - Jamul Mare
+1934-00128,1157,P,mixt,,cfr:11695,Lugoj,11:16,cfr:15756,Buziaș,12:12,0,56,26.8,28.7,5,53/tab.14,Ilia - Lugoj - Buziaș - Gătaia - Jamul Mare
+1934-00129,2207,P,mixt,,cfr:21406,Ilia,12:10,cfr:11695,Lugoj,15:57,0,227,84.0,22.2,22,53/tab.14,Ilia - Lugoj - Buziaș - Gătaia - Jamul Mare
+1934-00130,1105,P,mixt,,cfr:11695,Lugoj,17:50,cfr:15885,Jamu Mare hcv.,21:45,0,235,87.2,22.3,15,53/tab.14,Ilia - Lugoj - Buziaș - Gătaia - Jamul Mare
+1934-00131,1104,P,mixt,,cfr:15885,Jamu Mare hcv.,04:00,cfr:11695,Lugoj,08:00,0,240,87.5,21.9,15,54/tab.14,Jamul Mare - Gătaia - Buziaș - Lugoj - Ilia
+1934-00132,2206,P,mixt,,cfr:11695,Lugoj,07:10,cfr:21406,Ilia,10:45,0,215,83.2,23.2,22,54/tab.14,Jamul Mare - Gătaia - Buziaș - Lugoj - Ilia
+1934-00133,1158,P,mixt,,cfr:15756,Buziaș,12:20,cfr:11695,Lugoj,13:25,0,65,26.9,24.8,5,54/tab.14,Jamul Mare - Gătaia - Buziaș - Lugoj - Ilia
+1934-00134,2208,P,mixt,,cfr:11695,Lugoj,13:35,cfr:21406,Ilia,17:40,0,245,83.2,20.4,22,54/tab.14,Jamul Mare - Gătaia - Buziaș - Lugoj - Ilia
+1934-00135,1106,P,mixt,,cfr:15885,Jamu Mare hcv.,18:00,cfr:11695,Lugoj,22:32,0,272,87.5,19.3,15,54/tab.14,Jamul Mare - Gătaia - Buziaș - Lugoj - Ilia
+1934-00136,2210,P,mixt,,cfr:11695,Lugoj,19:50,cfr:24941,Margina,22:01,0,131,47.2,21.6,16,54/tab.14,Jamul Mare - Gătaia - Buziaș - Lugoj - Ilia
+1934-00137,M101,P,auto pers,,cfr:11877,Timișoara Est,05:20,cfr:15756,Buziaș,06:32,0,72,41.1,34.3,9,55/tab.15,Timișoara - Buziaș
+1934-00138,M103,P,auto pers,,cfr:11877,Timișoara Est,08:20,cfr:15756,Buziaș,09:40,0,80,41.1,30.9,9,55/tab.15,Timișoara - Buziaș
+1934-00139,1135,P,mixt,,cfr:11877,Timișoara Est,13:40,cfr:15756,Buziaș,15:05,0,85,41.1,29.0,9,55/tab.15,Timișoara - Buziaș
+1934-00140,1135a,P,mixt,,cfr:11877,Timișoara Est,17:20,cfr:15756,Buziaș,18:40,0,80,41.1,30.9,9,55/tab.15,Timișoara - Buziaș
+1934-00141,M102,P,auto pers,,cfr:15756,Buziaș,06:40,cfr:15914,Timișoara Sud,07:46,0,66,36.8,33.4,9,55/tab.15,Timișoara - Buziaș
+1934-00142,M104,P,auto pers,,cfr:15756,Buziaș,11:30,cfr:15914,Timișoara Sud,12:40,0,70,36.8,31.5,9,55/tab.15,Timișoara - Buziaș
+1934-00143,1136,P,mixt,,cfr:15756,Buziaș,16:25,cfr:15914,Timișoara Sud,17:42,0,77,36.8,28.7,9,55/tab.15,Timișoara - Buziaș
+1934-00144,1136a,P,mixt,,cfr:15756,Buziaș,21:20,cfr:15914,Timișoara Sud,22:38,0,78,36.8,28.3,9,55/tab.15,Timișoara - Buziaș
+1934-00145,1141,P,mixt,,cfr:21705,Radna,04:10,cfr:11877,Timișoara Est,07:00,0,170,66.8,23.6,16,56/tab.16,Radna-Timișoara
+1934-00146,M 109,P,auto pers,,loc:13846,Timișoara,13:00,cfr:11877,Timișoara Est,13:16,0,16,6.0,22.5,3,56/tab.16,Radna-Timișoara
+1934-00147,1143,P,mixt,,cfr:21705,Radna,15:00,cfr:11877,Timișoara Est,18:08,0,188,66.8,21.3,16,56/tab.16,Radna-Timișoara
+1934-00148,1143 b,P,mixt,,cfr:21705,Radna,18:30,cfr:11877,Timișoara Est,21:15,0,165,66.8,24.3,16,56/tab.16,Radna-Timișoara
+1934-00149,1142,P,mixt,,cfr:11877,Timișoara Est,05:14,cfr:21705,Radna,08:05,0,171,68.9,24.2,16,56/tab.16,Radna-Timișoara
+1934-00150,M 110,P,auto pers,,cfr:11877,Timișoara Est,12:10,loc:13846,Timișoara,12:19,0,9,4.9,32.7,2,56/tab.16,Radna-Timișoara
+1934-00151,1144,P,mixt,,cfr:11877,Timișoara Est,16:05,cfr:21705,Radna,19:36,0,211,68.9,19.6,16,56/tab.16,Radna-Timișoara
+1934-00152,173,P,pers,,cfr:11877,Timișoara Est,00:10,cfr:21834,Arad,01:24,0,74,58.7,47.6,8,56/tab.17,Timișoara - Arad
+1934-00153,175,P,pers,,cfr:11877,Timișoara Est,05:35,cfr:21834,Arad,06:49,0,74,58.7,47.6,8,56/tab.17,Timișoara - Arad
+1934-00154,177,P,pers,,cfr:11877,Timișoara Est,08:10,cfr:21834,Arad,09:25,0,75,58.7,47.0,8,56/tab.17,Timișoara - Arad
+1934-00155,179,P,pers,,cfr:11877,Timișoara Est,13:01,cfr:21834,Arad,14:10,0,69,58.7,51.1,8,56/tab.17,Timișoara - Arad
+1934-00156,181,P,pers,,cfr:11877,Timișoara Est,18:55,cfr:21834,Arad,20:04,0,69,58.7,51.1,8,56/tab.17,Timișoara - Arad
+1934-00157,183,P,pers,,cfr:11877,Timișoara Est,22:10,cfr:21834,Arad,23:22,0,72,58.7,49.0,8,56/tab.17,Timișoara - Arad
+1934-00158,174,P,pers,,cfr:21834,Arad,00:20,cfr:11877,Timișoara Est,01:35,0,75,57.6,46.1,8,56/tab.17,Timișoara - Arad
+1934-00159,176,P,pers,,cfr:21834,Arad,06:30,cfr:11877,Timișoara Est,07:41,0,71,57.6,48.7,8,56/tab.17,Timișoara - Arad
+1934-00160,178,P,pers,,cfr:21834,Arad,08:21,cfr:11877,Timișoara Est,09:32,0,71,57.6,48.7,8,56/tab.17,Timișoara - Arad
+1934-00161,180,P,pers,,cfr:21834,Arad,11:10,cfr:11877,Timișoara Est,12:18,0,68,57.6,50.9,8,56/tab.17,Timișoara - Arad
+1934-00162,182,P,pers,,cfr:21834,Arad,16:05,cfr:11877,Timișoara Est,17:14,0,69,57.6,50.1,8,56/tab.17,Timișoara - Arad
+1934-00163,184,P,pers,,cfr:21834,Arad,20:22,cfr:11877,Timișoara Est,21:32,0,70,57.6,49.4,8,56/tab.17,Timișoara - Arad
+1934-00164,1151,P,mixt,,cfr:11877,Timișoara Est,06:45,cfr:25830,Vălcani hcv.,13:42,0,417,95.9,13.8,15,57/tab.18,Timișoara - Periam - Vălcani
+1934-00165,1153,P,mixt,,cfr:11877,Timișoara Est,17:15,cfr:25830,Vălcani hcv.,21:52,0,277,95.9,20.8,15,57/tab.18,Timișoara - Periam - Vălcani
+1934-00166,1152,P,mixt,,cfr:25830,Vălcani hcv.,04:18,cfr:11877,Timișoara Est,07:25,0,187,107.8,34.6,15,57/tab.18,Timișoara - Periam - Vălcani
+1934-00167,1154,P,mixt,,cfr:25830,Vălcani hcv.,15:20,cfr:11877,Timișoara Est,19:35,0,255,107.8,25.4,15,57/tab.18,Timișoara - Periam - Vălcani
+1934-00168,M 105,P,auto pers,,cfr:11877,Timișoara Est,08:15,cfr:26236,Cenad h.,10:33,0,138,92.7,40.3,14,57/tab.19,Timișoara - Lovrin - Cenad
+1934-00169,M 107,P,auto pers,,cfr:11877,Timișoara Est,13:25,cfr:26236,Cenad h.,15:40,0,135,78.3,34.8,14,57/tab.19,Timișoara - Lovrin - Cenad
+1934-00170,193,P,pers,,cfr:11877,Timișoara Est,19:10,cfr:26236,Cenad h.,21:34,0,144,92.7,38.6,14,57/tab.19,Timișoara - Lovrin - Cenad
+1934-00171,194,P,pers,,cfr:26236,Cenad h.,04:40,cfr:11877,Timișoara Est,07:20,0,160,91.3,34.2,14,57/tab.19,Timișoara - Lovrin - Cenad
+1934-00172,M 106,P,auto pers,,cfr:26236,Cenad h.,10:40,cfr:11877,Timișoara Est,12:54,0,134,77.8,34.8,14,57/tab.19,Timișoara - Lovrin - Cenad
+1934-00173,M 108,P,auto pers,,cfr:26236,Cenad h.,15:50,cfr:11877,Timișoara Est,18:10,0,140,91.3,39.1,14,57/tab.19,Timișoara - Lovrin - Cenad
+1934-00174,1169,P,mixt,,cfr:26145,Lovrin,07:20,cfr:12039,Jimbolia,08:35,0,75,28.6,22.9,5,58/tab.20,Arad - Lovrin - Jimbolia
+1934-00175,192/189,P,pers,,cfr:21834,Arad,07:04,cfr:26004,Nerău hcv.,10:40,0,216,92.4,25.7,18,58/tab.20 58/tab.21,Arad - Lovrin - Jimbolia
+1934-00176,195,P,pers,,cfr:26145,Lovrin,14:55,cfr:12039,Jimbolia,15:45,0,50,28.6,34.3,5,58/tab.20,Arad - Lovrin - Jimbolia
+1934-00177,188/185,P,pers,,cfr:21834,Arad,17:35,cfr:26004,Nerău hcv.,21:31,0,236,92.4,23.5,18,58/tab.20 58/tab.21,Arad - Lovrin - Jimbolia
+1934-00178,1171,P,mixt,,cfr:26145,Lovrin,20:45,cfr:12039,Jimbolia,21:38,0,53,28.6,32.4,5,58/tab.20,Arad - Lovrin - Jimbolia
+1934-00179,1170,P,mixt,,cfr:12039,Jimbolia,04:50,cfr:26145,Lovrin,05:46,0,56,28.2,30.2,5,58/tab.20,Arad - Lovrin - Jimbolia
+1934-00180,1172,P,mixt,,cfr:12039,Jimbolia,10:00,cfr:26145,Lovrin,11:15,0,75,28.2,22.5,5,58/tab.20,Arad - Lovrin - Jimbolia
+1934-00181,196,P,pers,,cfr:12039,Jimbolia,15:50,cfr:26145,Lovrin,16:40,0,50,28.2,33.8,5,58/tab.20,Arad - Lovrin - Jimbolia
+1934-00182,186/187,P,pers,,cfr:26004,Nerău hcv.,04:10,cfr:21834,Arad,07:28,0,198,89.7,27.2,18,58/tab.21 58/tab.20,Lovrin - Nerău
+1934-00183,190/191,P,pers,,cfr:26004,Nerău hcv.,15:40,cfr:21834,Arad,19:10,0,210,89.7,25.6,18,58/tab.21 58/tab.20,Lovrin - Nerău
+1934-00184,M. 111,P,auto pers,,cfr:11877,Timișoara Est,08:15,cfr:17211,Cruceni hcv.,09:46,0,91,51.4,33.9,10,59/tab.22,Timișoara - Cruceni - Iasa Tomic
+1934-00185,1131,P,mixt,,cfr:11877,Timișoara Est,11:40,cfr:17211,Cruceni hcv.,13:47,0,127,51.4,24.3,10,59/tab.22,Timișoara - Cruceni - Iasa Tomic
+1934-00186,1133,P,mixt,,cfr:11877,Timișoara Est,18:30,cfr:17211,Cruceni hcv.,20:26,0,116,51.4,26.6,10,59/tab.22,Timișoara - Cruceni - Iasa Tomic
+1934-00187,1132,P,mixt,,cfr:17211,Cruceni hcv.,04:50,cfr:15914,Timișoara Sud,06:40,0,110,49.0,26.7,10,59/tab.22,Timișoara - Cruceni - Iasa Tomic
+1934-00188,M. 112,P,auto pers,,cfr:17211,Cruceni hcv.,10:10,cfr:15914,Timișoara Sud,11:38,0,88,49.0,33.4,10,59/tab.22,Timișoara - Cruceni - Iasa Tomic
+1934-00189,1134,P,mixt,,cfr:17211,Cruceni hcv.,16:00,cfr:15914,Timișoara Sud,17:54,0,114,49.0,25.8,10,59/tab.22,Timișoara - Cruceni - Iasa Tomic
+1934-00190,153,P,pers,,cfr:11877,Timișoara Est,11:00,cfr:15940,Timișeni Hm.,11:24,0,24,18.1,45.4,3,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00191,1107,P,mixt,,cfr:16073,Berzovia,04:58,cfr:16281,Reșița Sud Hm.,06:36,0,98,32.8,20.1,10,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00192,159,P,pers,,cfr:11877,Timișoara Est,07:54,cfr:16281,Reșița Sud Hm.,11:33,0,219,110.8,30.4,24,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00193,161,P,pers,,cfr:11877,Timișoara Est,13:20,cfr:16281,Reșița Sud Hm.,17:00,0,220,110.8,30.2,24,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00194,1109,P,mixt,,cfr:11877,Timișoara Est,16:30,cfr:16530,Banloc hc.,18:14,0,104,51.3,29.6,10,60/tab.23 61/tab.25,Timișoara - Jebel - Gătaia - Reșița
+1934-00195,163,P,pers,,cfr:11877,Timișoara Est,19:00,cfr:16281,Reșița Sud Hm.,22:40,0,220,110.8,30.2,24,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00196,160,P,pers,,cfr:16281,Reșița Sud Hm.,03:30,cfr:15914,Timișoara Sud,07:10,0,220,106.0,28.9,24,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00197,162,P,pers,,cfr:16281,Reșița Sud Hm.,08:30,cfr:15914,Timișoara Sud,12:10,0,220,106.0,28.9,24,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00198,1108,P,mixt,,cfr:16281,Reșița Sud Hm.,13:30,cfr:16073,Berzovia,15:15,0,105,31.0,17.7,10,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00199,154,P,pers,,cfr:15940,Timișeni Hm.,18:00,cfr:15914,Timișoara Sud,18:20,0,20,13.0,39.0,3,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00200,164,P,pers,,cfr:16281,Reșița Sud Hm.,17:15,cfr:15914,Timișoara Sud,20:48,0,213,106.0,29.8,24,60/tab.23,Timișoara - Jebel - Gătaia - Reșița
+1934-00201,1121,P,mixt,,cfr:15988,Jebel,08:40,cfr:16463,Liebling hcv,09:10,0,30,8.0,16.0,6,60/tab.24,Jebel-Liebling
+1934-00202,1123,P,mixt,,cfr:15988,Jebel,17:18,cfr:16463,Liebling hcv,17:48,0,30,8.0,16.0,6,60/tab.24,Jebel-Liebling
+1934-00203,1122,P,mixt,,cfr:16463,Liebling hcv,06:00,cfr:15988,Jebel,06:30,0,30,10.8,21.5,6,60/tab.24,Jebel-Liebling
+1934-00204,1124,P,mixt,,cfr:16463,Liebling hcv,13:10,cfr:15988,Jebel,13:40,0,30,10.8,21.5,6,60/tab.24,Jebel-Liebling
+1934-00205,1125,P,mixt,,cfr:15988,Jebel,06:40,cfr:16499,Ciacova Hm.,06:57,0,17,8.1,28.6,3,61/tab.25,Jebel-Giera
+1934-00206,1129,P,mixt,,cfr:15988,Jebel,08:45,cfr:16566,Giera hcv.,10:08,0,83,33.1,23.9,8,61/tab.25,Jebel-Giera
+1934-00207,1127,P,mixt,,cfr:15988,Jebel,20:10,cfr:16566,Giera hcv.,21:33,0,83,33.1,23.9,8,61/tab.25,Jebel-Giera
+1934-00208,1130,P,mixt,,cfr:16566,Giera hcv.,05:05,cfr:15988,Jebel,06:23,0,78,35.0,26.9,8,61/tab.25,Jebel-Giera
+1934-00209,1126,P,mixt,,cfr:16499,Ciacova Hm.,08:10,cfr:15988,Jebel,08:27,0,17,8.0,28.2,3,61/tab.25,Jebel-Giera
+1934-00210,1128,P,mixt,,cfr:16566,Giera hcv.,12:25,cfr:15914,Timișoara Sud,15:00,0,155,61.7,23.9,12,61/tab.25 60/tab.23,Jebel-Giera
+1934-00211,1110,P,mixt,,cfr:16530,Banloc hc.,18:35,cfr:15988,Jebel,19:32,0,57,21.0,22.1,6,61/tab.25,Jebel-Giera
+1934-00212,1111,P,mixt,,cfr:16073,Berzovia,05:05,cfr:16841,Oravița,07:30,0,145,57.9,24.0,11,61/tab.26,Berzovia - Oravița - Anina
+1934-00213,1113,P,mixt,,cfr:16841,Oravița,08:00,cfr:17015,Anina,10:47,0,167,32.1,11.5,5,61/tab.26,Berzovia - Oravița - Anina
+1934-00214,1525,P,mixt,,cfr:16073,Berzovia,10:15,cfr:16841,Oravița,12:43,0,148,57.9,23.5,11,61/tab.26,Berzovia - Oravița - Anina
+1934-00215,169,P,pers,,cfr:16073,Berzovia,15:30,cfr:16841,Oravița,17:40,0,130,57.9,26.7,11,61/tab.26,Berzovia - Oravița - Anina
+1934-00216,1115,P,mixt,,cfr:16841,Oravița,17:55,cfr:17015,Anina,20:47,0,172,32.1,11.2,5,61/tab.26,Berzovia - Oravița - Anina
+1934-00217,171,P,pers,,cfr:16073,Berzovia,21:10,cfr:16841,Oravița,23:13,0,123,57.9,28.2,11,61/tab.26,Berzovia - Oravița - Anina
+1934-00218,1112,P,mixt,,cfr:16841,Oravița,02:20,cfr:16073,Berzovia,04:50,0,150,58.7,23.5,11,61/tab.26,Berzovia - Oravița - Anina
+1934-00219,1114,P,mixt,,cfr:17015,Anina,05:00,cfr:16841,Oravița,07:40,0,160,34.3,12.9,5,61/tab.26,Berzovia - Oravița - Anina
+1934-00220,170,P,pers,,cfr:16841,Oravița,07:45,cfr:16073,Berzovia,09:50,0,125,58.7,28.2,11,61/tab.26,Berzovia - Oravița - Anina
+1934-00221,172,P,pers,,cfr:16841,Oravița,16:35,cfr:16073,Berzovia,18:38,0,123,58.7,28.6,11,61/tab.26,Berzovia - Oravița - Anina
+1934-00222,1116,P,mixt,,cfr:17015,Anina,19:30,cfr:16841,Oravița,22:14,0,164,34.3,12.6,5,61/tab.26,Berzovia - Oravița - Anina
+1934-00223,1117,P,mixt,,cfr:16841,Oravița,05:00,cfr:16944,Iam hcv,05:57,0,57,27.9,29.3,5,61/tab.27,Oravița-Iam
+1934-00224,1119,P,mixt,,cfr:16841,Oravița,18:00,cfr:16944,Iam hcv,18:59,0,59,27.9,28.3,5,61/tab.27,Oravița-Iam
+1934-00225,1118,P,mixt,,cfr:16944,Iam hcv,06:10,cfr:16841,Oravița,07:12,0,62,27.9,27.0,5,61/tab.27,Oravița-Iam
+1934-00226,1120,P,mixt,,cfr:16944,Iam hcv,19:10,cfr:16841,Oravița,20:10,0,60,27.9,27.9,5,61/tab.27,Oravița-Iam
+1934-00227,159,P,pers,,cfr:11877,Timișoara Est,07:54,cfr:16009,Voiteni,08:47,0,53,40.7,46.1,7,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00228,1167,P,mixt,,cfr:16009,Voiteni,06:25,cfr:16607,Deta Hm.,06:37,0,12,11.0,54.9,2,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00229,1155,P,mixt,,cfr:16009,Voiteni,09:00,cfr:16645,Stamora Moravița,09:40,0,40,27.2,40.8,4,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00230,167/1513,P,pers,,cfr:16009,Voiteni,14:22,cfr:09661,Vrsac,16:30,0,128,58.9,27.6,7,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00231,163,P,pers,,cfr:11877,Timișoara Est,19:00,cfr:16009,Voiteni,19:49,0,49,40.7,49.8,7,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00232,165/1521,P,pers,,cfr:16009,Voiteni,19:52,cfr:16645,Stamora Moravița,20:21,0,29,27.2,56.3,4,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00233,1510/168,P,pers,,cfr:09661,Vrsac,02:00,cfr:16009,Voiteni,06:10,0,250,32.9,7.9,7,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00234,1520/166,P,pers,,cfr:09661,Vrsac,09:06,cfr:16009,Voiteni,11:19,0,133,32.9,14.8,6,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00235,1168,P,mixt,,cfr:16607,Deta Hm.,13:30,cfr:16009,Voiteni,13:42,0,12,8.0,40.0,2,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00236,1156,P,mixt,,cfr:16645,Stamora Moravița,19:00,cfr:16009,Voiteni,19:37,0,37,22.0,35.7,4,62/tab.28,Timișoara - Stamora Moravița - Baziaș
+1934-00237,319,P,pers,,cfr:30691,Brașov,07:10,cfr:31645,Teiuș,14:06,0,416,234.6,33.8,46,63/tab.29 65/tab.29,București Nord - Brașov -
+1934-00238,309,P,pers,,cfr:50017,Ploiești Sud,05:50,cfr:30691,Brașov,09:15,0,205,110.7,32.4,20,63/tab.29,București Nord - Brașov -
+1934-00239,301,P,pers,,cfr:10017,București Nord Gr.A,06:05,cfr:30691,Brașov,11:27,0,322,171.4,31.9,28,63/tab.29,București Nord - Brașov -
+1934-00240,303,P,pers,,cfr:10017,București Nord Gr.A,09:20,cfr:30691,Brașov,14:41,0,321,171.4,32.0,28,63/tab.29,București Nord - Brașov -
+1934-00241,321,P,pers,,cfr:30691,Brașov,15:15,cfr:31645,Teiuș,22:00,0,405,234.6,34.8,46,63/tab.29 65/tab.29,București Nord - Brașov -
+1934-00242,3,R,rap,,cfr:10017,București Nord Gr.A,13:50,cfr:31645,Teiuș,21:11,0,441,406.9,55.4,24,63/tab.29 65/tab.29,București Nord - Brașov -
+1934-00243,305,P,pers,,cfr:10017,București Nord Gr.A,15:05,cfr:30691,Brașov,20:24,0,319,171.4,32.2,28,63/tab.29,București Nord - Brașov -
+1934-00244,323,P,pers,,cfr:30691,Brașov,21:35,cfr:31645,Teiuș,04:48,1,433,233.6,32.4,43,63/tab.29 65/tab.29,București Nord - Brașov -
+1934-00245,B.P.,R,lux,,cfr:10017,București Nord Gr.A,17:40,cfr:30691,Brașov,21:20,0,220,184.9,50.4,10,64/tab.29,Teiuș - Arad - Decebal
+1934-00246,33,R,rap,,cfr:10017,București Nord Gr.A,18:15,cfr:30691,Brașov,21:55,0,220,185.3,50.5,11,64/tab.29,Teiuș - Arad - Decebal
+1934-00247,311,P,pers,,cfr:10017,București Nord Gr.A,20:30,cfr:50017,Ploiești Sud,21:44,0,74,71.8,58.2,8,64/tab.29,Teiuș - Arad - Decebal
+1934-00248,307,P,pers,,cfr:10017,București Nord Gr.A,23:50,cfr:30691,Brașov,05:03,1,313,197.5,37.9,27,64/tab.29,Teiuș - Arad - Decebal
+1934-00249,261,P,pers,,cfr:31645,Teiuș,14:45,cfr:21482,Zam,18:25,0,220,138.6,37.8,29,65/tab.29 67/tab.29,
+1934-00250,325,P,pers,,cfr:31217,Sighișoara,14:10,cfr:31645,Teiuș,16:54,0,164,102.2,37.4,22,65/tab.29,
+1934-00251,259,P,pers,,cfr:31645,Teiuș,18:02,cfr:21834,Arad,00:08,1,366,242.4,39.7,50,65/tab.29 67/tab.29,
+1934-00252,255,P,pers,,cfr:31645,Teiuș,23:40,cfr:21834,Arad,06:15,1,395,242.4,36.8,50,65/tab.29 67/tab.29,
+1934-00253,257,P,pers,,cfr:31645,Teiuș,05:02,cfr:21834,Arad,11:00,0,358,242.4,40.6,50,65/tab.29 67/tab.29,
+1934-00254,Buc.-Paris expres B.P.,R,lux,,cfr:31217,Sighișoara,23:21,cfr:31437,Micăsasa Hm.,00:23,1,62,68.5,66.3,4,66/tab.29,
+1934-00255,269,P,pers,,cfr:21705,Radna,19:20,cfr:21834,Arad,20:15,0,55,35.7,39.0,8,67/tab.29,
+1934-00256,B.P.,R,lux Buc.-Paris expres,,cfr:21236,Simeria,01:59,cfr:21834,Arad,04:45,0,166,170.5,61.6,6,68/tab.29,
+1934-00257,267,P,pers,,cfr:21559,Săvârșin,13:15,cfr:21834,Arad,16:00,0,165,98.4,35.8,19,68/tab.29,
+1934-00258,B.P.,R,lux,,cfr:21834,Arad,04:50,cfr:09461,Lokoshaza,05:33,0,43,34.5,48.2,3,70/tab.29,
+1934-00259,273,P,pers,,cfr:21834,Arad,09:45,cfr:09461,Lokoshaza,10:50,0,65,34.7,32.1,4,70/tab.29,
+1934-00260,277,P,pers,,cfr:21834,Arad,18:50,cfr:09461,Lokoshaza,19:48,0,58,34.7,35.9,4,70/tab.29,
+1934-00261,278,P,pers,,cfr:09461,Lokoshaza,17:05,cfr:21834,Arad,18:11,0,66,32.7,29.8,4,71/tab.29,Decebal - Arad - Teiuș
+1934-00262,260,P,pers,,cfr:21834,Arad,21:49,cfr:31645,Teiuș,04:00,1,371,235.6,38.1,49,71/tab.29 73/tab.29,Decebal - Arad - Teiuș
+1934-00263,24,A,accl,,cfr:09461,Lokoshaza,14:34,cfr:10017,București Nord Gr.A,07:00,1,986,706.5,43.0,54,71/tab.29 73/tab.29 75/tab.29 77/tab.29,Decebal - Arad - Teiuș
+1934-00264,256,P,pers,,cfr:21834,Arad,14:55,cfr:31645,Teiuș,21:32,0,397,235.6,35.6,49,71/tab.29 73/tab.29,Decebal - Arad - Teiuș
+1934-00265,22,R,rap,,cfr:09461,Lokoshaza,22:34,cfr:10017,București Nord Gr.A,12:00,1,806,691.4,51.5,39,71/tab.29 73/tab.29 75/tab.29 77/tab.29,Decebal - Arad - Teiuș
+1934-00266,272,P,pers,,cfr:09461,Lokoshaza,07:22,cfr:21834,Arad,08:50,0,88,32.7,22.3,4,71/tab.29,Decebal - Arad - Teiuș
+1934-00267,268,P,pers,,cfr:21834,Arad,09:53,cfr:21559,Săvârșin,12:39,0,166,86.3,31.2,19,71/tab.29,Decebal - Arad - Teiuș
+1934-00268,P. B.,R,lux,,cfr:09461,Lokoshaza,03:04,cfr:21559,Săvârșin,05:12,0,128,117.3,55.0,6,71/tab.29,Decebal - Arad - Teiuș
+1934-00269,274,P,pers,,cfr:21901,Șofronea,12:20,cfr:21834,Arad,12:31,0,11,10.0,54.5,2,71/tab.29,Decebal - Arad - Teiuș
+1934-00270,262,P,pers,,cfr:21482,Zam,05:15,cfr:31645,Teiuș,09:05,0,230,158.5,41.4,28,72/tab.29 74/tab.29,Brașov - București Nord
+1934-00271,270,P,pers,,cfr:21834,Arad,18:17,cfr:21705,Radna,19:09,0,52,40.3,46.5,8,72/tab.29,Brașov - București Nord
+1934-00272,276,P,pers,,cfr:21901,Șofronea,06:23,cfr:21834,Arad,06:50,0,27,12.0,26.7,2,72/tab.29,Brașov - București Nord
+1934-00273,258,P,pers,,cfr:21834,Arad,07:50,cfr:31645,Teiuș,13:53,0,363,276.4,45.7,49,72/tab.29 74/tab.29,Brașov - București Nord
+1934-00274,324,P,pers,,cfr:31645,Teiuș,16:38,cfr:30691,Brașov,23:35,0,417,229.0,32.9,46,73/tab.29 75/tab.29,
+1934-00275,42,A,accl,,cfr:31645,Teiuș,23:38,cfr:10017,București Nord Gr.A,08:50,1,552,424.0,46.1,29,73/tab.29 75/tab.29 77/tab.29,
+1934-00276,322,P,pers,,cfr:31645,Teiuș,23:06,cfr:30691,Brașov,06:45,1,459,229.0,29.9,45,73/tab.29 75/tab.29,
+1934-00277,326,P,pers,,cfr:31645,Teiuș,05:05,cfr:31217,Sighișoara,07:47,0,162,100.8,37.3,21,73/tab.29 75/tab.29,
+1934-00278,P. B.,R,lux,,cfr:21236,Simeria,06:26,cfr:31401,Copșa Mică,08:24,0,118,123.2,62.6,3,73/tab.29,
+1934-00279,320,P,pers,,cfr:31645,Teiuș,09:50,cfr:30691,Brașov,16:30,0,400,307.7,46.1,46,74/tab.29 76/tab.29,
+1934-00280,32,A,accl,,cfr:31645,Teiuș,14:34,cfr:10017,București Nord Gr.A,23:40,0,546,444.6,48.9,31,74/tab.29 76/tab.29 78/tab.29,
+1934-00281,34,R,rap Carpați,,cfr:30691,Brașov,07:00,cfr:10017,București Nord Gr.A,10:35,0,215,174.1,48.6,11,75/tab.29 77/tab.29,
+1934-00282,Paris-Bc. Expres P.B.,R,lux,,cfr:31401,Copșa Mică,08:30,cfr:30421,Câmpina,13:32,0,302,261.8,52.0,9,75/tab.29,
+1934-00283,4,R,rap,,cfr:31401,Copșa Mică,11:58,cfr:10017,București Nord Gr.A,18:35,0,397,376.4,56.9,18,76/tab.29 78/tab.29,
+1934-00284,302,P,pers,,cfr:30421,Câmpina,04:09,cfr:10017,București Nord Gr.A,06:30,0,141,103.1,43.9,12,77/tab.29,
+1934-00285,304,P,pers,,cfr:30421,Câmpina,10:06,cfr:10017,București Nord Gr.A,12:35,0,149,103.1,41.5,13,77/tab.29,
+1934-00286,306,P,pers,,cfr:30421,Câmpina,12:30,cfr:10017,București Nord Gr.A,14:40,0,130,103.1,47.6,13,77/tab.29,
+1934-00287,Expres P.B.,R,lux,,cfr:30421,Câmpina,13:37,cfr:10017,București Nord Gr.A,14:55,0,78,103.1,79.3,3,77/tab.29,
+1934-00288,310,P,pers,,cfr:30421,Câmpina,16:59,cfr:10017,București Nord Gr.A,19:20,0,141,116.1,49.4,13,78/tab.29,
+1934-00289,308,P,pers,,cfr:30421,Câmpina,20:37,cfr:10017,București Nord Gr.A,23:01,0,144,116.1,48.4,13,78/tab.29,
+1934-00290,391,P,pers,,cfr:10017,București Nord Gr.A,05:50,cfr:30691,Brașov,10:40,0,290,177.0,36.6,19,79/tab.30,București Nord - Brașov - Cluj -
+1934-00291,301,P,pers,,cfr:10017,București Nord Gr.A,06:05,cfr:30641,Timișu de Sus Hm.,11:57,0,352,155.4,26.5,25,79/tab.30,București Nord - Brașov - Cluj -
+1934-00292,31,A,accl,,cfr:10017,București Nord Gr.A,08:20,cfr:31944,Apahida,19:36,0,676,495.7,44.0,40,79/tab.30 81/tab.30,București Nord - Brașov - Cluj -
+1934-00293,303,P,pers,,cfr:10017,București Nord Gr.A,09:20,cfr:30691,Brașov,14:41,0,321,171.4,32.0,28,79/tab.30,București Nord - Brașov - Cluj -
+1934-00294,3,R,rap,,cfr:10017,București Nord Gr.A,13:50,cfr:32742,Episcopia Bihor,01:58,1,728,673.5,55.5,36,79/tab.30 81/tab.30 83/tab.30,București Nord - Brașov - Cluj -
+1934-00295,393,P,pers,,cfr:10017,București Nord Gr.A,14:10,cfr:30615,Predeal,18:20,0,250,151.0,36.3,15,79/tab.30,București Nord - Brașov - Cluj -
+1934-00296,305,P,pers,,cfr:10017,București Nord Gr.A,15:05,cfr:30691,Brașov,20:24,0,319,171.4,32.2,28,79/tab.30,București Nord - Brașov - Cluj -
+1934-00297,B. P.,R,lux,,cfr:10017,București Nord Gr.A,17:40,cfr:30691,Brașov,21:20,0,220,184.9,50.4,10,80/tab.30,Oradea - Episcopia Bihorului
+1934-00298,21,R,rap,,cfr:10017,București Nord Gr.A,18:45,cfr:31530,Blaj,02:27,1,462,398.8,51.8,24,80/tab.30 82/tab.30,Oradea - Episcopia Bihorului
+1934-00299,41,A,accl,,cfr:10017,București Nord Gr.A,20:55,cfr:45452,Satu Mare,14:52,1,1077,874.7,48.7,67,80/tab.30 82/tab.30 84/tab.30 118/tab.72,Oradea - Episcopia Bihorului
+1934-00300,23,A,accl,,cfr:10017,București Nord Gr.A,23:35,cfr:31645,Teiuș,09:23,1,588,448.9,45.8,36,80/tab.30 82/tab.30,Oradea - Episcopia Bihorului
+1934-00301,307,P,pers,,cfr:10017,București Nord Gr.A,23:50,cfr:30691,Brașov,05:03,1,313,197.5,37.9,27,80/tab.30,Oradea - Episcopia Bihorului
+1934-00302,319,P,pers,,cfr:31164,Vânători,10:43,cfr:32663,Oradea,21:50,0,667,378.5,34.0,82,81/tab.30 83/tab.30,
+1934-00303,325,P,pers,,cfr:31217,Sighișoara,14:10,cfr:31645,Teiuș,16:54,0,164,102.2,37.4,22,81/tab.30,
+1934-00304,321,P,pers,,cfr:31164,Vânători,18:40,cfr:31944,Apahida,00:59,1,379,206.3,32.7,43,81/tab.30,
+1934-00305,323,P,pers,,loc:9296,Boiu,01:32,cfr:32065,Baciu h.,07:37,0,365,221.1,36.3,43,81/tab.30 83/tab.30,
+1934-00306,B.P.,R,Lux expres,,cfr:31217,Sighișoara,23:21,cfr:31437,Micăsasa Hm.,00:23,1,62,68.5,66.3,4,82/tab.30,
+1934-00307,341,P,pers,,cfr:31645,Teiuș,09:35,cfr:32015,Cluj Napoca,12:19,0,164,114.1,41.7,21,82/tab.30 84/tab.30,
+1934-00308,31,A,accl,,cfr:31945,Dezmir hc,19:37,cfr:32663,Oradea,23:05,0,208,162.0,46.7,14,83/tab.30,
+1934-00309,321,P,pers,,cfr:31945,Dezmir hc,01:02,cfr:32663,Oradea,07:14,0,372,166.0,26.8,38,83/tab.30,
+1934-00310,3153,P,mixt,,cfr:32261,Huedin,11:30,cfr:32663,Oradea,15:32,0,242,718.5,178.1,26,84/tab.30,
+1934-00311,347,P,pers,,cfr:32015,Cluj Napoca,13:15,cfr:32663,Oradea,17:30,0,255,774.5,182.2,39,84/tab.30,
+1934-00312,348,P,pers,,cfr:32663,Oradea,06:45,cfr:32015,Cluj Napoca,11:00,0,255,150.4,35.4,37,87/tab.30,Episcopia Bihorului - Oradea
+1934-00313,436a,P,pers,,cfr:32742,Episcopia Bihor,09:27,cfr:32663,Oradea,09:40,0,13,7.0,32.1,2,87/tab.30,Episcopia Bihorului - Oradea
+1934-00314,324,P,pers,,cfr:32015,Cluj Napoca,13:35,cfr:30691,Brașov,23:35,0,600,339.5,33.9,68,87/tab.30 89/tab.30 91/tab.30,Episcopia Bihorului - Oradea
+1934-00315,342,P,pers,,cfr:32015,Cluj Napoca,04:25,cfr:31645,Teiuș,07:25,0,180,106.8,35.6,20,87/tab.30 89/tab.30,Episcopia Bihorului - Oradea
+1934-00316,438,P,pers,,cfr:32742,Episcopia Bihor,12:15,cfr:32663,Oradea,12:23,0,8,7.0,52.2,2,87/tab.30,Episcopia Bihorului - Oradea
+1934-00317,3154,P,mixt,,cfr:32663,Oradea,18:55,cfr:32261,Huedin,23:25,0,270,102.0,22.7,24,87/tab.30,Episcopia Bihorului - Oradea
+1934-00318,440,P,pers,,cfr:32742,Episcopia Bihor,14:17,cfr:32663,Oradea,14:25,0,8,7.0,52.2,2,87/tab.30,Episcopia Bihorului - Oradea
+1934-00319,322,P,pers,,cfr:32663,Oradea,14:50,cfr:30691,Brașov,06:45,1,955,489.8,30.8,103,87/tab.30 89/tab.30 91/tab.30,Episcopia Bihorului - Oradea
+1934-00320,4,R,rapid,,cfr:32742,Episcopia Bihor,06:10,cfr:10017,București Nord Gr.A,18:35,0,745,703.1,56.6,36,88/tab.30 90/tab.30 92/tab.30,Cluj - Brașov - București Nord
+1934-00321,442,P,pers,,cfr:32663,Oradea,01:30,cfr:31944,Apahida,07:10,0,340,789.5,139.3,40,88/tab.30,Cluj - Brașov - București Nord
+1934-00322,320,P,pers,,cfr:32742,Episcopia Bihor,21:27,cfr:32663,Oradea,21:35,0,8,7.0,52.2,2,88/tab.30,Cluj - Brașov - București Nord
+1934-00323,32,A,accl,,cfr:32663,Oradea,09:00,cfr:10017,București Nord Gr.A,23:40,0,880,719.5,49.1,54,88/tab.30 90/tab.30 92/tab.30,Cluj - Brașov - București Nord
+1934-00324,24,A,accl,,cfr:31645,Teiuș,21:12,cfr:10017,București Nord Gr.A,07:00,1,588,422.2,43.1,32,89/tab.30 91/tab.30,
+1934-00325,22,R,rap,,cfr:31530,Blaj,04:27,cfr:10017,București Nord Gr.A,12:00,0,453,398.6,52.8,22,89/tab.30 91/tab.30,
+1934-00326,326,P,pers,,cfr:31645,Teiuș,05:05,cfr:31217,Sighișoara,07:47,0,162,117.8,43.6,22,90/tab.30,
+1934-00327,P. B.,R,lux,,cfr:31401,Copșa Mică,08:24,cfr:31217,Sighișoara,09:20,0,56,56.7,60.7,4,90/tab.30,
+1934-00328,320,P,pers,,cfr:31944,Apahida,07:14,cfr:30691,Brașov,16:30,0,556,406.2,43.8,67,90/tab.30 92/tab.30,
+1934-00329,392,P,pers,,cfr:30691,Brașov,20:25,cfr:10017,București Nord Gr.A,00:20,1,235,186.1,47.5,18,91/tab.30 77/tab.29,
+1934-00330,302,P,pers,,cfr:30691,Brașov,01:05,cfr:10017,București Nord Gr.A,06:30,0,325,180.2,33.3,27,91/tab.30,
+1934-00331,314,P,pers,,cfr:30378,Buda,06:06,cfr:10017,București Nord Gr.A,07:43,0,97,70.7,43.7,11,91/tab.30,
+1934-00332,394,P,pers,,cfr:30615,Predeal,05:00,cfr:10017,București Nord Gr.A,08:15,0,195,160.4,49.3,15,91/tab.30 77/tab.29,
+1934-00333,34,R,rap,,cfr:30691,Brașov,07:00,cfr:10017,București Nord Gr.A,10:35,0,215,177.2,49.4,12,91/tab.30,
+1934-00334,304,P,pers,,cfr:30691,Brașov,07:15,cfr:10017,București Nord Gr.A,12:35,0,320,180.2,33.8,28,91/tab.30,
+1934-00335,306,P,pers,,cfr:30691,Brașov,09:40,cfr:10017,București Nord Gr.A,14:40,0,300,198.1,39.6,28,92/tab.30,
+1934-00336,P.B.,R,lux,,cfr:30691,Brașov,11:22,cfr:10017,București Nord Gr.A,14:55,0,213,187.6,52.8,10,92/tab.30,
+1934-00337,310,P,pers,,cfr:30691,Brașov,14:20,cfr:10017,București Nord Gr.A,19:20,0,300,198.1,39.6,28,92/tab.30,
+1934-00338,88/85,A,accl,,cfr:30691,Brașov,17:00,cfr:50342,Buzău,21:05,0,245,208.9,51.2,17,92/tab.30 130/tab.81,
+1934-00339,308,P,pers,,cfr:30691,Brașov,17:45,cfr:10017,București Nord Gr.A,23:01,0,316,198.1,37.6,28,92/tab.30,
+1934-00340,M 351,P,auto pers,,cfr:50017,Ploiești Sud,09:30,cfr:30304,Ploiești Vest,09:35,0,5,3.4,41.4,2,93/tab.31,Ploiești Sud - Ploiești Vest
+1934-00341,M 353,P,auto pers,,cfr:50017,Ploiești Sud,13:50,cfr:30304,Ploiești Vest,13:55,0,5,3.4,41.4,2,93/tab.31,Ploiești Sud - Ploiești Vest
+1934-00342,M 355,P,auto pers,,cfr:50017,Ploiești Sud,14:24,cfr:30304,Ploiești Vest,14:29,0,5,3.4,41.4,2,93/tab.31,Ploiești Sud - Ploiești Vest
+1934-00343,M 357,P,auto pers,,cfr:50017,Ploiești Sud,18:13,cfr:30304,Ploiești Vest,18:18,0,5,3.4,41.4,2,93/tab.31,Ploiești Sud - Ploiești Vest
+1934-00344,M 352,P,auto pers,,cfr:30304,Ploiești Vest,09:53,cfr:50017,Ploiești Sud,09:58,0,5,3.4,41.4,2,93/tab.31,Ploiești Vest - Ploiești Sud
+1934-00345,M 354,P,auto pers,,cfr:30304,Ploiești Vest,14:11,cfr:50017,Ploiești Sud,14:16,0,5,3.4,41.4,2,93/tab.31,Ploiești Vest - Ploiești Sud
+1934-00346,M 356,P,auto pers,,cfr:30304,Ploiești Vest,14:55,cfr:50017,Ploiești Sud,15:00,0,5,3.4,41.4,2,93/tab.31,Ploiești Vest - Ploiești Sud
+1934-00347,M 358,P,auto pers,,cfr:30304,Ploiești Vest,19:10,cfr:50017,Ploiești Sud,19:15,0,5,3.4,41.4,2,93/tab.31,Ploiești Vest - Ploiești Sud
+1934-00348,313,P,pers,,cfr:50017,Ploiești Sud,08:40,cfr:33368,Slănic,10:03,0,83,44.4,32.1,10,93/tab.32,Ploiești Sud - Buda - Slănic
+1934-00349,315,P,pers,,cfr:50017,Ploiești Sud,14:45,cfr:33368,Slănic,16:05,0,80,44.4,33.3,10,93/tab.32,Ploiești Sud - Buda - Slănic
+1934-00350,317,P,pers,,cfr:50017,Ploiești Sud,18:40,cfr:33368,Slănic,20:05,0,85,44.4,31.4,10,93/tab.32,Ploiești Sud - Buda - Slănic
+1934-00351,314,P,pers,,cfr:33368,Slănic,05:05,cfr:10017,București Nord Gr.A,07:43,0,158,105.6,40.1,18,93/tab.32 77/tab.29,Ploiești Sud - Buda - Slănic
+1934-00352,316,P,pers,,cfr:33368,Slănic,14:00,cfr:50017,Ploiești Sud,15:15,0,75,44.9,35.9,10,93/tab.32,Ploiești Sud - Buda - Slănic
+1934-00353,318,P,pers,,cfr:33368,Slănic,16:50,cfr:50017,Ploiești Sud,18:02,0,72,44.9,37.4,10,93/tab.32,Ploiești Sud - Buda - Slănic
+1934-00354,3101,P,mixt,,cfr:30421,Câmpina,07:05,loc:712,Doftana,07:28,0,23,6.3,16.3,3,94/tab.33,Câmpina - Doftana
+1934-00355,3103,P,mixt,,cfr:30421,Câmpina,08:30,loc:712,Doftana,08:53,0,23,6.3,16.3,3,94/tab.33,Câmpina - Doftana
+1934-00356,3105,P,mixt,,cfr:30421,Câmpina,10:40,loc:712,Doftana,11:03,0,23,6.3,16.3,3,94/tab.33,Câmpina - Doftana
+1934-00357,3107,P,mixt,,cfr:30421,Câmpina,13:10,loc:712,Doftana,13:35,0,25,6.3,15.0,3,94/tab.33,Câmpina - Doftana
+1934-00358,3109,P,mixt,,cfr:30421,Câmpina,17:35,loc:712,Doftana,17:58,0,23,6.3,16.3,3,94/tab.33,Câmpina - Doftana
+1934-00359,3111,P,mixt,,cfr:30421,Câmpina,20:45,loc:712,Doftana,21:08,0,23,6.3,16.3,3,94/tab.33,Câmpina - Doftana
+1934-00360,3102,P,mixt,,loc:712,Doftana,05:57,cfr:30421,Câmpina,06:20,0,23,5.6,14.6,3,94/tab.33,Doftana - Câmpina
+1934-00361,3104,P,mixt,,loc:712,Doftana,07:30,cfr:30421,Câmpina,07:53,0,23,5.6,14.6,3,94/tab.33,Doftana - Câmpina
+1934-00362,3106,P,mixt,,loc:712,Doftana,09:25,cfr:30421,Câmpina,09:50,0,25,5.6,13.4,3,94/tab.33,Doftana - Câmpina
+1934-00363,3108,P,mixt,,loc:712,Doftana,11:45,cfr:30421,Câmpina,12:10,0,25,5.6,13.4,3,94/tab.33,Doftana - Câmpina
+1934-00364,3110,P,mixt,,loc:712,Doftana,16:15,cfr:30421,Câmpina,16:40,0,25,5.6,13.4,3,94/tab.33,Doftana - Câmpina
+1934-00365,3112,P,mixt,,loc:712,Doftana,19:35,cfr:30421,Câmpina,20:00,0,25,5.6,13.4,3,94/tab.33,Doftana - Câmpina
+1934-00366,231,P,pers,,cfr:30691,Brașov,05:09,cfr:22096,Zărnești,06:38,0,89,28.4,19.1,8,94/tab.34,Brașov - Zărnești
+1934-00367,233,P,pers,,cfr:30691,Brașov,07:21,cfr:22096,Zărnești,08:59,0,98,28.4,17.4,8,94/tab.34,Brașov - Zărnești
+1934-00368,235,P,pers,,cfr:30691,Brașov,15:00,cfr:22096,Zărnești,16:38,0,98,28.4,17.4,8,94/tab.34,Brașov - Zărnești
+1934-00369,237,P,pers,,cfr:30691,Brașov,19:30,cfr:22096,Zărnești,21:06,0,96,28.4,17.7,8,94/tab.34,Brașov - Zărnești
+1934-00370,234,P,pers,,cfr:22096,Zărnești,05:37,cfr:30691,Brașov,06:54,0,77,28.4,22.2,8,94/tab.34,Brașov - Zărnești
+1934-00371,236,P,pers,,cfr:22096,Zărnești,12:30,cfr:30691,Brașov,13:52,0,82,28.4,20.8,8,94/tab.34,Brașov - Zărnești
+1934-00372,238,P,pers,,cfr:22096,Zărnești,17:40,cfr:30691,Brașov,19:00,0,80,28.4,21.3,8,94/tab.34,Brașov - Zărnești
+1934-00373,232,P,pers,,cfr:22096,Zărnești,21:10,cfr:30691,Brașov,22:26,0,76,28.4,22.4,8,94/tab.34,Brașov - Zărnești
+1934-00374,205,P,pers,,cfr:30691,Brașov,05:40,cfr:20658,Sibiu,11:25,0,345,155.4,27.0,35,95/tab.35,Brașov - Făgăraș - Sibiu
+1934-00375,207,P,pers,,cfr:30691,Brașov,13:25,cfr:20658,Sibiu,19:10,0,345,155.4,27.0,35,95/tab.35,Brașov - Făgăraș - Sibiu
+1934-00376,209,P,pers,,cfr:30691,Brașov,20:36,cfr:20232,Făgăraș,23:14,0,158,71.4,27.1,14,95/tab.35,Brașov - Făgăraș - Sibiu
+1934-00377,211,P,pers,,cfr:20232,Făgăraș,04:44,cfr:20658,Sibiu,07:43,0,179,84.0,28.2,21,95/tab.35,Brașov - Făgăraș - Sibiu
+1934-00378,210,P,pers,,cfr:20232,Făgăraș,05:00,cfr:30691,Brașov,07:45,0,165,71.0,25.8,14,95/tab.35,Brașov - Făgăraș - Sibiu
+1934-00379,206,P,pers,,cfr:20658,Sibiu,05:20,cfr:30691,Brașov,11:16,0,356,154.7,26.1,34,95/tab.35,Brașov - Făgăraș - Sibiu
+1934-00380,208,P,pers,,cfr:20658,Sibiu,12:45,cfr:30691,Brașov,18:43,0,358,154.7,25.9,34,95/tab.35,Brașov - Făgăraș - Sibiu
+1934-00381,212,P,pers,,cfr:20658,Sibiu,18:20,cfr:20232,Făgăraș,21:23,0,183,83.7,27.4,21,95/tab.35,Brașov - Făgăraș - Sibiu
+1934-00382,413,P,pers.,,cfr:30691,Brașov,05:20,cfr:40373,Miercurea Ciuc,08:05,0,165,97.3,35.4,22,97/tab.36,Brașov - Sf. Gheorghe - Petru Rareș
+1934-00383,421,P,pers,,cfr:30691,Brașov,06:20,cfr:42333,Brețcu Hm.,10:07,0,227,99.1,26.2,25,97/tab.36 99/tab.37,Brașov - Sf. Gheorghe - Petru Rareș
+1934-00384,499,P,pers.,,cfr:30691,Brașov,07:20,cfr:40373,Miercurea Ciuc,10:03,0,163,97.9,36.0,17,97/tab.36,Brașov - Sf. Gheorghe - Petru Rareș
+1934-00385,415,P,pers.,,cfr:30691,Brașov,13:20,cfr:40220,Bicsadu Oltului Hm.,15:58,0,158,62.3,23.7,14,97/tab.36,Brașov - Sf. Gheorghe - Petru Rareș
+1934-00386,417,P,pers,,cfr:30691,Brașov,20:45,cfr:40373,Miercurea Ciuc,23:40,0,175,97.3,33.4,22,97/tab.36,Brașov - Sf. Gheorghe - Petru Rareș
+1934-00387,416,P,pers.,,cfr:40373,Miercurea Ciuc,21:12,cfr:30691,Brașov,00:05,1,173,96.4,33.4,22,98/tab.36,Petru Rareș - Sf. Gheorghe - Brașov
+1934-00388,418,P,pers,,cfr:40373,Miercurea Ciuc,06:55,cfr:30691,Brașov,09:25,0,150,96.4,38.5,22,98/tab.36,Petru Rareș - Sf. Gheorghe - Brașov
+1934-00389,414,P,pers.,,cfr:40373,Miercurea Ciuc,13:57,cfr:30691,Brașov,16:45,0,168,96.4,34.4,22,98/tab.36,Petru Rareș - Sf. Gheorghe - Brașov
+1934-00390,500,P,pers.,,cfr:40373,Miercurea Ciuc,10:52,cfr:30691,Brașov,21:32,0,640,96.7,9.1,17,98/tab.36,Petru Rareș - Sf. Gheorghe - Brașov
+1934-00391,423,P,pers,,cfr:40139,Sfântu Gheorghe,14:25,cfr:42333,Brețcu Hm.,17:06,0,161,66.4,24.8,18,99/tab.37,Sfântu Gheorghe - Brețcu
+1934-00392,422,P,pers,,cfr:42333,Brețcu Hm.,04:35,cfr:30691,Brașov,08:09,0,214,99.1,27.8,25,99/tab.37 98/tab.36,Sfântu Gheorghe - Brețcu
+1934-00393,424,P,pers,,cfr:42333,Brețcu Hm.,15:05,cfr:30691,Brașov,18:58,0,233,99.1,25.5,25,99/tab.37 98/tab.36,Sfântu Gheorghe - Brețcu
+1934-00394,425,P,pers,,cfr:30691,Brașov,13:40,cfr:42058,Întorsura Buzăului Hm,14:42,0,62,37.7,36.4,6,99/tab.38,Brașov - Intorsura Buzăului
+1934-00395,427,P,pers,,cfr:30691,Brașov,20:57,cfr:42058,Întorsura Buzăului Hm,21:59,0,62,37.7,36.4,6,99/tab.38,Brașov - Intorsura Buzăului
+1934-00396,426,P,pers,,cfr:42058,Întorsura Buzăului Hm,06:00,cfr:30691,Brașov,06:58,0,58,38.1,39.4,6,99/tab.38,Brașov - Intorsura Buzăului
+1934-00397,428,P,pers,,cfr:42058,Întorsura Buzăului Hm,17:42,cfr:30691,Brașov,18:40,0,58,38.1,39.4,6,99/tab.38,Brașov - Intorsura Buzăului
+1934-00398,2133,P,mixt,,loc:9760,Agnita,04:12,cfr:31217,Sighișoara,07:40,0,208,50.0,14.4,13,100/tab.39,Sibiu - Cornățel - Sighișoara (linie îngustă)
+1934-00399,244/241,P,pers,,cfr:20658,Sibiu,05:45,cfr:31217,Sighișoara,12:03,0,378,111.1,17.6,28,100/tab.39,Sibiu - Cornățel - Sighișoara (linie îngustă)
+1934-00400,2136/2129,P,mixt,,cfr:20658,Sibiu,12:06,cfr:31217,Sighișoara,18:52,0,406,111.1,16.4,28,100/tab.39,Sibiu - Cornățel - Sighișoara (linie îngustă)
+1934-00401,2138/2131,P,mixt,,cfr:20658,Sibiu,16:48,loc:9760,Agnita,20:30,0,222,61.1,16.5,18,100/tab.39,Sibiu - Cornățel - Sighișoara (linie îngustă)
+1934-00402,2140/2141,P,mixt,,cfr:20658,Sibiu,17:30,loc:9943,Vurpăr,19:34,0,124,36.1,17.5,8,100/tab.39 100/tab.40,Sibiu - Cornățel - Sighișoara (linie îngustă)
+1934-00403,2132/2137,P,mixt,,loc:9760,Agnita,04:29,cfr:20658,Sibiu,08:02,0,213,64.7,18.2,18,100/tab.39,Sibiu - Cornățel - Sighișoara (linie îngustă)
+1934-00404,242/243,P,pers,,cfr:31217,Sighișoara,05:36,cfr:20658,Sibiu,11:56,0,380,114.8,18.1,28,100/tab.39,Sibiu - Cornățel - Sighișoara (linie îngustă)
+1934-00405,2130/2135,P,mixt,,cfr:31217,Sighișoara,12:40,cfr:20658,Sibiu,19:48,0,428,114.8,16.1,28,100/tab.39,Sibiu - Cornățel - Sighișoara (linie îngustă)
+1934-00406,2134,P,mixt,,cfr:31217,Sighișoara,16:40,loc:9760,Agnita,20:47,0,247,50.1,12.2,13,100/tab.39,Sibiu - Cornățel - Sighișoara (linie îngustă)
+1934-00407,2142,P,mixt,,loc:9943,Vurpăr,06:12,cfr:20658,Sibiu,08:40,0,148,39.6,16.0,8,100/tab.40 100/tab.39,Cornățel - Vurpăr (linie îngustă)
+1934-00408,328/331,P,pers,,cfr:31217,Sighișoara,06:37,cfr:33605,Odorhei,08:24,0,107,47.7,26.8,14,101/tab.41,Sighișoara-Odorhei
+1934-00409,3118/3115,P,mixt,,cfr:31217,Sighișoara,16:10,cfr:33605,Odorhei,18:45,0,155,47.7,18.5,14,101/tab.41,Sighișoara-Odorhei
+1934-00410,330/333,P,pers,,cfr:31217,Sighișoara,20:20,cfr:33605,Odorhei,22:03,0,103,47.7,27.8,14,101/tab.41,Sighișoara-Odorhei
+1934-00411,332/327,P,pers,,cfr:33605,Odorhei,04:48,cfr:31217,Sighișoara,06:35,0,107,48.3,27.1,13,101/tab.41,Sighișoara-Odorhei
+1934-00412,3116/3117,P,mixt,,cfr:33605,Odorhei,13:13,cfr:31217,Sighișoara,15:27,0,134,48.3,21.6,13,101/tab.41,Sighișoara-Odorhei
+1934-00413,334/329,P,pers,,cfr:33605,Odorhei,22:28,cfr:31217,Sighișoara,00:10,1,102,48.3,28.4,13,101/tab.41,Sighișoara-Odorhei
+1934-00414,335,P,pers,,cfr:31530,Blaj,05:55,cfr:34233,Praid,10:35,0,280,114.2,24.5,29,101/tab.42,Blaj-Praid
+1934-00415,339,P,pers,,cfr:31530,Blaj,11:35,cfr:34233,Praid,15:57,0,262,114.2,26.1,29,101/tab.42,Blaj-Praid
+1934-00416,337,P,pers,,cfr:31530,Blaj,17:30,cfr:34233,Praid,22:05,0,275,114.2,24.9,29,101/tab.42,Blaj-Praid
+1934-00417,336,P,pers,,cfr:34233,Praid,04:35,cfr:31530,Blaj,08:50,0,255,114.4,26.9,29,101/tab.42,Blaj-Praid
+1934-00418,340,P,pers,,cfr:34233,Praid,12:45,cfr:31530,Blaj,17:02,0,257,114.4,26.7,29,101/tab.42,Blaj-Praid
+1934-00419,338,P,pers,,cfr:34233,Praid,16:00,cfr:31530,Blaj,20:36,0,276,114.4,24.9,29,101/tab.42,Blaj-Praid
+1934-00420,213,P,pers,,cfr:20658,Sibiu,03:05,cfr:31401,Copșa Mică,04:29,0,84,48.2,34.5,11,102/tab.43,Sibiu - Copșa Mică
+1934-00421,223,P,pers,,cfr:20658,Sibiu,08:00,cfr:33746,Băile Ocna Sibiului h.,08:23,0,23,15.2,39.8,5,102/tab.43,Sibiu - Copșa Mică
+1934-00422,215,P,pers,,cfr:20658,Sibiu,09:53,cfr:31401,Copșa Mică,11:04,0,71,48.2,40.8,11,102/tab.43,Sibiu - Copșa Mică
+1934-00423,225,P,pers,,cfr:20658,Sibiu,11:30,cfr:33746,Băile Ocna Sibiului h.,11:53,0,23,15.2,39.8,5,102/tab.43,Sibiu - Copșa Mică
+1934-00424,217,P,pers,,cfr:20658,Sibiu,13:45,cfr:31401,Copșa Mică,15:08,0,83,48.2,34.9,11,102/tab.43,Sibiu - Copșa Mică
+1934-00425,227,P,pers,,cfr:20658,Sibiu,14:26,cfr:33746,Băile Ocna Sibiului h.,14:52,0,26,15.2,35.2,5,102/tab.43,Sibiu - Copșa Mică
+1934-00426,219,P,pers,,cfr:20658,Sibiu,16:45,cfr:31401,Copșa Mică,18:04,0,79,48.2,36.6,11,102/tab.43,Sibiu - Copșa Mică
+1934-00427,239,P,pers,,cfr:20658,Sibiu,18:40,cfr:33746,Băile Ocna Sibiului h.,19:03,0,23,15.2,39.8,5,102/tab.43,Sibiu - Copșa Mică
+1934-00428,221,P,pers,,cfr:20658,Sibiu,23:14,cfr:31401,Copșa Mică,00:25,1,71,48.2,40.8,11,102/tab.43,Sibiu - Copșa Mică
+1934-00429,214,P,pers,,cfr:31401,Copșa Mică,02:20,cfr:20713,Sibiu h.(210),03:50,0,90,45.5,30.3,11,102/tab.43,Copșa Mică - Sibiu
+1934-00430,216,P,pers,,cfr:31401,Copșa Mică,05:50,cfr:20713,Sibiu h.(210),07:20,0,90,45.5,30.3,11,102/tab.43,Copșa Mică - Sibiu
+1934-00431,224,P,pers,,cfr:33746,Băile Ocna Sibiului h.,08:32,cfr:20658,Sibiu,09:00,0,28,13.0,27.9,5,102/tab.43,Copșa Mică - Sibiu
+1934-00432,226,P,pers,,cfr:33746,Băile Ocna Sibiului h.,12:02,cfr:20658,Sibiu,12:30,0,28,13.0,27.9,5,102/tab.43,Copșa Mică - Sibiu
+1934-00433,218,P,pers,,cfr:31401,Copșa Mică,12:55,cfr:20713,Sibiu h.(210),14:25,0,90,45.5,30.3,11,102/tab.43,Copșa Mică - Sibiu
+1934-00434,228,P,pers,,cfr:33746,Băile Ocna Sibiului h.,14:57,cfr:20658,Sibiu,15:25,0,28,13.0,27.9,5,102/tab.43,Copșa Mică - Sibiu
+1934-00435,220,P,pers,,cfr:31401,Copșa Mică,16:50,cfr:20713,Sibiu h.(210),18:10,0,80,45.5,34.1,11,102/tab.43,Copșa Mică - Sibiu
+1934-00436,240,P,pers,,cfr:33746,Băile Ocna Sibiului h.,19:22,cfr:20658,Sibiu,19:50,0,28,13.0,27.9,5,102/tab.43,Copșa Mică - Sibiu
+1934-00437,222,P,pers,,cfr:31401,Copșa Mică,20:50,cfr:20713,Sibiu h.(210),22:12,0,82,45.5,33.3,11,102/tab.43,Copșa Mică - Sibiu
+1934-00438,247,P,pers,,cfr:20658,Sibiu,05:00,cfr:21028,Vințu de Jos,07:58,0,178,81.1,27.3,19,103/tab.44,Sibiu-Alba Iulia
+1934-00439,245,P,pers,,cfr:20658,Sibiu,12:20,cfr:21028,Vințu de Jos,15:10,0,170,81.1,28.6,19,103/tab.44,Sibiu-Alba Iulia
+1934-00440,249/254,P,pers,,cfr:20658,Sibiu,15:10,cfr:23038,Alba Iulia,19:12,0,242,91.1,22.6,20,103/tab.44,Sibiu-Alba Iulia
+1934-00441,251/248,P,pers,,cfr:23038,Alba Iulia,04:10,cfr:20713,Sibiu h.(210),08:15,0,245,94.1,23.1,20,103/tab.44,Sibiu-Alba Iulia
+1934-00442,253/250,P,pers,,cfr:23038,Alba Iulia,13:50,cfr:20713,Sibiu h.(210),17:20,0,210,94.1,26.9,20,103/tab.44,Sibiu-Alba Iulia
+1934-00443,246,P,pers,,cfr:21028,Vințu de Jos,20:55,cfr:20713,Sibiu h.(210),23:49,0,174,82.0,28.3,19,103/tab.44,Sibiu-Alba Iulia
+1934-00444,2159,P,mixt,,cfr:23038,Alba Iulia,06:36,cfr:27113,Zlatna h.,09:16,0,160,38.3,14.4,12,103/tab.45,Alba Iulia-Zlatna (linie îngustă)
+1934-00445,297,P,pers,,cfr:23038,Alba Iulia,19:00,cfr:27113,Zlatna h.,21:20,0,140,38.3,16.4,12,103/tab.45,Alba Iulia-Zlatna (linie îngustă)
+1934-00446,298,P,pers,,cfr:27101,Zlatna hcv.,06:02,cfr:23038,Alba Iulia,08:05,0,123,37.6,18.3,12,103/tab.45,Alba Iulia-Zlatna (linie îngustă)
+1934-00447,2160,P,mixt,,cfr:27101,Zlatna hcv.,12:30,cfr:23038,Alba Iulia,15:01,0,151,37.6,14.9,12,103/tab.45,Alba Iulia-Zlatna (linie îngustă)
+1934-00448,2169,P,mixt,,cfr:21092,Șibot,08:00,cfr:23105,Cugir hc.,08:32,0,32,14.8,27.8,3,103/tab.46,Șibot-Cugir
+1934-00449,2171,P,mixt,,cfr:21092,Șibot,13:10,cfr:23105,Cugir hc.,13:42,0,32,14.8,27.8,3,103/tab.46,Șibot-Cugir
+1934-00450,2173,P,mixt,,cfr:21092,Șibot,20:20,cfr:23105,Cugir hc.,20:52,0,32,14.8,27.8,3,103/tab.46,Șibot-Cugir
+1934-00451,2170,P,mixt,,cfr:23129,Cugir  Hm.,05:31,cfr:21092,Șibot,06:00,0,29,13.5,27.9,3,103/tab.46,Șibot-Cugir
+1934-00452,2172,P,mixt,,cfr:23129,Cugir  Hm.,12:06,cfr:21092,Șibot,12:35,0,29,13.5,27.9,3,103/tab.46,Șibot-Cugir
+1934-00453,2174,P,mixt,,cfr:23129,Cugir  Hm.,18:31,cfr:21092,Șibot,19:00,0,29,13.5,27.9,3,103/tab.46,Șibot-Cugir
+1934-00454,291,P,pers,,cfr:21236,Simeria,04:40,cfr:24513,Lupeni hc.,08:35,0,235,96.2,24.6,22,104/tab.47,Simeria - Petroșeni - Lupeni
+1934-00455,293,P,pers,,cfr:21236,Simeria,14:05,cfr:24513,Lupeni hc.,18:04,0,239,96.2,24.2,22,104/tab.47,Simeria - Petroșeni - Lupeni
+1934-00456,295,P,pers,,cfr:21236,Simeria,20:35,cfr:24513,Lupeni hc.,00:25,1,230,96.2,25.1,22,104/tab.47,Simeria - Petroșeni - Lupeni
+1934-00457,296,P,pers,,cfr:24513,Lupeni hc.,21:45,cfr:21236,Simeria,01:15,1,210,99.4,28.4,22,104/tab.47,Simeria - Petroșeni - Lupeni
+1934-00458,292,P,pers,,cfr:24513,Lupeni hc.,03:00,cfr:21236,Simeria,06:30,0,210,99.4,28.4,22,104/tab.47,Simeria - Petroșeni - Lupeni
+1934-00459,294,P,pers,,cfr:24513,Lupeni hc.,15:00,cfr:21236,Simeria,18:28,0,208,99.4,28.7,22,104/tab.47,Simeria - Petroșeni - Lupeni
+1934-00460,2177,P,mixt,,cfr:21236,Simeria,07:11,cfr:24771,Hunedoara h.,07:43,0,32,14.4,27.0,4,104/tab.48,Simeria - Hunedoara
+1934-00461,2179,P,mixt,,cfr:21236,Simeria,16:20,cfr:24771,Hunedoara h.,17:01,0,41,14.4,21.1,4,104/tab.48,Simeria - Hunedoara
+1934-00462,2181,P,mixt,,cfr:21236,Simeria,20:30,cfr:24771,Hunedoara h.,21:08,0,38,14.4,22.7,4,104/tab.48,Simeria - Hunedoara
+1934-00463,2178,P,mixt,,cfr:24771,Hunedoara h.,06:00,cfr:21236,Simeria,06:36,0,36,13.3,22.2,4,104/tab.48,Simeria - Hunedoara
+1934-00464,2180,P,mixt,,cfr:24771,Hunedoara h.,10:27,cfr:21236,Simeria,11:00,0,33,13.3,24.2,4,104/tab.48,Simeria - Hunedoara
+1934-00465,2182,P,mixt,,cfr:24771,Hunedoara h.,18:00,cfr:21236,Simeria,18:33,0,33,13.3,24.2,4,104/tab.48,Simeria - Hunedoara
+1934-00466,281,P,auto pers,,cfr:21834,Arad,07:00,cfr:25488,Pecica,07:31,0,31,20.2,39.1,5,105/tab.49,Arad - Pecica - Battonya
+1934-00467,283,P,auto pers,,cfr:21834,Arad,10:25,osm:n7866120111,Battonya,11:35,0,70,34.2,29.3,6,105/tab.49,Arad - Pecica - Battonya
+1934-00468,285,P,auto pers,,cfr:21834,Arad,14:20,cfr:25488,Pecica,14:53,0,33,20.2,36.7,5,105/tab.49,Arad - Pecica - Battonya
+1934-00469,287,P,auto pers,,cfr:21834,Arad,18:45,osm:n7866120111,Battonya,20:21,0,96,34.2,21.4,6,105/tab.49,Arad - Pecica - Battonya
+1934-00470,289,P,auto pers,,cfr:21834,Arad,21:25,cfr:25488,Pecica,21:58,0,33,20.2,36.7,5,105/tab.49,Arad - Pecica - Battonya
+1934-00471,290,P,auto pers,,cfr:25488,Pecica,05:45,cfr:21834,Arad,06:20,0,35,21.0,36.0,5,105/tab.49,Arad - Pecica - Battonya
+1934-00472,282,P,auto pers,,cfr:25488,Pecica,07:42,cfr:21834,Arad,08:14,0,32,21.0,39.4,5,105/tab.49,Arad - Pecica - Battonya
+1934-00473,284,P,auto pers,,osm:n7866120111,Battonya,11:55,cfr:21834,Arad,13:06,0,71,37.9,32.0,6,105/tab.49,Arad - Pecica - Battonya
+1934-00474,286,P,auto pers,,cfr:25488,Pecica,15:14,cfr:21834,Arad,15:50,0,36,21.0,35.0,5,105/tab.49,Arad - Pecica - Battonya
+1934-00475,288,P,auto pers,,osm:n7866120111,Battonya,18:39,cfr:21834,Arad,20:14,0,95,37.9,23.9,6,105/tab.49,Arad - Pecica - Battonya
+1934-00476,373,P,pers,,cfr:21834,Arad,02:10,cfr:32663,Oradea,05:55,0,225,122.1,32.6,20,105/tab.50,Arad - Oradea
+1934-00477,3164/3167,P,mixt,,cfr:35407,Salonta,06:10,cfr:32663,Oradea,07:45,0,95,40.0,25.2,9,105/tab.50,Arad - Oradea
+1934-00478,3166/3169,P,mixt,,cfr:35407,Salonta,14:02,cfr:32663,Oradea,15:30,0,88,40.0,27.2,9,105/tab.50,Arad - Oradea
+1934-00479,377,P,pers,,cfr:21834,Arad,14:31,cfr:32663,Oradea,17:42,0,191,122.1,38.3,20,105/tab.50,Arad - Oradea
+1934-00480,379,P,pers,,cfr:21834,Arad,20:30,cfr:32663,Oradea,23:47,0,197,122.1,37.2,20,105/tab.50,Arad - Oradea
+1934-00481,374,P,pers,,cfr:32663,Oradea,03:00,cfr:21834,Arad,06:12,0,192,121.3,37.9,20,105/tab.50,Arad - Oradea
+1934-00482,3168/3163,P,mixt,,cfr:32663,Oradea,06:05,cfr:34609,Holod,10:25,0,260,96.8,22.3,20,105/tab.50 115/tab.70,Arad - Oradea
+1934-00483,376,P,pers,,cfr:32663,Oradea,07:50,cfr:21834,Arad,10:55,0,185,121.3,39.4,20,105/tab.50,Arad - Oradea
+1934-00484,378,P,pers,,cfr:32663,Oradea,12:25,cfr:21834,Arad,15:43,0,198,121.3,36.8,20,105/tab.50,Arad - Oradea
+1934-00485,3170/3165,P,mixt,,cfr:32663,Oradea,16:10,cfr:34609,Holod,20:05,0,235,96.8,24.7,20,105/tab.50 115/tab.70,Arad - Oradea
+1934-00486,380,P,pers,,cfr:32663,Oradea,20:25,cfr:21834,Arad,23:42,0,197,121.3,37.0,20,105/tab.50,Arad - Oradea
+1934-00487,375,P,pers,,cfr:21834,Arad,07:03,cfr:32663,Oradea,10:28,0,205,122.5,35.8,20,106/tab.51 105/tab.50,Arad - Sântana - Brad
+1934-00488,381,P,pers,,cfr:35184,Sântana,07:43,cfr:36126,Brad,12:55,0,312,148.0,28.5,30,106/tab.51,Arad - Sântana - Brad
+1934-00489,M 301,P,auto pers,,cfr:21834,Arad,10:12,cfr:35639,Ineu,12:34,0,142,68.5,29.0,14,106/tab.51,Arad - Sântana - Brad
+1934-00490,383,P,pers,,cfr:21834,Arad,13:15,cfr:36126,Brad,18:58,0,343,173.7,30.4,34,106/tab.51,Arad - Sântana - Brad
+1934-00491,385,P,pers,,cfr:21834,Arad,17:30,cfr:36126,Brad,23:05,0,335,173.7,31.1,34,106/tab.51,Arad - Sântana - Brad
+1934-00492,387,P,pers,,cfr:35823,Gurahonț,05:00,cfr:36126,Brad,06:55,0,115,55.0,28.7,11,106/tab.51,Arad - Sântana - Brad
+1934-00493,382,P,pers,,cfr:36126,Brad,02:20,cfr:21834,Arad,07:45,0,325,170.8,31.5,33,106/tab.51,Arad - Sântana - Brad
+1934-00494,384,P,pers,,cfr:36126,Brad,07:30,cfr:21834,Arad,13:10,0,340,169.7,30.0,34,106/tab.51,Arad - Sântana - Brad
+1934-00495,M 302,P,auto pers,,cfr:35639,Ineu,13:42,cfr:35184,Sântana,15:00,0,78,39.8,30.6,9,106/tab.51,Arad - Sântana - Brad
+1934-00496,386,P,pers,,cfr:36126,Brad,14:30,cfr:21834,Arad,20:06,0,336,169.7,30.3,34,106/tab.51,Arad - Sântana - Brad
+1934-00497,388,P,pers,,cfr:36126,Brad,17:40,cfr:35823,Gurahonț,19:36,0,116,55.0,28.5,12,106/tab.51,Arad - Sântana - Brad
+1934-00498,M 303,P,auto pers,,cfr:35639,Ineu,09:20,cfr:36322,Cermei hcv,09:50,0,30,12.6,25.2,3,106/tab.52,Ineu-Cermei
+1934-00499,M 305,P,auto pers,,cfr:35639,Ineu,12:37,cfr:36322,Cermei hcv,13:07,0,30,12.6,25.2,3,106/tab.52,Ineu-Cermei
+1934-00500,M 307,P,auto pers,,cfr:35639,Ineu,19:42,cfr:36322,Cermei hcv,20:12,0,30,12.6,25.2,3,106/tab.52,Ineu-Cermei
+1934-00501,M 304,P,auto pers,,cfr:36322,Cermei hcv,05:10,cfr:35639,Ineu,05:41,0,31,16.2,31.3,3,106/tab.52,Ineu-Cermei
+1934-00502,M 306,P,auto pers,,cfr:36322,Cermei hcv,13:08,cfr:35639,Ineu,13:38,0,30,16.2,32.3,3,106/tab.52,Ineu-Cermei
+1934-00503,M 308,P,auto pers,,cfr:36322,Cermei hcv,17:20,cfr:35639,Ineu,17:51,0,31,16.2,31.3,3,106/tab.52,Ineu-Cermei
+1934-00504,M301,P,auto pers.,,cfr:21834,Arad,10:12,cfr:35184,Sântana,10:55,0,43,24.1,33.6,5,107/tab.53,Arad-Sântana-Otlaca
+1934-00505,M309,P,auto pers.,,cfr:35184,Sântana,11:05,cfr:36437,Șiclau h.,12:15,0,70,34.0,29.1,8,107/tab.53,Arad-Sântana-Otlaca
+1934-00506,M311,P,auto pers.,,cfr:21834,Arad,18:54,cfr:36437,Șiclau h.,20:45,0,111,58.1,31.4,11,107/tab.53,Arad-Sântana-Otlaca
+1934-00507,M310,P,auto pers.,,cfr:36437,Șiclau h.,05:11,cfr:21834,Arad,06:58,0,107,57.0,32.0,11,107/tab.53,Arad-Sântana-Otlaca
+1934-00508,M312,P,auto pers.,,cfr:36437,Șiclau h.,14:39,cfr:21834,Arad,16:35,0,116,57.0,29.5,12,107/tab.53,Arad-Sântana-Otlaca
+1934-00509,3121,P,mixt,,cfr:31774,Războieni,07:02,loc:8198,Uioara de Sus,07:14,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00510,3123,P,mixt,,cfr:31774,Războieni,09:00,loc:8198,Uioara de Sus,09:12,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00511,3125,P,mixt,,cfr:31774,Războieni,10:45,loc:8198,Uioara de Sus,10:57,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00512,3127,P,mixt,,cfr:31774,Războieni,14:10,loc:8198,Uioara de Sus,14:22,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00513,3129,P,mixt,,cfr:31774,Războieni,15:48,loc:8198,Uioara de Sus,16:00,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00514,3131,P,mixt,,cfr:31774,Războieni,18:38,loc:8198,Uioara de Sus,18:50,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00515,3122,P,mixt,,loc:8198,Uioara de Sus,08:20,cfr:31774,Războieni,08:32,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00516,3124,P,mixt,,loc:8198,Uioara de Sus,09:58,cfr:31774,Războieni,10:10,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00517,3126,P,mixt,,loc:8198,Uioara de Sus,13:28,cfr:31774,Războieni,13:40,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00518,3128,P,mixt,,loc:8198,Uioara de Sus,14:50,cfr:31774,Războieni,15:02,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00519,3130,P,mixt,,loc:8198,Uioara de Sus,17:58,cfr:31774,Războieni,18:10,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00520,3132,P,mixt,,loc:8198,Uioara de Sus,21:20,cfr:31774,Războieni,21:32,0,12,3.8,19.1,2,107/tab.54,Războieni-Uioara
+1934-00521,3133,P,mixt,,cfr:31827,Câmpia Turzii,07:25,osm:n8006723773,Turda,07:48,0,23,9.0,23.4,2,107/tab.55,Câmpia Turzii-Turda
+1934-00522,3135,P,mixt,,cfr:31827,Câmpia Turzii,08:40,osm:n8006723773,Turda,08:55,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00523,3137,P,mixt,,cfr:31827,Câmpia Turzii,11:02,osm:n8006723773,Turda,11:17,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00524,3139,P,mixt,,cfr:31827,Câmpia Turzii,13:40,osm:n8006723773,Turda,13:55,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00525,3141,P,mixt,,cfr:31827,Câmpia Turzii,16:05,osm:n8006723773,Turda,16:20,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00526,3143,P,mixt,,cfr:31827,Câmpia Turzii,18:55,osm:n8006723773,Turda,19:10,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00527,3145,P,mixt,,cfr:31827,Câmpia Turzii,22:40,osm:n8006723773,Turda,22:55,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00528,3134,P,mixt,,osm:n8006723773,Turda,05:25,cfr:31827,Câmpia Turzii,05:40,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00529,3136,P,mixt,,osm:n8006723773,Turda,08:00,cfr:31827,Câmpia Turzii,08:15,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00530,3138,P,mixt,,osm:n8006723773,Turda,09:50,cfr:31827,Câmpia Turzii,10:05,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00531,3140,P,mixt,,osm:n8006723773,Turda,13:02,cfr:31827,Câmpia Turzii,13:17,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00532,3142,P,mixt,,osm:n8006723773,Turda,14:32,cfr:31827,Câmpia Turzii,14:55,0,23,9.0,23.4,2,107/tab.55,Câmpia Turzii-Turda
+1934-00533,3144,P,mixt,,osm:n8006723773,Turda,18:15,cfr:31827,Câmpia Turzii,18:30,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00534,3146,P,mixt,,osm:n8006723773,Turda,19:55,cfr:31827,Câmpia Turzii,20:10,0,15,9.0,35.9,2,107/tab.55,Câmpia Turzii-Turda
+1934-00535,343,P,pers,,osm:n8006723773,Turda,07:53,osm:n3715615983,Abrud,13:04,0,311,93.0,17.9,21,108/tab.56,Turda - Abrud (linie îngustă)
+1934-00536,345,P,pers,,osm:n8006723773,Turda,16:33,osm:n3715615983,Abrud,21:45,0,312,93.0,17.9,21,108/tab.56,Turda - Abrud (linie îngustă)
+1934-00537,344,P,pers,,osm:n3715615983,Abrud,04:44,osm:n8006723773,Turda,09:45,0,301,98.7,19.7,21,108/tab.56,Turda - Abrud (linie îngustă)
+1934-00538,346,P,pers,,osm:n3715615983,Abrud,14:17,osm:n8006723773,Turda,19:22,0,305,98.7,19.4,21,108/tab.56,Turda - Abrud (linie îngustă)
+1934-00539,3171,P,mixt,,cfr:944,Salonta Fr.,06:38,cfr:09446,Kotegyan,07:05,0,27,0.6,1.4,2,108/tab.57,Salonta Mare - Kötegyán
+1934-00540,3173,P,mixt,,cfr:944,Salonta Fr.,14:30,cfr:09446,Kotegyan,14:57,0,27,0.6,1.4,2,108/tab.57,Salonta Mare - Kötegyán
+1934-00541,3172,P,mixt,,cfr:09446,Kotegyan,07:28,cfr:944,Salonta Fr.,07:55,0,27,0.6,1.4,2,108/tab.57,Salonta Mare - Kötegyán
+1934-00542,3174,P,mixt,,cfr:09446,Kotegyan,16:10,cfr:944,Salonta Fr.,16:37,0,27,0.6,1.4,2,108/tab.57,Salonta Mare - Kötegyán
+1934-00543,3188/3183,P,mixt,,cfr:32663,Oradea,05:00,cfr:32833,Cheresig h.,06:10,0,70,24.3,20.8,7,108/tab.58,Oradea - Cheresig
+1934-00544,3190/3185,P,mixt,,cfr:32663,Oradea,15:00,cfr:32833,Cheresig h.,16:12,0,72,24.3,20.2,7,108/tab.58,Oradea - Cheresig
+1934-00545,3184/3187,P,mixt,,cfr:32833,Cheresig h.,06:15,cfr:32663,Oradea,07:25,0,70,27.1,23.2,7,108/tab.58,Oradea - Cheresig
+1934-00546,3186/3189,P,mixt,,cfr:32833,Cheresig h.,16:15,cfr:32663,Oradea,17:25,0,70,27.1,23.2,7,108/tab.58,Oradea - Cheresig
+1934-00547,M 411,P,auto pers,,cfr:32015,Cluj Napoca,01:25,cfr:41145,Dej Triaj,02:47,0,82,61.7,45.1,10,109/tab.59,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00548,M 413,P,pers auto,,cfr:32015,Cluj Napoca,04:00,cfr:41145,Dej Triaj,05:23,0,83,61.7,44.6,10,109/tab.59,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00549,M 415,P,auto pers,,cfr:32015,Cluj Napoca,06:00,cfr:41145,Dej Triaj,07:25,0,85,61.7,43.5,12,109/tab.59,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00550,479/478,P,pers,,cfr:41523,Ulmeni Sălaj,06:00,cfr:45452,Satu Mare,09:25,0,205,94.4,27.6,18,109/tab.59 111/tab.60,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00551,434/429,P,pers,,cfr:32015,Cluj Napoca,07:40,cfr:45452,Satu Mare,16:40,0,540,262.7,29.2,50,109/tab.59 111/tab.60,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00552,M 417,P,auto pers,,cfr:32015,Cluj Napoca,10:06,cfr:41145,Dej Triaj,11:26,0,80,61.7,46.3,10,109/tab.59,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00553,M 464/M 465,P,auto pers,,cfr:41523,Ulmeni Sălaj,11:55,cfr:41638,Baia Mare,12:55,0,60,32.5,32.5,7,109/tab.59,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00554,M 419,P,auto pers,,cfr:32015,Cluj Napoca,12:35,cfr:41145,Dej Triaj,13:55,0,80,61.7,46.3,12,109/tab.59,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00555,436/431,P,pers,,cfr:32015,Cluj Napoca,14:39,cfr:45452,Satu Mare,23:20,0,521,262.7,30.2,49,109/tab.59 111/tab.60,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00556,M 421,P,auto pers,,cfr:32015,Cluj Napoca,17:05,cfr:41145,Dej Triaj,18:44,0,99,61.7,37.4,11,109/tab.59,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00557,M 423,P,auto pers,,cfr:32015,Cluj Napoca,19:20,cfr:41145,Dej Triaj,20:55,0,95,61.7,39.0,12,109/tab.59,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00558,M 425,P,auto pers,,cfr:32015,Cluj Napoca,21:35,cfr:41145,Dej Triaj,22:55,0,80,61.7,46.3,10,109/tab.59,Cluj - Apahida - Dej - Jibou - Baia Mare
+1934-00559,M 412,P,auto pers,,cfr:41145,Dej Triaj,05:24,cfr:32015,Cluj Napoca,07:07,0,103,67.2,39.1,13,110/tab.59,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00560,M 414,P,auto pers,,cfr:41145,Dej Triaj,08:16,cfr:32015,Cluj Napoca,09:40,0,84,67.6,48.3,10,110/tab.59,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00561,4140/4133,P,mixt,,cfr:41523,Ulmeni Sălaj,05:45,cfr:44240,Zalău Nord,07:37,0,112,52.5,28.1,11,110/tab.59 113/tab.63,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00562,M 416,P,auto pers,,cfr:41145,Dej Triaj,10:18,cfr:32015,Cluj Napoca,11:40,0,82,67.6,49.5,10,110/tab.59,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00563,M 418,P,auto pers,,cfr:41145,Dej Triaj,12:47,cfr:32015,Cluj Napoca,14:13,0,86,66.6,46.4,12,110/tab.59,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00564,M 463/M 466,P,auto pers,,cfr:41638,Baia Mare,07:10,cfr:41523,Ulmeni Sălaj,08:08,0,58,29.9,31.0,7,110/tab.59,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00565,M 420,P,auto pers,,cfr:41145,Dej Triaj,15:00,cfr:32015,Cluj Napoca,16:24,0,84,68.3,48.8,11,110/tab.59,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00566,M 422,P,auto pers,,cfr:41145,Dej Triaj,17:06,cfr:32015,Cluj Napoca,18:31,0,85,67.6,47.7,10,110/tab.59,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00567,M 424,P,auto pers,,cfr:41145,Dej Triaj,19:50,cfr:32015,Cluj Napoca,21:11,0,81,66.6,49.3,11,110/tab.59,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00568,M 426,P,auto pers,,cfr:41145,Dej Triaj,21:28,cfr:32015,Cluj Napoca,22:52,0,84,67.6,48.3,10,110/tab.59,Baia Mare - Jibou - Dej - Apahida - Cluj
+1934-00569,M. 463/M. 466,P,auto pers,,cfr:45452,Satu Mare,05:10,cfr:41638,Baia Mare,07:00,0,110,59.7,32.5,12,111/tab.60,Satu Mare - Baia Mare - Baia Sprie
+1934-00570,481,P,pers,,cfr:45452,Satu Mare,07:45,cfr:41638,Baia Mare,09:58,0,133,60.4,27.3,13,111/tab.60,Satu Mare - Baia Mare - Baia Sprie
+1934-00571,435/432,P,pers,,cfr:45452,Satu Mare,10:50,cfr:32015,Cluj Napoca,19:40,0,530,259.8,29.4,48,111/tab.60 110/tab.59,Satu Mare - Baia Mare - Baia Sprie
+1934-00572,M. 467,P,auto pers,,cfr:45452,Satu Mare,15:15,cfr:41638,Baia Mare,17:10,0,115,60.4,31.5,13,111/tab.60,Satu Mare - Baia Mare - Baia Sprie
+1934-00573,477/480,P,pers,,cfr:45452,Satu Mare,16:42,cfr:41523,Ulmeni Sălaj,20:05,0,203,89.6,26.5,18,111/tab.60 110/tab.59,Satu Mare - Baia Mare - Baia Sprie
+1934-00574,483,P,pers,,cfr:45452,Satu Mare,19:15,cfr:41638,Baia Mare,21:19,0,124,60.4,29.2,13,111/tab.60,Satu Mare - Baia Mare - Baia Sprie
+1934-00575,433/430,P,pers,,cfr:45452,Satu Mare,23:50,cfr:32015,Cluj Napoca,08:36,1,526,260.4,29.7,49,111/tab.60 110/tab.59,Satu Mare - Baia Mare - Baia Sprie
+1934-00576,482,P,pers,,cfr:41638,Baia Mare,05:20,cfr:45452,Satu Mare,07:20,0,120,61.9,30.9,13,111/tab.60,Baia Sprie - Baia Mare - Satu Mare
+1934-00577,484,P,pers,,cfr:41638,Baia Mare,11:10,cfr:45452,Satu Mare,13:15,0,125,61.9,29.7,13,111/tab.60,Baia Sprie - Baia Mare - Satu Mare
+1934-00578,464/465,P,auto pers,,cfr:41638,Baia Mare,13:05,cfr:45452,Satu Mare,14:45,0,100,61.9,37.1,12,111/tab.60,Baia Sprie - Baia Mare - Satu Mare
+1934-00579,468,P,pers,,cfr:41638,Baia Mare,17:20,cfr:45452,Satu Mare,18:57,0,97,61.9,38.3,12,111/tab.60,Baia Sprie - Baia Mare - Satu Mare
+1934-00580,4119,P,mixt,,cfr:41145,Dej Triaj,05:33,cfr:42955,Bistrița h.,08:38,0,185,59.3,19.2,16,112/tab.61,Dej - Bistrița Bârgăului
+1934-00581,4121,P,mixt,,cfr:42955,Bistrița h.,09:06,cfr:43090,Bistrița Bârgăului h.,10:52,0,106,30.0,17.0,7,112/tab.61,Dej - Bistrița Bârgăului
+1934-00582,463,P,pers,,cfr:41145,Dej Triaj,09:43,cfr:42955,Bistrița h.,12:06,0,143,59.3,24.9,16,112/tab.61,Dej - Bistrița Bârgăului
+1934-00583,4123,P,mixt,,cfr:42955,Bistrița h.,12:33,cfr:43090,Bistrița Bârgăului h.,14:20,0,107,30.0,16.8,7,112/tab.61,Dej - Bistrița Bârgăului
+1934-00584,465,P,pers,,cfr:41145,Dej Triaj,16:45,cfr:42955,Bistrița h.,19:14,0,149,59.3,23.9,16,112/tab.61,Dej - Bistrița Bârgăului
+1934-00585,4125,P,mixt,,cfr:42955,Bistrița h.,19:40,cfr:43088,Prundul Bârgaului hc.,21:05,0,85,24.0,16.9,6,112/tab.61,Dej - Bistrița Bârgăului
+1934-00586,4128,P,mixt,,cfr:43088,Prundul Bârgaului hc.,04:55,cfr:42955,Bistrița h.,05:54,0,59,24.0,24.4,6,112/tab.61,Dej - Bistrița Bârgăului
+1934-00587,46,P,pers,,cfr:42955,Bistrița h.,05:58,cfr:41145,Dej Triaj,08:06,0,128,61.2,28.7,16,112/tab.61,Dej - Bistrița Bârgăului
+1934-00588,466,P,pers,,cfr:42955,Bistrița h.,12:22,cfr:41145,Dej Triaj,14:40,0,138,61.2,26.6,16,112/tab.61,Dej - Bistrița Bârgăului
+1934-00589,4122,P,mixt,,cfr:43090,Bistrița Bârgăului h.,12:48,cfr:42955,Bistrița h.,14:34,0,106,28.7,16.3,7,112/tab.61,Dej - Bistrița Bârgăului
+1934-00590,4120,P,mixt,,cfr:42955,Bistrița h.,15:00,cfr:41145,Dej Triaj,17:53,0,173,61.2,21.2,16,112/tab.61,Dej - Bistrița Bârgăului
+1934-00591,4124,P,mixt,,cfr:43090,Bistrița Bârgăului h.,15:00,cfr:43088,Prundul Bârgaului hc.,15:22,0,22,4.7,12.9,2,112/tab.61,Dej - Bistrița Bârgăului
+1934-00592,4126,P,mixt,,cfr:43088,Prundul Bârgaului hc.,21:08,cfr:42955,Bistrița h.,22:17,0,69,24.0,20.9,6,112/tab.61,Dej - Bistrița Bârgăului
+1934-00593,4129,P,mixt,,cfr:41054,Beclean pe Someș,11:04,osm:n7834458748,Anieș,15:55,0,291,65.4,13.5,13,113/tab.62,Beclean-Rodna Veche
+1934-00594,4131,P,mixt,,cfr:41054,Beclean pe Someș,18:11,osm:n7834446807,Rodna Veche,22:05,0,234,67.4,17.3,14,113/tab.62,Beclean-Rodna Veche
+1934-00595,4130,P,mixt,,osm:n7834446807,Rodna Veche,03:58,cfr:41054,Beclean pe Someș,06:54,0,176,68.5,23.3,14,113/tab.62,Beclean-Rodna Veche
+1934-00596,4132,P,mixt,,osm:n7834446807,Rodna Veche,12:35,cfr:41054,Beclean pe Someș,16:06,0,211,68.5,19.5,14,113/tab.62,Beclean-Rodna Veche
+1934-00597,4135,P,mixt,,cfr:41444,Jibou,12:30,cfr:44240,Zalău Nord,13:40,0,70,26.0,22.3,5,113/tab.63,Jibou-Zalău
+1934-00598,4137,P,mixt,,cfr:41444,Jibou,19:25,cfr:44240,Zalău Nord,20:30,0,65,26.0,24.0,5,113/tab.63,Jibou-Zalău
+1934-00599,4134,P,mixt,,cfr:44240,Zalău Nord,03:00,cfr:41523,Ulmeni Sălaj,05:23,0,143,41.7,17.5,11,113/tab.63 109/tab.59,Jibou-Zalău
+1934-00600,4136,P,pers,,cfr:44240,Zalău Nord,10:45,cfr:41444,Jibou,11:50,0,65,15.9,14.7,5,113/tab.63,Jibou-Zalău
+1934-00601,4138,P,mixt,,cfr:44240,Zalău Nord,14:05,cfr:41444,Jibou,15:10,0,65,15.9,14.7,5,113/tab.63,Jibou-Zalău
+1934-00602,M 463,P,auto pers,,cfr:41523,Ulmeni Sălaj,08:15,osm:n7826107184,Cehu Silvaniei,08:55,0,40,20.3,30.5,4,113/tab.64,Ulmeni Sălaj-Cehul Silvaniei
+1934-00603,4141,P,mixt,,cfr:41523,Ulmeni Sălaj,20:25,osm:n7826107184,Cehu Silvaniei,21:20,0,55,20.3,22.2,4,113/tab.64,Ulmeni Sălaj-Cehul Silvaniei
+1934-00604,4142,P,mixt,,osm:n7826107184,Cehu Silvaniei,04:50,cfr:41523,Ulmeni Sălaj,05:40,0,50,24.8,29.7,4,113/tab.64,Ulmeni Sălaj-Cehul Silvaniei
+1934-00605,M 464,P,auto pers,,osm:n7826107184,Cehu Silvaniei,11:05,cfr:41523,Ulmeni Sălaj,11:45,0,40,24.8,37.1,4,113/tab.64,Ulmeni Sălaj-Cehul Silvaniei
+1934-00606,4145,P,mixt,,cfr:41638,Baia Mare,09:30,loc:7186,Firiza,10:00,0,30,11.4,22.8,4,113/tab.65,Baia Mare-Firiza de Jos
+1934-00607,4146,P,mixt,,loc:7186,Firiza,12:03,cfr:41638,Baia Mare,12:30,0,27,8.4,18.7,4,113/tab.65,Baia Mare-Firiza de Jos
+1934-00608,3147,P,mixt,,cfr:32261,Huedin,05:00,loc:6136,Călățele,06:00,0,60,14.5,14.5,5,114/tab.66,Huedin - Călățele
+1934-00609,3149,P,mixt,,cfr:32261,Huedin,13:10,loc:6136,Călățele,14:11,0,61,14.5,14.2,5,114/tab.66,Huedin - Călățele
+1934-00610,3151,P,mixt,,cfr:32261,Huedin,19:20,loc:6136,Călățele,20:19,0,59,14.5,14.7,5,114/tab.66,Huedin - Călățele
+1934-00611,3148,P,mixt,,loc:6136,Călățele,07:08,cfr:32261,Huedin,07:53,0,45,18.4,24.5,5,114/tab.66,Huedin - Călățele
+1934-00612,3150,P,mixt,,loc:6136,Călățele,17:07,cfr:32261,Huedin,17:50,0,43,18.4,25.7,5,114/tab.66,Huedin - Călățele
+1934-00613,3152,P,mixt,,loc:6136,Călățele,21:11,cfr:32261,Huedin,21:54,0,43,18.4,25.7,5,114/tab.66,Huedin - Călățele
+1934-00614,3158/3155,P,mixt,,cfr:32663,Oradea,02:30,cfr:34790,Vașcău,08:55,0,385,113.3,17.7,29,114/tab.67,Oradea - Holod - Vașcău
+1934-00615,3160/3161,P,mixt,,cfr:32663,Oradea,08:05,cfr:34790,Vașcău,16:00,0,475,113.3,14.3,29,114/tab.67,Oradea - Holod - Vașcău
+1934-00616,352/349,P,pers,,cfr:32663,Oradea,18:30,cfr:34790,Vașcău,23:13,0,283,113.3,24.0,30,114/tab.67,Oradea - Holod - Vașcău
+1934-00617,350/351,P,pers,,cfr:34790,Vașcău,02:20,cfr:32663,Oradea,07:00,0,280,114.1,24.4,30,114/tab.67,Oradea - Holod - Vașcău
+1934-00618,3156/3157,P,mixt,,cfr:34790,Vașcău,06:00,cfr:32663,Oradea,13:50,0,470,114.1,14.6,31,114/tab.67,Oradea - Holod - Vașcău
+1934-00619,3162/3159,P,mixt,,cfr:34790,Vașcău,14:10,cfr:32663,Oradea,21:20,0,430,114.1,15.9,31,114/tab.67,Oradea - Holod - Vașcău
+1934-00620,364/353,P,pers,,cfr:32663,Oradea,09:15,osm:p2_160,Băile Felix,09:55,0,40,14.3,21.5,4,115/tab.68,Oradea - Băile Felix
+1934-00621,354/363,P,pers,,osm:n2017968766,Rontău,11:26,cfr:32663,Oradea,11:55,0,29,12.4,25.6,4,115/tab.68 115/tab.68,Oradea - Băile Felix
+1934-00622,366/355,P,pers,,cfr:32663,Oradea,14:00,osm:n2017968766,Rontău,14:22,0,22,10.3,28.2,3,115/tab.68,Oradea - Băile Felix
+1934-00623,368/357,P,pers,,cfr:32663,Oradea,14:28,osm:p2_160,Băile Felix,14:51,0,23,14.3,37.4,3,115/tab.68,Oradea - Băile Felix
+1934-00624,370/359,P,pers,,cfr:32663,Oradea,15:50,osm:n2017968766,Rontău,16:25,0,35,16.1,27.5,5,115/tab.68 115/tab.68,Oradea - Băile Felix
+1934-00625,372/361,P,pers,,cfr:32663,Oradea,17:32,osm:p2_160,Băile Felix,17:56,0,24,14.3,35.8,4,115/tab.68,Oradea - Băile Felix
+1934-00626,362/371,P,pers,,osm:n2017968766,Rontău,19:40,osm:p2_160,Băile Felix,19:45,0,5,1.0,12.0,2,115/tab.68,Oradea - Băile Felix
+1934-00627,364/353,P,pers,,osm:n7248661988,Băile Felix,09:44,osm:n2017968766,Rontău,09:49,0,5,1.7,20.8,2,115/tab.68,Oradea - Băile Felix
+1934-00628,356/365,P,pers,,osm:n2017968766,Rontău,14:26,cfr:32663,Oradea,14:48,0,22,9.0,24.5,3,115/tab.68,Oradea - Băile Felix
+1934-00629,358/367,P,pers,,osm:n7248661988,Băile Felix,14:56,cfr:32663,Oradea,15:46,0,50,13.7,16.5,6,115/tab.68,Oradea - Băile Felix
+1934-00630,360/369,P,pers,,osm:n7248661988,Băile Felix,16:35,cfr:32663,Oradea,17:00,0,25,10.7,25.8,4,115/tab.68,Oradea - Băile Felix
+1934-00631,362/371,P,pers,,osm:n7248661988,Băile Felix,17:59,cfr:32663,Oradea,20:10,0,131,16.5,7.6,7,115/tab.68,Oradea - Băile Felix
+1934-00632,3182/3179,P,mixt,,cfr:34609,Holod,20:25,loc:6674,Dobrești,21:20,0,55,14.4,15.7,5,115/tab.69,Holod - Dobrești în Bihor
+1934-00633,3180/3181,P,mixt,,loc:6674,Dobrești,02:30,cfr:34609,Holod,03:20,0,50,18.0,21.6,5,115/tab.69,Holod - Dobrești în Bihor
+1934-00634,3164/3167,P,mixt,,cfr:34609,Holod,03:45,cfr:944,Salonta Fr.,06:10,0,145,57.2,23.7,12,115/tab.70,Holod - Salonta Mare
+1934-00635,3166/3169,P,mtxi,,cfr:34609,Holod,11:30,cfr:944,Salonta Fr.,14:02,0,152,57.2,22.6,12,115/tab.70,Holod - Salonta Mare
+1934-00636,3176/3177,P,mixt,,cfr:34609,Holod,19:00,cfr:944,Salonta Fr.,21:25,0,145,57.2,23.7,12,115/tab.70,Holod - Salonta Mare
+1934-00637,3178/3175,P,mixt,,cfr:35407,Salonta,22:45,cfr:34609,Holod,01:16,1,151,57.5,22.9,12,115/tab.70,Holod - Salonta Mare
+1934-00638,4153,P,mixt,,cfr:44563,Șimleu Silvaniei,04:50,cfr:44343,Sărmășag h.,05:30,0,40,16.0,24.0,4,116/tab.71,Săcuieni-Sărmășag
+1934-00639,487,P,pers,,cfr:33007,Sacuieni hc,05:10,cfr:44563,Șimleu Silvaniei,07:50,0,160,523.2,196.2,15,116/tab.71,Săcuieni-Sărmășag
+1934-00640,4155,P,mixt,,cfr:44563,Șimleu Silvaniei,07:55,cfr:44343,Sărmășag h.,08:35,0,40,16.0,24.0,4,116/tab.71,Săcuieni-Sărmășag
+1934-00641,4149,P,mixt,,cfr:33007,Sacuieni hc,10:30,cfr:44563,Șimleu Silvaniei,14:30,0,240,523.2,130.8,15,116/tab.71,Săcuieni-Sărmășag
+1934-00642,4157,P,mixt,,cfr:44563,Șimleu Silvaniei,14:50,cfr:44343,Sărmășag h.,15:30,0,40,16.0,24.0,4,116/tab.71,Săcuieni-Sărmășag
+1934-00643,453,P,pers,,cfr:33007,Sacuieni hc,13:30,cfr:44563,Șimleu Silvaniei,16:20,0,170,523.2,184.6,15,116/tab.71,Săcuieni-Sărmășag
+1934-00644,4151,P,mixt,,cfr:33007,Sacuieni hc,16:10,cfr:44563,Șimleu Silvaniei,19:35,0,205,523.2,153.1,15,116/tab.71,Săcuieni-Sărmășag
+1934-00645,4159,P,mixt,,cfr:44563,Șimleu Silvaniei,19:50,cfr:44343,Sărmășag h.,20:30,0,40,16.0,24.0,4,116/tab.71,Săcuieni-Sărmășag
+1934-00646,488,P,pers,,cfr:44563,Șimleu Silvaniei,03:40,cfr:45098,Săcuieni Bihor h.,06:20,0,160,71.0,26.6,16,116/tab.71,Sărmășag - Săcuieni
+1934-00647,4154,P,mixt,,cfr:44343,Sărmășag h.,06:10,cfr:44563,Șimleu Silvaniei,06:50,0,40,16.7,25.0,4,116/tab.71,Sărmășag - Săcuieni
+1934-00648,454,P,pers,,cfr:44563,Șimleu Silvaniei,07:15,cfr:45098,Săcuieni Bihor h.,09:54,0,159,71.0,26.8,16,116/tab.71,Sărmășag - Săcuieni
+1934-00649,4156,P,mixt,,cfr:44343,Sărmășag h.,09:00,cfr:44563,Șimleu Silvaniei,09:40,0,40,16.7,25.0,4,116/tab.71,Sărmășag - Săcuieni
+1934-00650,4150,P,mixt,,cfr:44563,Șimleu Silvaniei,12:05,cfr:45098,Săcuieni Bihor h.,15:45,0,220,71.0,19.4,16,116/tab.71,Sărmășag - Săcuieni
+1934-00651,4158,P,mixt,,cfr:44343,Sărmășag h.,16:20,cfr:44563,Șimleu Silvaniei,17:00,0,40,16.7,25.0,4,116/tab.71,Sărmășag - Săcuieni
+1934-00652,4152,P,mixt,,cfr:44563,Șimleu Silvaniei,17:10,cfr:45098,Săcuieni Bihor h.,20:55,0,225,71.0,18.9,16,116/tab.71,Sărmășag - Săcuieni
+1934-00653,4160,P,mixt,,cfr:44343,Sărmășag h.,21:00,cfr:44563,Șimleu Silvaniei,21:40,0,40,16.7,25.0,4,116/tab.71,Sărmășag - Săcuieni
+1934-00654,441/444,P,pers,,cfr:32663,Oradea,03:45,cfr:45452,Satu Mare,07:10,0,205,144.3,42.2,26,117/tab.72,Oradea-Satu Mare-Sighetul
+1934-00655,445,P,pers,,cfr:32663,Oradea,08:20,cfr:45452,Satu Mare,11:40,0,200,144.3,43.3,26,117/tab.72,Oradea-Satu Mare-Sighetul
+1934-00656,449,P,pers,,cfr:32663,Oradea,14:45,cfr:45452,Satu Mare,18:15,0,210,161.6,46.2,26,118/tab.72,Marmației - Borșa
+1934-00657,447,P,pers,,cfr:32663,Oradea,20:15,cfr:45452,Satu Mare,23:40,0,205,161.6,47.3,26,118/tab.72,Marmației - Borșa
+1934-00658,1123,P,auto pers,,osm:n4260943396,Korolevo,01:58,osm:n2037152654,Teresva,03:35,0,97,51.4,31.8,11,119/tab.72,
+1934-00659,1116,P,pers,,osm:n4260943396,Korolevo,04:22,cfr:43703,Valea Vișeului,08:07,0,225,94.4,25.2,6,119/tab.72,
+1934-00660,1118,P,pers,,osm:n4260943396,Korolevo,05:51,osm:n2037152654,Teresva,07:17,0,86,52.4,36.6,11,119/tab.72,
+1934-00661,801,P,auto pers,,osm:n2386331920,Sasove-Zacarpatsce,06:29,osm:n4260943396,Korolevo,06:42,0,13,8.0,36.9,3,119/tab.72,
+1934-00662,1124,P,auto pers,,osm:n4260943396,Korolevo,07:09,osm:n3375552288,PL. Hust (ZP),07:36,0,27,15.4,34.3,5,119/tab.72,
+1934-00663,441/444,P,pers,,cfr:45452,Satu Mare,07:30,cfr:80323,Dragoș Vodă Hm.,08:50,0,80,104.8,78.6,4,119/tab.72,
+1934-00664,458/455,P,pers,,cfr:43820,Sighetu Marmației,09:17,osm:n5117366253,Borșa,13:41,0,264,79.8,18.1,20,119/tab.72,
+1934-00665,803,P,auto pers,,osm:n2386331920,Sasove-Zacarpatsce,09:02,osm:n4260943396,Korolevo,09:14,0,12,8.0,40.0,3,119/tab.72,
+1934-00666,1112,P,pers,,osm:n4260943396,Korolevo,08:09,cfr:43703,Valea Vișeului,11:37,0,208,95.4,27.5,7,119/tab.72,
+1934-00667,4195,P,mixt,,cfr:45452,Satu Mare,11:45,cfr:45488,Micula Hm.,12:05,0,20,15.8,47.5,2,119/tab.72,
+1934-00668,1120,P,pers,,osm:n4260943396,Korolevo,10:43,osm:n2037152654,Teresva,12:03,0,80,51.4,38.6,12,119/tab.72,
+1934-00669,452,P,pers,,cfr:43820,Sighetu Marmației,12:30,cfr:43703,Valea Vișeului,14:25,0,115,25.0,13.0,9,119/tab.72,
+1934-00670,805,P,auto pers,,osm:n2386331920,Sasove-Zacarpatsce,12:01,osm:n4260943396,Korolevo,12:13,0,12,8.0,40.0,3,119/tab.72,
+1934-00671,S 2,A,accl,,osm:n4260943396,Korolevo,12:57,cfr:43703,Valea Vișeului,16:03,0,186,93.7,30.2,5,119/tab.72,
+1934-00672,4207,P,mixt,,cfr:45452,Satu Mare,13:40,cfr:45488,Micula Hm.,13:59,0,19,15.8,50.0,2,119/tab.72,
+1934-00673,1104,P,pers,,osm:n4260943396,Korolevo,13:47,cfr:43703,Valea Vișeului,17:53,0,246,95.4,23.3,7,119/tab.72,
+1934-00674,807,P,auto pers,,osm:n2386331920,Sasove-Zacarpatsce,14:42,osm:n4260943396,Korolevo,14:54,0,12,8.0,40.0,3,119/tab.72,
+1934-00675,41/44,A,accl,,cfr:45452,Satu Mare,15:05,cfr:80323,Dragoș Vodă Hm.,16:21,0,76,691.2,545.7,7,120/tab.72,
+1934-00676,462/459,P,pers,,cfr:43820,Sighetu Marmației,16:50,osm:n5117366253,Borșa,21:15,0,265,93.7,21.2,20,120/tab.72,
+1934-00677,1126,P,auto pers,,osm:n4260943396,Korolevo,16:28,osm:n2037152654,Teresva,18:09,0,101,60.4,35.9,12,120/tab.72,
+1934-00678,1108,P,pers,,osm:n4260943396,Korolevo,19:18,cfr:43703,Valea Vișeului,22:48,0,210,1248.7,356.8,16,120/tab.72,
+1934-00679,4197/4200,P,mixt,,cfr:45452,Satu Mare,19:05,cfr:80323,Dragoș Vodă Hm.,21:56,0,171,710.0,249.1,15,120/tab.72,
+1934-00680,1122,P,pers,,osm:n4260943396,Korolevo,23:32,osm:n2037152654,Teresva,01:02,1,90,60.1,40.1,10,120/tab.72,
+1934-00681,4199/4198,P,mixt,,cfr:80323,Dragoș Vodă Hm.,02:49,cfr:45452,Satu Mare,07:29,0,280,105.9,22.7,14,121/tab.72,Borșa - Sighetul Marmației
+1934-00682,1127,P,auto pers,,osm:n2037152654,Teresva,02:30,osm:n4260943396,Korolevo,03:59,0,89,53.0,35.7,11,121/tab.72,Borșa - Sighetul Marmației
+1934-00683,460/461,P,pers,,osm:n5117366253,Borșa,04:25,cfr:43703,Valea Vișeului,06:23,0,118,54.7,27.8,12,121/tab.72,Borșa - Sighetul Marmației
+1934-00684,1121,P,auto pers,,osm:n2037152654,Teresva,04:49,osm:n4260943396,Korolevo,06:24,0,95,53.0,33.5,12,121/tab.72,Borșa - Sighetul Marmației
+1934-00685,1111,P,pers,,cfr:43703,Valea Vișeului,06:53,osm:n4260943396,Korolevo,08:08,0,75,99.2,79.4,12,121/tab.72,Borșa - Sighetul Marmației
+1934-00686,804,P,auto pers,,osm:n4260943396,Korolevo,08:10,osm:n2386331920,Sasove-Zacarpatsce,08:22,0,12,9.1,45.3,3,121/tab.72,Borșa - Sighetul Marmației
+1934-00687,1123,P,auto pers,,osm:n3375552288,PL. Hust (ZP),08:03,osm:n4260943396,Korolevo,08:38,0,35,17.0,29.1,4,121/tab.72,Borșa - Sighetul Marmației
+1934-00688,806,P,auto pers,,osm:n4260943396,Korolevo,10:00,cfr:45531,Halmeu,10:34,0,34,23.1,40.7,6,121/tab.72,Borșa - Sighetul Marmației
+1934-00689,4196,P,mixt,,cfr:45531,Halmeu,12:30,cfr:45452,Satu Mare,13:05,0,35,24.9,42.7,3,121/tab.72,Borșa - Sighetul Marmației
+1934-00690,1105,P,pers,,cfr:43703,Valea Vișeului,10:31,osm:n4260943396,Korolevo,12:04,0,93,96.7,62.4,11,121/tab.72,Borșa - Sighetul Marmației
+1934-00691,R 122,A,accl,,osm:n4260943396,Korolevo,12:49,cfr:45531,Halmeu,13:10,0,21,26.2,74.9,3,121/tab.72,Borșa - Sighetul Marmației
+1934-00692,456/457,P,pers,,osm:n5117366253,Borșa,09:38,cfr:43703,Valea Vișeului,11:46,0,128,54.7,25.7,12,121/tab.72,Borșa - Sighetul Marmației
+1934-00693,43/42,A,accl,,cfr:80323,Dragoș Vodă Hm.,11:57,cfr:45452,Satu Mare,15:04,0,187,112.9,36.2,6,121/tab.72,Borșa - Sighetul Marmației
+1934-00694,1115,P,pers,,osm:n2037152654,Teresva,12:17,osm:n4260943396,Korolevo,13:41,0,84,53.0,37.9,12,121/tab.72,Borșa - Sighetul Marmației
+1934-00695,808,P,auto pers,,osm:n4260943396,Korolevo,13:43,cfr:45531,Halmeu,14:17,0,34,23.1,40.7,6,121/tab.72,Borșa - Sighetul Marmației
+1934-00696,417,P,pers,,osm:n3375552288,PL. Hust (ZP),13:47,osm:n4260943396,Korolevo,14:13,0,26,13.4,31.0,3,122/tab.72,Satu Mare-Oradea.
+1934-00697,4208,P,mixt,,cfr:45531,Halmeu,16:00,cfr:45452,Satu Mare,16:35,0,35,27.7,47.5,3,122/tab.72,Satu Mare-Oradea.
+1934-00698,S 1,A,accl,,cfr:43703,Valea Vișeului,14:47,osm:n4260943396,Korolevo,15:47,0,60,102.4,102.4,5,122/tab.72,Satu Mare-Oradea.
+1934-00699,1107,P,pers,,osm:n2037152654,Teresva,14:59,osm:n4260943396,Korolevo,16:24,0,85,60.1,42.4,10,122/tab.72,Satu Mare-Oradea.
+1934-00700,810,P,auto pers,,osm:n4260943396,Korolevo,16:32,cfr:45531,Halmeu,17:06,0,34,27.3,48.1,6,122/tab.72,Satu Mare-Oradea.
+1934-00701,443/442,P,pers,,cfr:43703,Valea Vișeului,15:22,cfr:45452,Satu Mare,19:02,0,220,1274.6,347.6,9,122/tab.72,Satu Mare-Oradea.
+1934-00702,1109,P,pers,,cfr:43703,Valea Vișeului,17:20,osm:n4260943396,Korolevo,19:00,0,100,103.0,61.8,12,122/tab.72,Satu Mare-Oradea.
+1934-00703,812,P,auto pers,,osm:n4260943396,Korolevo,19:33,cfr:45531,Halmeu,20:07,0,34,27.3,48.1,6,122/tab.72,Satu Mare-Oradea.
+1934-00704,1125,P,auto pers,,osm:n2037152654,Teresva,19:38,osm:n4260943396,Korolevo,21:17,0,99,60.6,36.7,12,122/tab.72,Satu Mare-Oradea.
+1934-00705,1101,P,pers,,cfr:43703,Valea Vișeului,21:33,osm:n4260943396,Korolevo,22:39,0,66,102.3,93.0,7,122/tab.72,Satu Mare-Oradea.
+1934-00706,450,P,pers,,cfr:45452,Satu Mare,04:15,cfr:32663,Oradea,07:40,0,205,138.0,40.4,26,123/tab.72,
+1934-00707,448,P,pers,,cfr:45452,Satu Mare,07:40,cfr:32663,Oradea,11:06,0,206,138.0,40.2,26,123/tab.72,
+1934-00708,446,P,pers,,cfr:45452,Satu Mare,13:35,cfr:32663,Oradea,17:15,0,220,138.0,37.6,26,123/tab.72,
+1934-00709,43/42,A,accl,,cfr:45452,Satu Mare,15:10,cfr:10017,București Nord Gr.A,08:50,1,1060,825.9,46.7,64,123/tab.72 87/tab.30 89/tab.30 91/tab.30,
+1934-00710,443/442,P,pers,,cfr:45452,Satu Mare,19:10,cfr:32663,Oradea,22:35,0,205,174.4,51.0,26,124/tab.72,
+1934-00711,2427,P,pers,,cfr:45153,Valea lui Mihai,06:15,cfr:09410,Nyirabrany,06:31,0,16,8.5,31.8,3,125/tab.73,Valea lui Mihai - Nyirábrány
+1934-00712,2423,P,pers,,cfr:45153,Valea lui Mihai,15:56,cfr:09410,Nyirabrany,16:16,0,20,8.5,25.4,3,125/tab.73,Valea lui Mihai - Nyirábrány
+1934-00713,2421,P,auto pers,,cfr:45153,Valea lui Mihai,22:03,cfr:09410,Nyirabrany,22:17,0,14,8.5,36.3,3,125/tab.73,Valea lui Mihai - Nyirábrány
+1934-00714,2420,P,pers,,cfr:09410,Nyirabrany,04:58,cfr:45153,Valea lui Mihai,05:14,0,16,11.5,43.1,3,125/tab.73,Valea lui Mihai - Nyirábrány
+1934-00715,2424,P,pers,,cfr:09410,Nyirabrany,14:40,cfr:45153,Valea lui Mihai,14:56,0,16,11.5,43.1,3,125/tab.73,Valea lui Mihai - Nyirábrány
+1934-00716,2428,P,auto pers,,cfr:09410,Nyirabrany,20:16,cfr:45153,Valea lui Mihai,20:29,0,13,11.5,53.0,3,125/tab.73,Valea lui Mihai - Nyirábrány
+1934-00717,489,P,pers,,cfr:940,Carei Fr.,06:18,cfr:44240,Zalău Nord,09:42,0,204,96.5,28.4,20,125/tab.74,Careii Mari-Sărmășag-Zalău
+1934-00718,4147,P,mixt,,cfr:940,Carei Fr.,17:30,cfr:44240,Zalău Nord,21:45,0,255,96.5,22.7,20,125/tab.74,Careii Mari-Sărmășag-Zalău
+1934-00719,490,P,pers,,cfr:44240,Zalău Nord,04:45,cfr:45323,Carei,08:08,0,203,92.2,27.2,20,125/tab.74,Careii Mari-Sărmășag-Zalău
+1934-00720,4148,P,mixt,,cfr:44240,Zalău Nord,15:00,cfr:45323,Carei,19:20,0,260,92.2,21.3,20,125/tab.74,Careii Mari-Sărmășag-Zalău
+1934-00721,4163,P,mixt,,cfr:940,Carei Fr.,06:50,loc:7472,Berveni,07:14,0,24,11.2,27.9,3,126/tab.75,Careii Mari-Berveni
+1934-00722,4165,P,mixt,,cfr:940,Carei Fr.,14:45,loc:7472,Berveni,15:09,0,24,11.2,27.9,3,126/tab.75,Careii Mari-Berveni
+1934-00723,4164,P,mixt,,loc:7472,Berveni,07:20,cfr:940,Carei Fr.,07:45,0,25,7.7,18.5,3,126/tab.75,Careii Mari-Berveni
+1934-00724,4166,P,mixt,,loc:7472,Berveni,15:17,cfr:940,Carei Fr.,15:42,0,25,7.7,18.5,3,126/tab.75,Careii Mari-Berveni
+1934-00725,4171,P,mixt,,cfr:14582,Șoimu h.,05:04,tl:75538,Lípa,05:41,0,37,10.0,16.2,2,126/tab.76,Grădina Romei-Ardud-Somcuța Mare (linie îngustă)
+1934-00726,4175,P,mixt,,cfr:14582,Șoimu h.,07:58,tl:75538,Lípa,08:43,0,45,10.0,13.3,2,126/tab.76,Grădina Romei-Ardud-Somcuța Mare (linie îngustă)
+1934-00727,4173,P,mixt,,cfr:14582,Șoimu h.,14:44,tl:75538,Lípa,15:25,0,41,10.0,14.6,2,126/tab.76,Grădina Romei-Ardud-Somcuța Mare (linie îngustă)
+1934-00728,4172,P,mixt,,tl:75538,Lípa,06:37,cfr:14582,Șoimu h.,07:16,0,39,10.0,15.4,2,126/tab.76,Grădina Romei-Ardud-Somcuța Mare (linie îngustă)
+1934-00729,4174,P,mixt,,tl:75538,Lípa,17:15,cfr:14582,Șoimu h.,17:55,0,40,10.0,15.0,2,126/tab.76,Grădina Romei-Ardud-Somcuța Mare (linie îngustă)
+1934-00730,4176,P,mixt,,tl:75538,Lípa,20:52,cfr:14582,Șoimu h.,21:30,0,38,10.0,15.8,2,126/tab.76,Grădina Romei-Ardud-Somcuța Mare (linie îngustă)
+1934-00731,4177,P,mixt,,cfr:24032,Batiz h.,08:05,cfr:24032,Batiz h.,08:10,0,5,1.0,12.0,2,127/tab.78,Grădina Romei-Bicsad (linie îngustă)
+1934-00732,493,P,pers,,cfr:24032,Batiz h.,13:33,cfr:24032,Batiz h.,13:37,0,4,1.0,15.0,2,127/tab.78,Grădina Romei-Bicsad (linie îngustă)
+1934-00733,491,P,pers,,cfr:24032,Batiz h.,16:38,cfr:24032,Batiz h.,16:42,0,4,1.0,15.0,2,127/tab.78,Grădina Romei-Bicsad (linie îngustă)
+1934-00734,492,P,pers,,cfr:24032,Batiz h.,07:06,cfr:24032,Batiz h.,07:09,0,3,1.0,20.0,2,127/tab.78,Grădina Romei-Bicsad (linie îngustă)
+1934-00735,4178,P,mixt,,cfr:24032,Batiz h.,18:16,cfr:24032,Batiz h.,18:20,0,4,1.0,15.0,2,127/tab.78,Grădina Romei-Bicsad (linie îngustă)
+1934-00736,494,P,pers,,cfr:24032,Batiz h.,23:09,cfr:24032,Batiz h.,23:12,0,3,1.0,20.0,2,127/tab.78,Grădina Romei-Bicsad (linie îngustă)
+1934-00737,4181,P,mixt,,cfr:43820,Sighetu Marmației,04:45,loc:7309,Giulești,06:11,0,86,77.6,54.2,9,128/tab.79,Sighet-Sugatag (linie îngustă)
+1934-00738,495,P,pers,,cfr:43820,Sighetu Marmației,09:15,loc:7309,Giulești,10:36,0,81,77.6,57.5,9,128/tab.79,Sighet-Sugatag (linie îngustă)
+1934-00739,4183,P,mixt,,cfr:43820,Sighetu Marmației,14:00,loc:7309,Giulești,15:26,0,86,77.6,54.2,9,128/tab.79,Sighet-Sugatag (linie îngustă)
+1934-00740,4183b,P,mixt,,cfr:43820,Sighetu Marmației,18:12,loc:7309,Giulești,19:35,0,83,77.6,56.1,9,128/tab.79,Sighet-Sugatag (linie îngustă)
+1934-00741,4185,P,mixt,,cfr:43820,Sighetu Marmației,05:00,loc:7353,Coștiui,06:46,0,106,21.4,12.1,9,128/tab.80,Sighet-Coștiui (linie îngustă)
+1934-00742,497,P,pers,,cfr:43820,Sighetu Marmației,09:03,loc:7353,Coștiui,10:50,0,107,21.4,12.0,9,128/tab.80,Sighet-Coștiui (linie îngustă)
+1934-00743,4187,P,mixt,,cfr:43820,Sighetu Marmației,14:20,loc:7353,Coștiui,16:06,0,106,21.4,12.1,9,128/tab.80,Sighet-Coștiui (linie îngustă)
+1934-00744,4187b,P,mixt,,cfr:43820,Sighetu Marmației,18:00,loc:7353,Coștiui,19:45,0,105,21.4,12.2,9,128/tab.80,Sighet-Coștiui (linie îngustă)
+1934-00745,4186,P,mixt,,loc:7353,Coștiui,07:00,cfr:43820,Sighetu Marmației,08:35,0,95,20.1,12.7,9,128/tab.80,Sighet-Coștiui (linie îngustă)
+1934-00746,498,P,pers,,loc:7353,Coștiui,11:05,cfr:43820,Sighetu Marmației,12:40,0,95,20.1,12.7,9,128/tab.80,Sighet-Coștiui (linie îngustă)
+1934-00747,4188,P,mixt,,loc:7353,Coștiui,16:15,cfr:43820,Sighetu Marmației,17:52,0,97,20.1,12.4,9,128/tab.80,Sighet-Coștiui (linie îngustă)
+1934-00748,4188b,P,mixt,,loc:7353,Coștiui,19:55,cfr:43820,Sighetu Marmației,21:30,0,95,20.1,12.7,9,128/tab.80,Sighet-Coștiui (linie îngustă)
+1934-00749,801,P,pers,,cfr:10017,București Nord Gr.A,00:20,cfr:50342,Buzău,03:22,0,182,129.9,42.8,20,129/tab.81,București Nord - Cernăuți
+1934-00750,585,P,auto pers,,cfr:50017,Ploiești Sud,07:10,cfr:50213,Mizil,07:58,0,48,34.2,42.8,7,129/tab.81,București Nord - Cernăuți
+1934-00751,501,P,pers,,cfr:10017,București Nord Gr.A,07:08,osm:n255367661,Chernivtsi,20:42,0,814,573.7,42.3,79,129/tab.81 131/tab.81 133/tab.81,București Nord - Cernăuți
+1934-00752,5,R,rapid,,cfr:10017,București Nord Gr.A,09:00,osm:n255367661,Chernivtsi,18:37,0,577,624.6,64.9,29,129/tab.81 131/tab.81 133/tab.81,București Nord - Cernăuți
+1934-00753,503,P,pers,,cfr:10017,București Nord Gr.A,12:03,cfr:51358,Pașcani,21:44,0,581,396.4,40.9,53,129/tab.81 131/tab.81,București Nord - Cernăuți
+1934-00754,71,A,accl,,cfr:10017,București Nord Gr.A,13:25,cfr:50691,Mărășești,17:29,0,244,251.1,61.8,10,129/tab.81,București Nord - Cernăuți
+1934-00755,589,P,auto pers,,cfr:50017,Ploiești Sud,14:37,cfr:50213,Mizil,15:25,0,48,34.2,42.8,7,129/tab.81,București Nord - Cernăuți
+1934-00756,803,P,pers,,cfr:10017,București Nord Gr.A,16:40,cfr:50691,Mărășești,21:57,0,317,224.1,42.4,33,129/tab.81,București Nord - Cernăuți
+1934-00757,5101,P,mixt,,cfr:50603,Focșani,04:45,cfr:50691,Mărășești,05:19,0,34,22.7,40.1,3,129/tab.81,București Nord - Cernăuți
+1934-00758,505,P,pers,,cfr:10017,București Nord Gr.A,19:00,cfr:50342,Buzău,22:07,0,187,179.4,57.6,20,130/tab.81,Grigore Ghica Vodă
+1934-00759,7,R,rap,,cfr:10017,București Nord Gr.A,19:40,cfr:50342,Buzău,21:28,0,108,150.1,83.4,4,130/tab.81,Grigore Ghica Vodă
+1934-00760,53,A,accl,,cfr:10017,București Nord Gr.A,20:15,osm:n255367661,Chernivtsi,07:40,1,685,696.8,61.0,34,130/tab.81 132/tab.81 134/tab.81,Grigore Ghica Vodă
+1934-00761,63,A,accl,,cfr:10017,București Nord Gr.A,22:25,cfr:50691,Mărășești,02:23,1,238,266.0,67.1,11,130/tab.81,Grigore Ghica Vodă
+1934-00762,51,A,accl,,cfr:10017,București Nord Gr.A,23:20,osm:n255367661,Chernivtsi,11:15,1,715,630.0,52.9,25,130/tab.81 134/tab.81,Grigore Ghica Vodă
+1934-00763,509,P,pers,,cfr:50811,Adjud,05:08,cfr:51059,Bacău,06:50,0,102,60.9,35.8,7,131/tab.81,
+1934-00764,513,P,pers,,cfr:51059,Bacău,09:55,cfr:60921,Iași,13:36,0,221,163.7,44.5,17,131/tab.81 165/tab.102,
+1934-00765,55,A,accl,,cfr:50691,Mărășești,17:42,osm:n255367661,Chernivtsi,00:15,1,393,360.5,55.0,28,131/tab.81 133/tab.81,
+1934-00766,515,P,pers,,cfr:51358,Pașcani,02:30,osm:n255331668,Lujeni,09:17,0,407,296.9,43.8,31,132/tab.81 134/tab.81,
+1934-00767,51,A,accl,,cfr:50691,Mărășești,03:16,cfr:51671,Dărmănești,09:08,0,352,737.6,125.7,31,132/tab.81,
+1934-00768,517,P,pers,,osm:n839375772,Dumbrava Roșie,19:06,osm:n255367661,Chernivtsi,19:54,0,48,26.0,32.5,6,133/tab.81,
+1934-00769,5175,P,mixt,,osm:n255367661,Chernivtsi,19:50,osm:n316247794,Stefaneștî,22:52,0,182,60.6,20.0,13,133/tab.81 152/tab.97,
+1934-00770,565,P,pers,,osm:n255367661,Chernivtsi,20:20,osm:n255331668,Lujeni,20:41,0,21,16.1,45.9,4,133/tab.81,
+1934-00771,521,P,pers,,osm:n448923792,Mămăești,05:08,osm:n255331668,Lujeni,05:18,0,10,6.0,36.0,2,133/tab.81,
+1934-00772,5005,P,cursa,,osm:n839375772,Dumbrava Roșie,06:04,osm:n255367661,Chernivtsi,06:43,0,39,26.0,40.0,6,133/tab.81,
+1934-00773,522,P,pers,,osm:n255331668,Lujeni,15:51,osm:n255367661,Chernivtsi,16:14,0,23,14.0,36.5,5,137/tab.81,Grigore Ghica Vodă-Cernăuți
+1934-00774,5006,P,cursa,,osm:n255367661,Chernivtsi,16:30,osm:n839375772,Dumbrava Roșie,17:56,0,86,25.4,17.7,6,137/tab.81,Grigore Ghica Vodă-Cernăuți
+1934-00775,52,A,accl,,osm:n255367661,Chernivtsi,17:40,cfr:10017,București Nord Gr.A,06:45,1,785,679.6,51.9,54,137/tab.81 139/tab.81 141/tab.81,Grigore Ghica Vodă-Cernăuți
+1934-00776,518,P,pers,,osm:n255367661,Chernivtsi,19:00,osm:n839375772,Dumbrava Roșie,20:01,0,61,25.4,24.9,6,137/tab.81,Grigore Ghica Vodă-Cernăuți
+1934-00777,54,A,accl,,osm:n255367661,Chernivtsi,22:55,cfr:10017,București Nord Gr.A,09:15,1,620,610.3,59.1,36,137/tab.81 139/tab.81 141/tab.81,Grigore Ghica Vodă-Cernăuți
+1934-00778,5182,P,mixt,,osm:n255331668,Lujeni,18:09,osm:n255367661,Chernivtsi,18:47,0,38,14.0,22.1,5,137/tab.81,Grigore Ghica Vodă-Cernăuți
+1934-00779,516,P,pers,,osm:n255331668,Lujeni,19:39,cfr:51358,Pașcani,03:50,1,491,173.3,21.2,31,137/tab.81 139/tab.81,Grigore Ghica Vodă-Cernăuți
+1934-00780,6,R,rap,,osm:n255367661,Chernivtsi,07:08,cfr:10017,București Nord Gr.A,17:00,0,592,695.2,70.5,30,138/tab.81 140/tab.81 142/tab.81,Pașcani-București Nord
+1934-00781,566,P,pers,,osm:n255331668,Lujeni,07:24,osm:n255367661,Chernivtsi,07:51,0,27,17.4,38.6,5,138/tab.81,Pașcani-București Nord
+1934-00782,502,P,pers,,osm:n255367661,Chernivtsi,08:04,cfr:10017,București Nord Gr.A,21:25,0,801,738.6,55.3,49,138/tab.81 142/tab.81,Pașcani-București Nord
+1934-00783,524,P,pers,,osm:n255331668,Lujeni,11:51,osm:n255367661,Chernivtsi,12:14,0,23,17.4,45.3,5,138/tab.81,Pașcani-București Nord
+1934-00784,56,A,accl,,osm:n255367661,Chernivtsi,12:30,cfr:50691,Mărășești,18:34,0,364,363.7,60.0,9,138/tab.81 142/tab.81,Pașcani-București Nord
+1934-00785,62,A,accl,,osm:n255367661,Chernivtsi,15:10,cfr:54843,Vatra Dornei Băi hc.,20:43,0,333,196.0,35.3,20,138/tab.81 140/tab.81 146/tab.87,Pașcani-București Nord
+1934-00786,504,P,pers,,cfr:51358,Pașcani,07:27,cfr:50811,Adjud,10:43,0,196,619.3,189.6,17,140/tab.81,
+1934-00787,502,P,pers,,cfr:51750,Dornești,09:48,cfr:50811,Adjud,15:20,0,332,737.9,133.4,33,140/tab.81,
+1934-00788,510,P,Pers,,cfr:51059,Bacău,16:40,cfr:50811,Adjud,17:45,0,65,70.9,65.5,7,140/tab.81,
+1934-00789,56,A,accl.,,cfr:51750,Dornești,13:58,cfr:50811,Adjud,18:03,0,245,730.3,178.8,24,140/tab.81,
+1934-00790,802,P,pers,,cfr:50342,Buzău,02:26,cfr:10017,București Nord Gr.A,05:45,0,199,131.2,39.6,20,141/tab.81,
+1934-00791,64,A,accl,,cfr:50691,Mărășești,03:13,cfr:10017,București Nord Gr.A,07:15,0,242,251.6,62.4,11,141/tab.81,
+1934-00792,76,A,accl,,cfr:50691,Mărășești,03:47,cfr:10017,București Nord Gr.A,07:56,0,249,251.6,60.6,11,141/tab.81,
+1934-00793,506,P,pers,,cfr:50342,Buzău,06:32,cfr:10017,București Nord Gr.A,09:47,0,195,131.2,40.4,20,141/tab.81,
+1934-00794,586,P,auto pers,,cfr:50213,Mizil,08:27,cfr:50017,Ploiești Sud,09:14,0,47,34.0,43.4,7,141/tab.81,
+1934-00795,508,P,pers,,cfr:50691,Mărășești,06:05,cfr:50342,Buzău,08:12,0,127,93.9,44.4,13,141/tab.81,
+1934-00796,5102,P,mixt,,cfr:50691,Mărășești,08:40,cfr:50603,Focșani,09:15,0,35,21.0,36.0,3,141/tab.81,
+1934-00797,588,P,auto pers,,loc:333,Albești-Muru,10:41,cfr:50017,Ploiești Sud,11:07,0,26,18.0,41.5,4,141/tab.81,
+1934-00798,804,P,pers,,cfr:50342,Buzău,10:11,cfr:10017,București Nord Gr.A,13:10,0,179,162.9,54.6,20,142/tab.81,
+1934-00799,504,P,pers,,cfr:50811,Adjud,10:48,cfr:10017,București Nord Gr.A,17:35,0,407,306.9,45.2,37,142/tab.81,
+1934-00800,590,P,auto pers,,cfr:50213,Mizil,15:48,cfr:50017,Ploiești Sud,16:38,0,50,42.3,50.7,7,142/tab.81,
+1934-00801,5105,P,mixt,,cfr:50603,Focșani,04:15,osm:p2_245,Odobești,04:52,0,37,11.4,18.5,3,143/tab.82,Focșani-Odobești
+1934-00802,5107,P,mixt,,cfr:50603,Focșani,07:00,osm:p2_245,Odobești,07:37,0,37,11.4,18.5,3,143/tab.82,Focșani-Odobești
+1934-00803,5109,P,mixt,,cfr:50603,Focșani,12:15,osm:p2_245,Odobești,12:52,0,37,11.4,18.5,3,143/tab.82,Focșani-Odobești
+1934-00804,5111,P,mixt,,cfr:50603,Focșani,15:00,osm:p2_245,Odobești,15:37,0,37,11.4,18.5,3,143/tab.82,Focșani-Odobești
+1934-00805,5113,P,mixt,,cfr:50603,Focșani,17:40,osm:p2_245,Odobești,18:17,0,37,11.4,18.5,3,143/tab.82,Focșani-Odobești
+1934-00806,5106,P,mixt,,osm:p2_245,Odobești,05:10,cfr:50603,Focșani,05:35,0,25,12.4,29.7,3,143/tab.82,Focșani-Odobești
+1934-00807,5108,P,mixt,,osm:p2_245,Odobești,11:05,cfr:50603,Focșani,11:30,0,25,12.4,29.7,3,143/tab.82,Focșani-Odobești
+1934-00808,5110,P,mixt,,osm:p2_245,Odobești,13:15,cfr:50603,Focșani,13:40,0,25,12.4,29.7,3,143/tab.82,Focșani-Odobești
+1934-00809,5112,P,mixt,,osm:p2_245,Odobești,16:00,cfr:50603,Focșani,16:25,0,25,12.4,29.7,3,143/tab.82,Focșani-Odobești
+1934-00810,5114,P,mixt,,osm:p2_245,Odobești,18:30,cfr:50603,Focșani,18:55,0,25,12.4,29.7,3,143/tab.82,Focșani-Odobești
+1934-00811,5127,P,mixt,,cfr:51451,Dolhasca,04:24,cfr:54049,Fălticeni hcv.,05:36,0,72,26.8,22.3,5,143/tab.84,Dolhasca-Fălticeni
+1934-00812,527,P,pers,,cfr:51451,Dolhasca,08:05,cfr:54049,Fălticeni hcv.,09:08,0,63,26.8,25.5,5,143/tab.84,Dolhasca-Fălticeni
+1934-00813,529,P,pers,,cfr:51451,Dolhasca,11:35,cfr:54049,Fălticeni hcv.,12:38,0,63,26.8,25.5,5,143/tab.84,Dolhasca-Fălticeni
+1934-00814,531,P,pers,,cfr:51451,Dolhasca,17:15,cfr:54049,Fălticeni hcv.,18:18,0,63,26.8,25.5,5,143/tab.84,Dolhasca-Fălticeni
+1934-00815,533,P,pers,,cfr:51451,Dolhasca,21:18,cfr:54049,Fălticeni hcv.,22:21,0,63,26.8,25.5,5,143/tab.84,Dolhasca-Fălticeni
+1934-00816,5128,P,mixt,,cfr:54049,Fălticeni hcv.,00:35,cfr:51451,Dolhasca,01:45,0,70,28.0,24.0,5,143/tab.84,Dolhasca-Fălticeni
+1934-00817,528,P,pers,,cfr:54049,Fălticeni hcv.,06:45,cfr:51451,Dolhasca,07:43,0,58,28.0,29.0,5,143/tab.84,Dolhasca-Fălticeni
+1934-00818,530,P,pers,,cfr:54049,Fălticeni hcv.,10:10,cfr:51451,Dolhasca,11:09,0,59,28.0,28.5,5,143/tab.84,Dolhasca-Fălticeni
+1934-00819,532,P,pers,,cfr:54049,Fălticeni hcv.,14:00,cfr:51451,Dolhasca,14:59,0,59,28.0,28.5,5,143/tab.84,Dolhasca-Fălticeni
+1934-00820,534,P,pers,,cfr:54049,Fălticeni hcv.,19:57,cfr:51451,Dolhasca,20:56,0,59,28.0,28.5,5,143/tab.84,Dolhasca-Fălticeni
+1934-00821,535,P,pers,,cfr:51530,Verești,05:00,cfr:54233,Botoșani,06:07,0,67,51.9,46.5,6,144/tab.85,Verești-Botoșani
+1934-00822,537,P,pers,,cfr:51530,Verești,08:42,cfr:54233,Botoșani,09:46,0,64,51.9,48.7,6,144/tab.85,Verești-Botoșani
+1934-00823,539,P,pers,,cfr:51530,Verești,11:01,cfr:54233,Botoșani,12:05,0,64,51.9,48.7,6,144/tab.85,Verești-Botoșani
+1934-00824,541,P,pers,,cfr:51530,Verești,16:28,cfr:54233,Botoșani,17:34,0,66,51.9,47.2,6,144/tab.85,Verești-Botoșani
+1934-00825,543,P,pers,,cfr:51530,Verești,21:42,cfr:54233,Botoșani,22:47,0,65,51.9,48.0,6,144/tab.85,Verești-Botoșani
+1934-00826,536,P,pers,,cfr:54233,Botoșani,00:12,cfr:51530,Verești,01:20,0,68,49.9,44.1,6,144/tab.85,Botoșani-Verești
+1934-00827,548/551,P,pers,,cfr:54233,Botoșani,05:20,cfr:54374,Dorohoi,06:43,0,83,37.2,26.9,5,144/tab.85 145/tab.86,Botoșani-Verești
+1934-00828,538,P,pers,,cfr:54233,Botoșani,07:10,cfr:51530,Verești,08:17,0,67,49.9,44.7,6,144/tab.85,Botoșani-Verești
+1934-00829,5124/5119,P,mixt,,cfr:54233,Botoșani,08:50,cfr:54374,Dorohoi,10:36,0,106,37.2,21.0,5,144/tab.85 145/tab.86,Botoșani-Verești
+1934-00830,540,P,pers,,cfr:54233,Botoșani,13:35,cfr:51530,Verești,14:40,0,65,49.9,46.1,6,144/tab.85,Botoșani-Verești
+1934-00831,550/553,P,pers,,cfr:54233,Botoșani,15:24,cfr:54374,Dorohoi,16:48,0,84,37.2,26.5,5,144/tab.85 145/tab.86,Botoșani-Verești
+1934-00832,542,P,pers,,cfr:54233,Botoșani,16:17,cfr:51530,Verești,17:28,0,71,49.9,42.2,6,144/tab.85,Botoșani-Verești
+1934-00833,544,P,pers,,cfr:54233,Botoșani,19:20,cfr:51530,Verești,20:28,0,68,49.9,44.1,6,144/tab.85,Botoșani-Verești
+1934-00834,5125,P,mixt,,cfr:54180,Leorda Hm.,17:18,cfr:54374,Dorohoi,18:10,0,52,19.6,22.6,4,145/tab.86,Verești-Dorohoi
+1934-00835,5121,P,mixt,,cfr:54180,Leorda Hm.,22:45,cfr:54374,Dorohoi,00:16,1,91,19.6,12.9,4,145/tab.86,Verești-Dorohoi
+1934-00836,554/549,P,pers,,cfr:54374,Dorohoi,23:30,cfr:54180,Leorda Hm.,00:23,1,53,22.3,25.2,4,145/tab.86,Dorohoi-Verești
+1934-00837,5120/5123,P,mixt,,cfr:54374,Dorohoi,05:50,cfr:54233,Botoșani,07:55,0,125,39.9,19.1,5,145/tab.86 144/tab.85,Dorohoi-Verești
+1934-00838,552/547,P,pers,,cfr:54374,Dorohoi,12:14,cfr:54180,Leorda Hm.,13:05,0,51,22.3,26.2,4,145/tab.86,Dorohoi-Verești
+1934-00839,5126,P,mixt,,cfr:54374,Dorohoi,14:57,cfr:54180,Leorda Hm.,15:54,0,57,22.3,23.5,4,145/tab.86,Dorohoi-Verești
+1934-00840,5122,P,mixt,,cfr:54374,Dorohoi,18:25,cfr:54180,Leorda Hm.,19:25,0,60,22.3,22.3,4,145/tab.86,Dorohoi-Verești
+1934-00841,5137,P,mixt,,cfr:54817,Vatra Dornei,05:10,cfr:55598,Dornisoara,07:12,0,122,29.0,14.3,8,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00842,57,A,accl,,cfr:51671,Dărmănești,05:35,cfr:54843,Vatra Dornei Băi hc.,09:37,0,242,108.6,26.9,18,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00843,4247/4252,P,mixt,,cfr:55598,Dornisoara,08:00,est:borgo_suseni_2,Borgo Suseni,10:46,0,166,40.0,14.5,15,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00844,555,P,pers,,cfr:51671,Dărmănești,10:25,cfr:54843,Vatra Dornei Băi hc.,14:38,0,253,108.2,25.6,26,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00845,5139,P,mixt,,cfr:54817,Vatra Dornei,15:05,cfr:55598,Dornisoara,17:07,0,122,29.0,14.3,8,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00846,557,P,pers,,cfr:51671,Dărmănești,20:10,cfr:54843,Vatra Dornei Băi hc.,00:34,1,264,108.2,24.6,26,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00847,4249/4254,P,mixt,,cfr:55598,Dornisoara,17:45,est:borgo_suseni_2,Borgo Suseni,20:31,0,166,40.0,14.5,15,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00848,5140,P,mixt,,cfr:55598,Dornisoara,18:00,cfr:54817,Vatra Dornei,20:08,0,128,35.0,16.4,8,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00849,58,A,accl,,cfr:54843,Vatra Dornei Băi hc.,21:14,cfr:51671,Dărmănești,00:45,1,211,110.2,31.3,16,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00850,4253/4250,P,mixt,,est:borgo_suseni_2,Borgo Suseni,14:20,loc:7161,Tiha Bârgăului,14:33,0,13,13.4,61.8,3,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00851,60,A,accl,,cfr:54843,Vatra Dornei Băi hc.,01:53,cfr:51671,Dărmănești,05:12,0,199,110.2,33.2,15,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00852,556,P,pers,,cfr:54843,Vatra Dornei Băi hc.,04:57,cfr:51671,Dărmănești,08:58,0,241,111.3,27.7,26,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00853,4251/4248,P,mixt,,cfr:43088,Prundul Bârgaului hc.,04:46,loc:7161,Tiha Bârgăului,04:50,0,4,1.0,15.0,2,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00854,5138,P,mixt,,cfr:55598,Dornisoara,08:08,cfr:54817,Vatra Dornei,10:15,0,127,35.0,16.5,8,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00855,558,P,pers,,cfr:54843,Vatra Dornei Băi hc.,14:26,cfr:51671,Dărmănești,18:16,0,230,111.3,29.0,26,146/tab.87,Dărmănești - Dornișoara - Borgo Suseni
+1934-00856,567,P,auto pers,,cfr:51059,Bacău,00:15,cfr:53813,Piatra Neamț,01:40,0,85,61.3,43.3,8,147/tab.88,Bacău - Piatra Neamț
+1934-00857,569,P,auto pers,,cfr:51059,Bacău,02:20,cfr:53813,Piatra Neamț,03:45,0,85,61.3,43.3,8,147/tab.88,Bacău - Piatra Neamț
+1934-00858,525,P,pers,,cfr:51059,Bacău,05:52,cfr:53813,Piatra Neamț,07:33,0,101,61.3,36.4,7,147/tab.88,Bacău - Piatra Neamț
+1934-00859,571,P,auto pers,,cfr:51059,Bacău,07:25,cfr:53813,Piatra Neamț,08:54,0,89,61.3,41.3,8,147/tab.88,Bacău - Piatra Neamț
+1934-00860,573,P,auto pers,,cfr:51059,Bacău,09:37,cfr:53813,Piatra Neamț,11:07,0,90,61.3,40.9,8,147/tab.88,Bacău - Piatra Neamț
+1934-00861,575,P,auto pers,,cfr:51059,Bacău,12:20,cfr:53813,Piatra Neamț,13:49,0,89,61.3,41.3,8,147/tab.88,Bacău - Piatra Neamț
+1934-00862,577,P,auto pers,,cfr:51059,Bacău,14:50,cfr:53813,Piatra Neamț,16:20,0,90,61.3,40.9,8,147/tab.88,Bacău - Piatra Neamț
+1934-00863,579,P,auto pers,,cfr:51059,Bacău,17:27,cfr:53813,Piatra Neamț,19:09,0,102,61.3,36.0,8,147/tab.88,Bacău - Piatra Neamț
+1934-00864,581,P,auto pers,,cfr:51059,Bacău,20:08,cfr:53813,Piatra Neamț,21:33,0,85,61.3,43.3,8,147/tab.88,Bacău - Piatra Neamț
+1934-00865,583,P,auto pers,,cfr:51059,Bacău,22:20,cfr:53813,Piatra Neamț,23:46,0,86,61.3,42.8,8,147/tab.88,Bacău - Piatra Neamț
+1934-00866,568,P,auto pers,,cfr:53813,Piatra Neamț,04:00,cfr:51059,Bacău,05:21,0,81,60.6,44.9,8,147/tab.88,Piatra Neamț - Bacău
+1934-00867,570,P,auto pers,,cfr:53813,Piatra Neamț,05:45,cfr:51059,Bacău,07:20,0,95,60.6,38.3,8,147/tab.88,Piatra Neamț - Bacău
+1934-00868,572,P,auto pers,,cfr:53813,Piatra Neamț,07:42,cfr:51059,Bacău,09:10,0,88,60.6,41.3,8,147/tab.88,Piatra Neamț - Bacău
+1934-00869,574,P,auto pers,,cfr:53813,Piatra Neamț,09:58,cfr:51059,Bacău,11:20,0,82,60.6,44.3,8,147/tab.88,Piatra Neamț - Bacău
+1934-00870,576,P,auto pers,,cfr:53813,Piatra Neamț,12:10,cfr:51059,Bacău,13:34,0,84,60.6,43.3,8,147/tab.88,Piatra Neamț - Bacău
+1934-00871,578,P,auto pers,,cfr:53813,Piatra Neamț,14:40,cfr:51059,Bacău,16:15,0,95,60.6,38.3,8,147/tab.88,Piatra Neamț - Bacău
+1934-00872,580,P,auto pers,,cfr:53813,Piatra Neamț,17:13,cfr:51059,Bacău,18:40,0,87,60.6,41.8,8,147/tab.88,Piatra Neamț - Bacău
+1934-00873,582,P,auto pers,,cfr:53813,Piatra Neamț,18:27,cfr:51059,Bacău,19:48,0,81,60.6,44.9,8,147/tab.88,Piatra Neamț - Bacău
+1934-00874,584,P,auto pers,,cfr:53813,Piatra Neamț,19:50,cfr:51059,Bacău,21:17,0,87,60.6,41.8,8,147/tab.88,Piatra Neamț - Bacău
+1934-00875,526,P,pers,,cfr:53813,Piatra Neamț,21:53,cfr:51059,Bacău,23:30,0,97,63.6,39.3,7,147/tab.88,Piatra Neamț - Bacău
+1934-00876,5129,P,mixt,,cfr:54609,Vama,07:45,osm:n7845767020,Moldovița,09:37,0,112,24.4,13.1,7,148/tab.89,Vama - Moldovița Ferestrău
+1934-00877,5131,P,mixt,,cfr:54609,Vama,16:30,osm:n7845767020,Moldovița,18:30,0,120,24.4,12.2,7,148/tab.89,Vama - Moldovița Ferestrău
+1934-00878,5130,P,mixt,,osm:n7845767020,Moldovița,04:35,cfr:54609,Vama,06:35,0,120,21.0,10.5,7,148/tab.89,Vama - Moldovița Ferestrău
+1934-00879,5132,P,mixt,,osm:n7845767020,Moldovița,10:12,cfr:54609,Vama,12:05,0,113,21.0,11.1,7,148/tab.89,Vama - Moldovița Ferestrău
+1934-00880,5133,P,mixt,,est:capul_satului,Capul Satului,12:30,loc:12115,Fundu Moldovei,14:04,0,94,34.3,21.9,7,148/tab.90,Capul Satului - Pojorîta - Fundul Moldovei
+1934-00881,5134,P,mixt,,loc:12115,Fundu Moldovei,14:52,est:capul_satului,Capul Satului,16:20,0,88,19.5,13.3,7,148/tab.90,Capul Satului - Pojorîta - Fundul Moldovei
+1934-00882,5143,P,mixt,,cfr:51750,Dornești,01:06,cfr:55782,Radauti,01:20,0,14,7.8,33.5,3,149/tab.91,Dornești - Seletin
+1934-00883,5145,P,mixt,,cfr:51750,Dornești,06:26,cfr:55782,Radauti,06:40,0,14,7.8,33.5,3,149/tab.91,Dornești - Seletin
+1934-00884,5141,P,mixt,,cfr:51750,Dornești,10:12,osm:n1660336504,Paltin,14:01,0,229,130.5,34.2,12,149/tab.91,Dornești - Seletin
+1934-00885,5147,P,mixt,,cfr:51750,Dornești,12:21,cfr:55782,Radauti,12:35,0,14,7.8,33.5,3,149/tab.91,Dornești - Seletin
+1934-00886,561,P,pers,,cfr:51750,Dornești,20:01,osm:n1660336504,Paltin,22:40,0,159,130.5,49.2,12,149/tab.91,Dornești - Seletin
+1934-00887,5144,P,mixt,,cfr:55782,Radauti,05:00,cfr:51750,Dornești,05:35,0,35,8.0,13.7,4,149/tab.91,Dornești - Seletin
+1934-00888,562,P,pers,,loc:12297,Nisipitu,05:25,cfr:51750,Dornești,08:35,0,190,57.0,18.0,18,149/tab.91,Dornești - Seletin
+1934-00889,5146,P,mixt,,cfr:55782,Radauti,08:45,cfr:51750,Dornești,09:20,0,35,8.0,13.7,4,149/tab.91,Dornești - Seletin
+1934-00890,5148,P,mixt,,cfr:55782,Radauti,13:10,cfr:51750,Dornești,13:45,0,35,8.0,13.7,4,149/tab.91,Dornești - Seletin
+1934-00891,5148a,P,mixt,,cfr:55782,Radauti,15:00,cfr:51750,Dornești,15:40,0,40,8.0,12.0,4,149/tab.91,Dornești - Seletin
+1934-00892,5142,P,mixt,,loc:12297,Nisipitu,14:34,cfr:51750,Dornești,18:48,0,254,57.0,13.5,18,149/tab.91,Dornești - Seletin
+1934-00893,5149,P,mixt,,cfr:55873,Gura Putnei,12:17,cfr:56035,Putna,12:35,0,18,6.3,20.8,2,149/tab.92,Gura Putnei-Putna
+1934-00894,5151,P,mixt,,cfr:55873,Gura Putnei,21:30,cfr:56035,Putna,21:48,0,18,6.3,20.8,2,149/tab.92,Gura Putnei-Putna
+1934-00895,5150,P,mixt,,cfr:56035,Putna,06:30,cfr:55873,Gura Putnei,06:44,0,14,6.3,26.8,2,149/tab.92,Gura Putnei-Putna
+1934-00896,5152,P,mixt,,cfr:56035,Putna,16:00,cfr:55873,Gura Putnei,16:14,0,14,6.3,26.8,2,149/tab.92,Gura Putnei-Putna
+1934-00897,5153,P,mixt,,loc:11956,Adâncata,09:10,osm:n853942734,Storojîneț,10:08,0,58,86.2,89.1,4,150/tab.93,Adâncata-Berhomet pe Siret
+1934-00898,563,P,pers,,loc:11956,Adâncata,20:25,osm:n853942734,Storojîneț,21:05,0,40,86.2,129.2,4,150/tab.93,Adâncata-Berhomet pe Siret
+1934-00899,564,P,pers,,osm:n853942734,Storojîneț,06:04,est:adincata_4,Adâncata,06:45,0,41,32.8,47.9,6,150/tab.93,Adâncata-Berhomet pe Siret
+1934-00900,5154,P,mixt,,osm:n853942734,Storojîneț,17:28,est:adincata_4,Adâncata,18:30,0,62,32.8,31.7,6,150/tab.93,Adâncata-Berhomet pe Siret
+1934-00901,5159,P,mixt,,est:carapciu_pe_siret_2,Carapciu pe Siret,09:50,osm:n1211165709,Ciudiei,10:45,0,55,31.0,33.8,5,150/tab.94,Carapciu pe Siret - Ciudei
+1934-00902,5161,P,mixt,,est:carapciu_pe_siret_2,Carapciu pe Siret,20:48,osm:n1211165709,Ciudiei,21:42,0,54,31.0,34.4,5,150/tab.94,Carapciu pe Siret - Ciudei
+1934-00903,5160,P,mixt,,osm:n1211165709,Ciudiei,05:30,est:carapciu_pe_siret_2,Carapciu pe Siret,06:20,0,50,19.5,23.4,5,150/tab.94,Carapciu pe Siret - Ciudei
+1934-00904,5162,P,mixt,,osm:n1211165709,Ciudiei,16:50,est:carapciu_pe_siret_2,Carapciu pe Siret,17:42,0,52,19.5,22.5,5,150/tab.94,Carapciu pe Siret - Ciudei
+1934-00905,5163,P,mixt,,osm:n1211165709,Ciudiei,11:00,cfr:33758,Mândra h.,11:28,0,28,330.6,708.4,2,151/tab.95,Ciudei-Cosciuia (linie îngustă)
+1934-00906,5173,P,mixt,,osm:n255331668,Lujeni,09:25,osm:n316247794,Stefaneștî,11:22,0,117,44.4,22.8,10,152/tab.97,Cernăuți - Lujeni - Schit - Zaleszczyki
+1934-00907,5174,P,mixt,,osm:n316247794,Stefaneștî,06:28,osm:n255367661,Chernivtsi,09:06,0,158,56.5,21.5,13,152/tab.97,Cernăuți - Lujeni - Schit - Zaleszczyki
+1934-00908,5176,P,mixt,,osm:n316247794,Stefaneștî,14:38,osm:n255367661,Chernivtsi,17:18,0,160,56.5,21.2,13,152/tab.97,Cernăuți - Lujeni - Schit - Zaleszczyki
+1934-00909,5177,P,mixt,,est:vrinceni_3,Vrânceni,10:50,osm:n1433411994,Pohorlăuți,11:57,0,67,26.0,23.3,5,152/tab.98,Vrânceni-Pohorlăuți
+1934-00910,5179,P,mixt,,est:vrinceni_3,Vrânceni,22:05,osm:n1433411994,Pohorlăuți,23:12,0,67,26.0,23.3,5,152/tab.98,Vrânceni-Pohorlăuți
+1934-00911,5178,P,mixt,,osm:n1433411994,Pohorlăuți,05:45,est:vrinceni_3,Vrânceni,06:53,0,68,18.4,16.3,5,152/tab.98,Vrânceni-Pohorlăuți
+1934-00912,5180,P,mixt,,osm:n1433411994,Pohorlăuți,13:57,est:vrinceni_3,Vrânceni,15:05,0,68,18.4,16.3,5,152/tab.98,Vrânceni-Pohorlăuți
+1934-00913,5181,P,mixt,,est:nepolcauti,Nepolcăuți (halță),09:50,osm:n855499246,Vîjnîția,12:07,0,137,42.0,18.4,8,153/tab.99,Grigore Ghica Vodă-Vijnița
+1934-00914,565,P,pers,,est:nepolcauti,Nepolcăuți (halță),21:08,osm:n855499246,Vîjnîția,22:38,0,90,42.0,28.0,8,153/tab.99,Grigore Ghica Vodă-Vijnița
+1934-00915,566,P,pers,,osm:n855499246,Vîjnîția,05:20,est:nepolcauti,Nepolcăuți (halță),06:56,0,96,43.8,27.4,8,153/tab.99,Grigore Ghica Vodă-Vijnița
+1934-00916,5182,P,mixt,,osm:n855499246,Vîjnîția,15:35,est:nepolcauti,Nepolcăuți (halță),17:31,0,116,43.8,22.6,8,153/tab.99,Grigore Ghica Vodă-Vijnița
+1934-00917,801,P,pers,,cfr:10017,București Nord Gr.A,00:20,cfr:50342,Buzău,03:22,0,182,129.9,42.8,20,155/tab.100,București Nord - Tecuci
+1934-00918,585,P,auto pers,,cfr:50017,Ploiești Sud,07:10,cfr:50213,Mizil,07:58,0,48,34.2,42.8,7,155/tab.100,București Nord - Tecuci
+1934-00919,501,P,pers,,cfr:10017,București Nord Gr.A,07:08,cfr:50691,Mărășești,12:13,0,305,223.7,44.0,32,155/tab.100,București Nord - Tecuci
+1934-00920,601,P,pers,,cfr:50691,Mărășești,12:33,cfr:60921,Iași,18:30,0,357,194.3,32.7,28,155/tab.100 157/tab.100,București Nord - Tecuci
+1934-00921,503,P,pers,,cfr:10017,București Nord Gr.A,12:03,cfr:50691,Mărășești,17:12,0,309,223.7,43.4,32,155/tab.100,București Nord - Tecuci
+1934-00922,71,A,accl,,cfr:10017,București Nord Gr.A,13:25,osm:n8706735150,Chișinău,00:12,1,647,564.5,52.4,28,155/tab.100 157/tab.100 159/tab.100,București Nord - Tecuci
+1934-00923,589,P,auto pers,,cfr:50017,Ploiești Sud,14:37,cfr:50213,Mizil,15:25,0,48,34.2,42.8,7,155/tab.100,București Nord - Tecuci
+1934-00924,803,P,pers,,cfr:10017,București Nord Gr.A,16:40,cfr:70512,Făurei,20:32,0,232,171.7,44.4,24,155/tab.100 196/tab.121,București Nord - Tecuci
+1934-00925,507,P,pers,,cfr:50342,Buzău,19:50,cfr:50811,Adjud,22:38,0,168,141.7,50.6,16,156/tab.100 131/tab.81,Iași - Chișinău
+1934-00926,505,P,pers,,cfr:10017,București Nord Gr.A,19:00,cfr:50342,Buzău,22:07,0,187,162.9,52.3,20,156/tab.100,Iași - Chișinău
+1934-00927,75,A,accl,,cfr:10017,București Nord Gr.A,21:45,osm:n8706735150,Chișinău,08:28,1,643,639.3,59.7,33,156/tab.100 158/tab.100 160/tab.100,Iași - Chișinău
+1934-00928,63,A,accl,,cfr:10017,București Nord Gr.A,22:25,cfr:60921,Iași,07:48,1,563,493.6,52.6,37,156/tab.100 158/tab.100,Iași - Chișinău
+1934-00929,6115,P,Mixt,,cfr:60309,Tecuci,05:00,cfr:60490,Bârlad,07:05,0,125,51.2,24.6,7,157/tab.100,
+1934-00930,603,P,pers,,cfr:60309,Tecuci,07:47,cfr:60490,Bârlad,09:05,0,78,51.2,39.4,7,157/tab.100,
+1934-00931,708/705,P,pers,,cfr:60921,Iași,14:06,osm:n8706735150,Chișinău,17:52,0,226,123.4,32.8,13,157/tab.100 159/tab.100,
+1934-00932,701/704,P,pers,,cfr:60921,Iași,08:55,osm:n8706735150,Chișinău,12:33,0,218,151.2,41.6,13,158/tab.100 160/tab.100,
+1934-00933,702/703,P,pers,,osm:n415964911,Chișinău,16:45,cfr:60921,Iași,20:30,0,225,134.4,35.8,17,161/tab.100,Chișinău - Iași -
+1934-00934,64,A,accl,,cfr:60921,Iași,21:40,cfr:10017,București Nord Gr.A,07:15,1,575,438.1,45.7,38,161/tab.100 163/tab.100,Chișinău - Iași -
+1934-00935,76,A,accl,,osm:n415964911,Chișinău,19:20,cfr:10017,București Nord Gr.A,07:56,1,756,578.2,45.9,36,161/tab.100 163/tab.100,Chișinău - Iași -
+1934-00936,602,P,pers,,cfr:60921,Iași,06:30,cfr:50691,Mărășești,11:32,0,302,200.1,39.8,29,161/tab.100 163/tab.100,Chișinău - Iași -
+1934-00937,706/707,P,pers,,osm:n415964911,Chișinău,04:05,cfr:60921,Iași,07:30,0,205,152.4,44.6,17,162/tab.100,Tecuci - București Nord
+1934-00938,72,A,accl,,osm:n415964911,Chișinău,11:55,cfr:10017,București Nord Gr.A,22:33,0,638,657.7,61.9,30,162/tab.100 164/tab.100,Tecuci - București Nord
+1934-00939,606,P,pers,,cfr:60921,Iași,15:30,cfr:71059,Galați,22:10,0,400,268.2,40.2,37,162/tab.100 180/tab.110,Tecuci - București Nord
+1934-00940,802,P,pers,,cfr:50342,Buzău,02:26,cfr:10017,București Nord Gr.A,05:45,0,199,129.7,39.1,19,163/tab.100,
+1934-00941,52,A,accl,,cfr:50691,Mărășești,02:24,cfr:10017,București Nord Gr.A,06:45,0,261,235.3,54.1,11,163/tab.100,
+1934-00942,51,A,accl,,cfr:50691,Mărășești,05:28,cfr:10017,București Nord Gr.A,09:15,0,227,235.7,62.3,9,163/tab.100,
+1934-00943,6116,P,mixt,,cfr:60490,Bârlad,05:40,cfr:60309,Tecuci,07:35,0,115,54.6,28.5,7,163/tab.100,
+1934-00944,506,P,pers,,cfr:50342,Buzău,06:32,cfr:10017,București Nord Gr.A,09:47,0,195,129.7,39.9,20,163/tab.100,
+1934-00945,86/87,A,accl,,cfr:50342,Buzău,07:50,cfr:50017,Ploiești Sud,08:48,0,58,69.0,71.4,3,163/tab.100,
+1934-00946,804,P,pers,,cfr:50342,Buzău,10:11,cfr:10017,București Nord Gr.A,13:10,0,179,129.7,43.5,20,163/tab.100,
+1934-00947,Ștefan cel Mare,R,rapid,,cfr:50691,Mărășești,13:30,cfr:10017,București Nord Gr.A,17:00,0,210,261.2,74.6,8,164/tab.100,
+1934-00948,504,P,pers,,cfr:50691,Mărășești,11:49,cfr:10017,București Nord Gr.A,17:35,0,346,292.7,50.8,32,164/tab.100,
+1934-00949,590,P,auto pers,,cfr:50213,Mizil,15:48,cfr:50017,Ploiești Sud,16:38,0,50,59.3,71.1,7,164/tab.100,
+1934-00950,502,P,pers,,cfr:50691,Mărășești,16:14,cfr:10017,București Nord Gr.A,21:25,0,311,292.7,56.5,32,164/tab.100,
+1934-00951,604,P,pers,,cfr:60490,Bârlad,18:58,cfr:60309,Tecuci,20:00,0,62,61.5,59.5,7,164/tab.100,
+1934-00952,6101,P,mixt,,cfr:60593,Crasna,01:20,cfr:62424,Husi,03:05,0,105,34.2,19.5,7,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00953,6103,P,mixt,,cfr:60593,Crasna,05:40,cfr:62424,Husi,07:34,0,114,34.2,18.0,7,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00954,6105,P,mixt,,cfr:60593,Crasna,10:25,cfr:62424,Husi,12:20,0,115,34.2,17.8,7,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00955,6107,P,mixt,,cfr:60593,Crasna,16:43,cfr:62424,Husi,18:36,0,113,34.2,18.1,7,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00956,6109,P,mixt,,cfr:60593,Crasna,19:44,cfr:62424,Husi,21:34,0,110,34.2,18.6,7,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00957,6110,P,mixt,,cfr:62424,Husi,22:10,cfr:62333,Tirzii hc,00:45,1,155,23.6,9.1,6,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00958,6102,P,mixt,,cfr:62424,Husi,03:23,cfr:60593,Crasna,05:12,0,109,31.6,17.4,7,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00959,6104,P,mixt,,cfr:62424,Husi,06:50,cfr:60593,Crasna,08:45,0,115,31.6,16.5,7,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00960,6106,P,mixt,,cfr:62424,Husi,13:38,cfr:60593,Crasna,15:27,0,109,31.6,17.4,7,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00961,6108,P,mixt,,cfr:62424,Husi,15:50,cfr:60593,Crasna,17:44,0,114,31.6,16.6,7,165/tab.101,Crasna-Huși (linie îngustă)
+1934-00962,701/704,P,pers,,cfr:51358,Pașcani,04:02,cfr:60921,Iași,05:47,0,105,81.3,46.5,8,165/tab.102,Pașcani-Iași
+1934-00963,621,P,pers,,osm:n2252705611,Podu Iloaei,07:43,cfr:60921,Iași,08:15,0,32,29.2,54.7,3,165/tab.102,Pașcani-Iași
+1934-00964,609,P,pers,,cfr:51358,Pașcani,07:35,cfr:60921,Iași,09:15,0,100,81.3,48.8,8,165/tab.102,Pașcani-Iași
+1934-00965,611,P,pers,,cfr:51358,Pașcani,16:50,cfr:60921,Iași,18:35,0,105,81.3,46.5,8,165/tab.102,Pașcani-Iași
+1934-00966,613,P,pers,,cfr:51358,Pașcani,21:54,cfr:60921,Iași,23:34,0,100,81.3,48.8,8,165/tab.102,Pașcani-Iași
+1934-00967,702/703,P,pers,,cfr:60921,Iași,23:55,cfr:51358,Pașcani,02:11,1,136,77.6,34.2,8,165/tab.102,Pașcani-Iași
+1934-00968,610,P,pers,,cfr:60921,Iași,05:40,cfr:51358,Pașcani,07:18,0,98,77.6,47.5,8,165/tab.102,Pașcani-Iași
+1934-00969,622,P,pers,,cfr:60921,Iași,08:35,osm:n2252705611,Podu Iloaei,09:10,0,35,23.1,39.7,3,165/tab.102,Pașcani-Iași
+1934-00970,612,P,pers,,cfr:60921,Iași,10:08,cfr:51358,Pașcani,11:44,0,96,77.6,48.5,8,165/tab.102,Pașcani-Iași
+1934-00971,614,P,pers,,cfr:60921,Iași,13:40,cfr:51358,Pașcani,15:18,0,98,77.6,47.5,8,165/tab.102,Pașcani-Iași
+1934-00972,514,P,pers,,cfr:60921,Iași,18:58,cfr:51059,Bacău,22:14,0,196,164.4,50.3,17,165/tab.102 139/tab.81,Pașcani-Iași
+1934-00973,622,P,pers,,cfr:60921,Iași,08:35,cfr:62773,Podu Iloaiei,09:10,0,35,23.1,39.7,3,166/tab.103,Iași - Podul Iloaei - Hârlău
+1934-00974,6111,P,mixt,,cfr:62773,Podu Iloaiei,09:22,cfr:63105,Hârlău,11:25,0,123,41.0,20.0,9,166/tab.103,Iași - Podul Iloaei - Hârlău
+1934-00975,514,P,pers,,cfr:60921,Iași,19:00,cfr:62773,Podu Iloaiei,19:28,0,28,23.1,49.6,3,166/tab.103,Iași - Podul Iloaei - Hârlău
+1934-00976,623,P,pers,,cfr:62773,Podu Iloaiei,19:35,cfr:63105,Hârlău,21:00,0,85,41.0,28.9,9,166/tab.103,Iași - Podul Iloaei - Hârlău
+1934-00977,624,P,pers,,cfr:63105,Hârlău,06:15,cfr:62773,Podu Iloaiei,07:35,0,80,41.2,30.9,9,166/tab.103,Iași - Podul Iloaei - Hârlău
+1934-00978,621,P,Pers,,cfr:62773,Podu Iloaiei,07:43,cfr:60921,Iași,08:15,0,32,23.0,43.1,3,166/tab.103,Iași - Podul Iloaei - Hârlău
+1934-00979,6112,P,mixt,,cfr:63105,Hârlău,15:36,cfr:62773,Podu Iloaiei,17:45,0,129,41.2,19.2,9,166/tab.103,Iași - Podul Iloaei - Hârlău
+1934-00980,611,P,pers,,cfr:62773,Podu Iloaiei,18:00,cfr:60921,Iași,18:30,0,30,23.0,46.0,3,166/tab.103,Iași - Podul Iloaei - Hârlău
+1934-00981,712/709,P,pers,,cfr:60921,Iași,06:11,osm:n255367661,Chernivtsi,17:10,0,659,383.5,34.9,49,167/tab.104,Iași - Vasile Lupu - Lipnic - Cernăuți
+1934-00982,716/713,P,pers,,cfr:60921,Iași,14:31,osm:p2_92,Bălți Oraș,18:10,0,219,108.0,29.6,15,167/tab.104,Iași - Vasile Lupu - Lipnic - Cernăuți
+1934-00983,7101,P,mixt,,osm:n1255157563,Bălți Oraș,18:26,osm:n2291476836,Grinăuți,21:40,0,194,84.9,26.2,9,167/tab.104,Iași - Vasile Lupu - Lipnic - Cernăuți
+1934-00984,720/717,P,pers,,cfr:60921,Iași,20:55,osm:n255367661,Chernivtsi,07:30,1,635,383.5,36.2,49,167/tab.104,Iași - Vasile Lupu - Lipnic - Cernăuți
+1934-00985,711/710,P,pers,,osm:n255367661,Chernivtsi,22:30,cfr:60921,Iași,09:53,1,683,379.3,33.3,43,167/tab.104,Iași - Vasile Lupu - Lipnic - Cernăuți
+1934-00986,7102,P,mixt,,osm:n2291476836,Grinăuți,06:23,osm:p2_92,Bălți Oraș,09:35,0,192,87.9,27.5,9,167/tab.104,Iași - Vasile Lupu - Lipnic - Cernăuți
+1934-00987,714/715,P,pers,,osm:n1255157563,Bălți Oraș,11:00,cfr:60921,Iași,14:05,0,185,102.0,33.1,9,167/tab.104,Iași - Vasile Lupu - Lipnic - Cernăuți
+1934-00988,719/718,P,pers,,osm:n255367661,Chernivtsi,10:26,cfr:60921,Iași,22:47,0,741,379.3,30.7,43,167/tab.104,Iași - Vasile Lupu - Lipnic - Cernăuți
+1934-00989,721,P,pers,,osm:p2_92,Bălți Oraș,09:42,osm:n7958563308,Mateuți,15:17,0,335,121.9,21.8,13,168/tab.105,Bălți - Mateuți - Rezina
+1934-00990,723,P,pers,,osm:p2_92,Bălți Oraș,18:36,osm:n7958563308,Mateuți,00:04,1,328,121.9,22.3,13,168/tab.105,Bălți - Mateuți - Rezina
+1934-00991,722,P,pers,,osm:n7958563308,Mateuți,04:01,osm:n1255157563,Bălți Oraș,09:20,0,319,117.0,22.0,13,168/tab.105,Bălți - Mateuți - Rezina
+1934-00992,724,P,pers,,osm:n7958563308,Mateuți,12:28,osm:n1255157563,Bălți Oraș,18:15,0,347,117.0,20.2,13,168/tab.105,Bălți - Mateuți - Rezina
+1934-00993,7103,P,mixt,,osm:n6630990439,Naslavcea,06:57,osm:n6633170650,Otaci,07:46,0,49,18.0,22.0,3,168/tab.106,Lipnic - Volcineț - Atachi
+1934-00994,7105,P,mixt,,osm:n6630990439,Naslavcea,16:42,osm:n6633170650,Otaci,17:40,0,58,18.0,18.6,3,168/tab.106,Lipnic - Volcineț - Atachi
+1934-00995,7104,P,mixt,,osm:n6633170650,Otaci,10:10,osm:n6630990439,Naslavcea,11:04,0,54,18.7,20.7,3,168/tab.106,Lipnic - Volcineț - Atachi
+1934-00996,7106,P,mixt,,osm:n6633170650,Otaci,18:00,osm:n6630990439,Naslavcea,19:41,0,101,18.7,11.1,3,168/tab.106,Lipnic - Volcineț - Atachi
+1934-00997,625,P,pers,,cfr:51190,Roman,05:10,cfr:60725,Buhăiești,07:40,0,150,70.4,28.2,10,169/tab.107,Roman - Buhăești
+1934-00998,627,P,pers,,cfr:51190,Roman,12:53,cfr:60725,Buhăiești,15:26,0,153,70.4,27.6,10,169/tab.107,Roman - Buhăești
+1934-00999,626,P,pers,,cfr:60725,Buhăiești,11:25,cfr:51190,Roman,14:04,0,159,70.9,26.8,10,169/tab.107,Roman - Buhăești
+1934-01000,628,P,pers,,cfr:60725,Buhăiești,17:02,cfr:51190,Roman,19:32,0,150,70.9,28.4,10,169/tab.107,Roman - Buhăești
+1934-01001,8107,P,mixt,,cfr:70706,Brăila,04:25,cfr:70835,Barboși,05:07,0,42,20.0,28.6,4,171/tab.108,București Nord-Buzău-
+1934-01002,801,P,pers,,cfr:10017,București Nord Gr.A,00:20,cfr:71059,Galați,06:41,0,381,263.5,41.5,36,171/tab.108,București Nord-Buzău-
+1934-01003,805,P,pers,,cfr:50342,Buzău,06:25,cfr:71059,Galați,09:25,0,180,133.8,44.6,18,171/tab.108,București Nord-Buzău-
+1934-01004,585,P,auto pers,,cfr:50017,Ploiești Sud,07:10,loc:333,Albești-Muru,10:36,0,206,85.0,24.8,11,171/tab.108,București Nord-Buzău-
+1934-01005,917,P,pers,,cfr:50342,Buzău,08:19,cfr:80892,Constanța,13:46,0,327,214.3,39.3,26,171/tab.108 196/tab.121 183/tab.115,București Nord-Buzău-
+1934-01006,737/742,P,pers,,cfr:71059,Galați,07:40,osm:n8706735152,Chișinău,16:35,0,535,305.8,34.3,24,171/tab.108 173/tab.108,București Nord-Buzău-
+1934-01007,83,A,accl,,cfr:10017,București Nord Gr.A,06:55,cfr:71059,Galați,10:55,0,240,273.9,68.5,9,171/tab.108,București Nord-Buzău-
+1934-01008,501,P,pers,,cfr:10017,București Nord Gr.A,07:08,cfr:50342,Buzău,10:04,0,176,129.7,44.2,19,171/tab.108,București Nord-Buzău-
+1934-01009,5,R,Rapide,,cfr:10017,București Nord Gr.A,09:00,tl:28106,Přerov,12:58,1,1678,1466.2,52.4,13,171/tab.108 224/tab.204 225/tab.204,București Nord-Buzău-
+1934-01010,8109,P,mixt,,cfr:70706,Brăila,13:40,cfr:71059,Galați,15:22,0,102,32.0,18.8,6,171/tab.108,București Nord-Buzău-
+1934-01011,503,P,pers,,cfr:10017,București Nord Gr.A,12:03,cfr:50342,Buzău,14:58,0,175,129.7,44.5,19,171/tab.108,București Nord-Buzău-
+1934-01012,807,P,pers,,cfr:50342,Buzău,12:02,cfr:71059,Galați,14:55,0,173,133.8,46.4,18,171/tab.108,București Nord-Buzău-
+1934-01013,71,A,accl,,cfr:10017,București Nord Gr.A,13:25,cfr:50342,Buzău,15:37,0,132,135.6,61.7,4,171/tab.108,București Nord-Buzău-
+1934-01014,589,P,auto pers,,cfr:50017,Ploiești Sud,14:37,cfr:50213,Mizil,15:25,0,48,34.0,42.5,7,171/tab.108,București Nord-Buzău-
+1934-01015,809,P,pers,,cfr:50342,Buzău,15:50,cfr:71059,Galați,18:42,0,172,132.0,46.0,17,171/tab.108,București Nord-Buzău-
+1934-01016,97,A,accel,,cfr:50342,Buzău,16:20,cfr:80892,Constanța,21:02,0,282,223.6,47.6,22,171/tab.108 196/tab.121 184/tab.115,București Nord-Buzău-
+1934-01017,8111,P,mixt,,cfr:70706,Brăila,20:45,cfr:70835,Barboși,21:27,0,42,20.0,28.6,4,171/tab.108,București Nord-Buzău-
+1934-01018,803,P,pers,,cfr:10017,București Nord Gr.A,16:40,cfr:71059,Galați,22:45,0,365,319.0,52.4,36,172/tab.108,Galați-Chișinău
+1934-01019,,A,,,cfr:50017,Ploiești Sud,20:06,cfr:71059,Galați,23:15,0,189,230.8,73.3,9,172/tab.108,Galați-Chișinău
+1934-01020,505,P,pers,,cfr:10017,București Nord Gr.A,19:00,cfr:50342,Buzău,22:07,0,187,162.9,52.3,19,172/tab.108,Galați-Chișinău
+1934-01021,7,R,rap,,cfr:10017,București Nord Gr.A,19:40,cfr:71059,Galați,23:30,0,230,292.4,76.3,7,172/tab.108,Galați-Chișinău
+1934-01022,53,A,accl,,cfr:10017,București Nord Gr.A,20:15,cfr:50342,Buzău,22:22,0,127,150.8,71.3,4,172/tab.108,Galați-Chișinău
+1934-01023,739/744,P,pers,,cfr:71059,Galați,23:52,osm:n8706735152,Chișinău,08:38,1,526,311.4,35.5,24,172/tab.108 174/tab.108,Galați-Chișinău
+1934-01024,63,A,accl,,cfr:10017,București Nord Gr.A,22:25,cfr:50342,Buzău,00:34,1,129,154.9,72.0,5,172/tab.108,Galați-Chișinău
+1934-01025,51,A,accl,,cfr:10017,București Nord Gr.A,23:20,cfr:50342,Buzău,01:18,1,118,154.9,78.7,5,172/tab.108,Galați-Chișinău
+1934-01026,745/748,P,pers,,osm:n836083540,Basarabeasca,22:43,osm:n8706735152,Chișinău,03:15,1,272,126.8,28.0,12,173/tab.108,
+1934-01027,802,P,pers,,cfr:71059,Galați,22:50,cfr:10017,București Nord Gr.A,05:45,1,415,264.2,38.2,36,175/tab.108 177/tab.108,Chișinău - Galați
+1934-01028,743/740,P,pers,,osm:n415964911,Chișinău,19:05,cfr:71059,Galați,05:00,1,595,301.5,30.4,21,175/tab.108,Chișinău - Galați
+1934-01029,86/87,A,accl,,cfr:71059,Galați,05:40,cfr:30691,Brașov,11:50,0,370,330.8,53.6,22,175/tab.108 177/tab.108 141/tab.81 63/tab.29,Chișinău - Galați
+1934-01030,8,R,rap,,cfr:71059,Galați,06:20,cfr:10017,București Nord Gr.A,10:15,0,235,278.6,71.1,7,175/tab.108 177/tab.108,Chișinău - Galați
+1934-01031,804,P,pers,,cfr:71059,Galați,06:50,cfr:10017,București Nord Gr.A,13:10,0,380,264.2,41.7,36,175/tab.108 177/tab.108,Chișinău - Galați
+1934-01032,8108,P,mixt,,cfr:70782,Vădeni Hm.,08:13,cfr:70706,Brăila,08:48,0,35,13.0,22.3,3,175/tab.108,Chișinău - Galați
+1934-01033,747/746,P,pers,,osm:n415964911,Chișinău,01:05,osm:n836083540,Basarabeasca,04:43,0,218,123.2,33.9,8,175/tab.108,Chișinău - Galați
+1934-01034,806,P,pers,,cfr:71059,Galați,12:00,cfr:50342,Buzău,14:56,0,176,134.6,45.9,18,175/tab.108,Chișinău - Galați
+1934-01035,741/738,P,pers,,osm:n415964911,Chișinău,08:40,cfr:71059,Galați,17:30,0,530,285.8,32.4,21,176/tab.108,Buzău - București Nord
+1934-01036,808,P,pers,,cfr:71059,Galați,14:56,cfr:50342,Buzău,17:58,0,182,156.1,51.5,18,176/tab.108,Buzău - București Nord
+1934-01037,8110,P,mixt,,cfr:71059,Galați,15:38,cfr:70706,Brăila,16:57,0,79,33.2,25.2,6,176/tab.108,Buzău - București Nord
+1934-01038,810,P,pers,,cfr:71059,Galați,18:04,cfr:50342,Buzău,20:57,0,173,156.1,54.1,18,176/tab.108,Buzău - București Nord
+1934-01039,84,A,accl,,cfr:71059,Galați,19:00,cfr:10017,București Nord Gr.A,23:13,0,253,297.2,70.5,9,176/tab.108 178/tab.108,Buzău - București Nord
+1934-01040,8112,P,mixt,,cfr:70835,Barboși,21:50,cfr:70706,Brăila,22:35,0,45,21.8,29.1,4,176/tab.108,Buzău - București Nord
+1934-01041,918,P,pers,,cfr:70512,Făurei,20:46,cfr:50342,Buzău,21:34,0,48,49.8,62.2,5,176/tab.108,Buzău - București Nord
+1934-01042,506,P,pers,,cfr:50342,Buzău,06:32,cfr:10017,București Nord Gr.A,09:47,0,195,129.6,39.9,19,177/tab.108,
+1934-01043,504,P,pers,,cfr:50342,Buzău,14:22,cfr:10017,București Nord Gr.A,17:35,0,193,162.9,50.7,19,178/tab.108,
+1934-01044,502,P,pers,,cfr:50342,Buzău,18:29,cfr:10017,București Nord Gr.A,21:25,0,176,162.9,55.5,19,178/tab.108,
+1934-01045,825,P,pers,,cfr:82072,Slobozia Veche,01:55,cfr:71889,Țăndărei,02:43,0,48,28.5,35.6,5,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01046,919/922,P,pers,,cfr:50017,Ploiești Sud,02:05,cfr:82204,Călărași Sud,07:33,0,328,169.7,31.0,23,179/tab.109 195/tab.119 195/tab.120,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01047,8101,P,mixt,,cfr:82072,Slobozia Veche,06:00,cfr:71889,Țăndărei,07:05,0,65,28.5,26.3,5,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01048,821,P,pers,,cfr:50017,Ploiești Sud,07:55,cfr:82072,Slobozia Veche,11:17,0,202,120.5,35.8,19,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01049,827,P,pers,,cfr:82072,Slobozia Veche,11:30,cfr:71889,Țăndărei,12:15,0,45,28.5,38.0,5,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01050,823,P,pers,,cfr:50017,Ploiești Sud,16:50,cfr:82072,Slobozia Veche,20:18,0,208,120.5,34.8,19,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01051,8103,P,mixt,,cfr:82072,Slobozia Veche,20:45,cfr:71889,Țăndărei,22:00,0,75,28.5,22.8,5,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01052,8104,P,mixt,,cfr:71889,Țăndărei,00:18,cfr:82072,Slobozia Veche,01:35,0,77,30.1,23.5,5,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01053,826,P,pers,,cfr:71889,Țăndărei,04:00,cfr:82072,Slobozia Veche,04:45,0,45,30.1,40.1,5,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01054,822,P,pers,,cfr:82072,Slobozia Veche,04:53,cfr:50017,Ploiești Sud,08:25,0,212,121.0,34.2,19,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01055,8102,P,mixt,,cfr:71889,Țăndărei,08:15,cfr:82072,Slobozia Veche,09:30,0,75,30.1,24.1,5,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01056,828,P,pers,,cfr:71889,Țăndărei,13:25,cfr:82072,Slobozia Veche,14:10,0,45,30.1,40.1,5,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01057,824,P,pers,,cfr:82072,Slobozia Veche,14:21,cfr:50017,Ploiești Sud,17:50,0,209,121.0,34.7,19,179/tab.109,Ploiești Sud - Slobozia V. - Țăndărei
+1934-01058,605,P,pers,,cfr:71059,Galați,06:46,cfr:60921,Iași,12:40,0,354,236.4,40.1,37,180/tab.110 157/tab.100,Galați - Bârlad
+1934-01059,829,P,pers,,cfr:71059,Galați,16:10,cfr:60490,Bârlad,18:46,0,156,111.4,42.9,19,180/tab.110,Galați - Bârlad
+1934-01060,831,P,pers,,cfr:71059,Galați,23:35,cfr:60490,Bârlad,02:03,1,148,111.4,45.2,19,180/tab.110,Galați - Bârlad
+1934-01061,830,P,pers,,cfr:60490,Bârlad,04:54,cfr:71059,Galați,07:29,0,155,109.7,42.5,19,180/tab.110,Galați - Bârlad
+1934-01062,832,P,pers,,cfr:60490,Bârlad,14:50,cfr:71059,Galați,17:48,0,178,109.7,37.0,19,180/tab.110,Galați - Bârlad
+1934-01063,849,P,pers,,cfr:60490,Bârlad,04:17,osm:n836083540,Basarabeasca,12:04,0,467,178.8,23.0,18,181/tab.111,Bârlad - Zorleni - Basarabeasca
+1934-01064,850,P,pers,,osm:n836083540,Basarabeasca,05:06,cfr:60490,Bârlad,13:04,0,478,174.3,21.9,18,181/tab.111,Bârlad - Zorleni - Basarabeasca
+1934-01065,843,P,pers,,osm:n1330095094,Bilhorod-Dnistrovskyi,05:30,osm:n854518226,Bugaz,06:14,0,44,20.0,27.3,3,181/tab.112,Basarabeasca - Cetatea Albă - Bugaz
+1934-01066,839,P,pers,,osm:n836083540,Basarabeasca,05:35,cfr:42929,Sărata h.,07:49,0,134,446.5,199.9,2,181/tab.112,Basarabeasca - Cetatea Albă - Bugaz
+1934-01067,845,P,pers,,osm:n1330095094,Bilhorod-Dnistrovskyi,09:30,osm:n854518226,Bugaz,10:20,0,50,20.0,24.0,3,181/tab.112,Basarabeasca - Cetatea Albă - Bugaz
+1934-01068,847,P,pers,,osm:n1330095094,Bilhorod-Dnistrovskyi,14:00,osm:n854518226,Bugaz,14:50,0,50,20.0,24.0,3,181/tab.112,Basarabeasca - Cetatea Albă - Bugaz
+1934-01069,841,P,pers,,osm:n836083540,Basarabeasca,13:20,cfr:42929,Sărata h.,15:30,0,130,446.5,206.1,2,181/tab.112,Basarabeasca - Cetatea Albă - Bugaz
+1934-01070,844,P,pers,,osm:n854518226,Bugaz,06:30,osm:n1330095094,Bilhorod-Dnistrovskyi,07:14,0,44,21.0,28.6,3,181/tab.112,Basarabeasca - Cetatea Albă - Bugaz
+1934-01071,846,P,pers,,osm:n854518226,Bugaz,12:00,osm:n1330095094,Bilhorod-Dnistrovskyi,12:48,0,48,21.0,26.2,3,181/tab.112,Basarabeasca - Cetatea Albă - Bugaz
+1934-01072,848,P,pers,,osm:n854518226,Bugaz,17:37,osm:n1330095094,Bilhorod-Dnistrovskyi,18:25,0,48,21.0,26.2,3,181/tab.112,Basarabeasca - Cetatea Albă - Bugaz
+1934-01073,7107,P,mixt,,osm:n1093767315,Zaim,02:00,osm:n562882841,Chircăiești,03:09,0,69,23.0,20.0,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01074,726,P,pers,,cfr:60610,Bulboaca h.,07:29,osm:n8706735152,Chișinău,08:22,0,53,38.0,43.0,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01075,735,P,pers,,osm:n1093767315,Zaim,07:25,osm:n562882841,Chircăiești,08:04,0,39,23.0,35.4,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01076,728,P,pers,,cfr:60610,Bulboaca h.,10:53,osm:n8706735152,Chișinău,11:45,0,52,38.0,43.8,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01077,730,P,pers,,cfr:60610,Bulboaca h.,15:23,osm:n8706735152,Chișinău,16:20,0,57,38.0,40.0,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01078,731/734,P,pers,,osm:n1093767315,Zaim,15:49,osm:n8706735152,Chișinău,19:04,0,195,98.0,30.2,4,182/tab.113,Câinari-Tighina-Chișinău
+1934-01079,733/732,P,pers,,osm:n8706735152,Chișinău,06:35,osm:n1093767315,Zaim,09:34,0,179,99.2,33.2,4,182/tab.113,Câinari-Tighina-Chișinău
+1934-01080,725,P,pers,,osm:n8706735152,Chișinău,08:55,cfr:60610,Bulboaca h.,09:48,0,53,40.2,45.5,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01081,727,P,pers,,osm:n8706735152,Chișinău,12:55,cfr:60610,Bulboaca h.,13:50,0,55,40.2,43.8,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01082,736,P,pers,,osm:n562882841,Chircăiești,19:17,osm:p2_123,Zaim,19:58,0,41,23.0,33.7,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01083,729,P,pers,,osm:n8706735152,Chișinău,18:10,cfr:60610,Bulboaca h.,19:09,0,59,40.2,40.9,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01084,7108,P,mixt,,osm:n562882841,Chircăiești,00:42,osm:p2_123,Zaim,01:47,0,65,23.0,21.2,3,182/tab.113,Câinari-Tighina-Chișinău
+1934-01085,552/547,P,pers,,cfr:60921,Iași,08:05,cfr:54233,Botoșani,13:34,0,329,191.1,34.9,20,182/tab.114,Iași-Dorohoi-Botoșani
+1934-01086,554/549,P,pers,,cfr:60921,Iași,19:20,cfr:54233,Botoșani,00:54,1,334,191.1,34.3,20,182/tab.114,Iași-Dorohoi-Botoșani
+1934-01087,548/551,P,pers,,cfr:54233,Botoșani,05:20,cfr:60921,Iași,11:00,0,340,192.6,34.0,20,182/tab.114,Iași-Dorohoi-Botoșani
+1934-01088,550/553,P,pers,,cfr:54233,Botoșani,15:24,cfr:60921,Iași,21:02,0,338,192.6,34.2,20,182/tab.114,Iași-Dorohoi-Botoșani
+1934-01089,905,P,pers,,cfr:32663,Oradea,09:00,cfr:80892,Constanța,06:19,1,1279,938.4,44.0,38,183/tab.115,București Nord - București Est-Fetești-
+1934-01090,909,P,pers,,cfr:80581,Cernavodă Pod,07:00,cfr:80892,Constanța,08:30,0,90,62.3,41.5,10,183/tab.115,București Nord - București Est-Fetești-
+1934-01091,903,P,pers,,cfr:32663,Oradea,18:05,cfr:80892,Constanța,19:12,1,1507,897.4,35.7,38,183/tab.115,București Nord - București Est-Fetești-
+1934-01092,B.C.,R,fulger,,cfr:10017,București Nord Gr.A,18:05,cfr:80892,Constanța,21:23,0,198,261.5,79.3,9,184/tab.115,Constanța-Carmen Sylva
+1934-01093,B.C.a,R,fulger,,cfr:80892,Constanța,21:35,cfr:80830,Palas,21:44,0,9,4.8,31.8,2,184/tab.115,Constanța-Carmen Sylva
+1934-01094,908/911,P,pers,,cfr:80684,Medgidia,23:52,cfr:80892,Constanța,00:40,1,48,40.5,50.7,6,184/tab.115,Constanța-Carmen Sylva
+1934-01095,953,P,pers,,cfr:80892,Constanța,06:53,cfr:81080,Eforie Sud,07:29,0,36,12.8,21.3,4,185/tab.115,
+1934-01096,955,P,pers,,cfr:80892,Constanța,08:45,cfr:81080,Eforie Sud,09:22,0,37,12.8,20.7,4,185/tab.115,
+1934-01097,957,P,pers,,cfr:80892,Constanța,11:25,cfr:81080,Eforie Sud,12:02,0,37,12.8,20.7,4,185/tab.115,
+1934-01098,959,P,pers,,cfr:80892,Constanța,12:02,cfr:81080,Eforie Sud,12:34,0,32,12.8,23.9,4,185/tab.115,
+1934-01099,961,P,pers,,cfr:80892,Constanța,13:00,cfr:81080,Eforie Sud,13:37,0,37,12.8,20.7,4,185/tab.115,
+1934-01100,963,P,pers,,cfr:80892,Constanța,14:15,cfr:81080,Eforie Sud,14:54,0,39,12.8,19.6,4,185/tab.115,
+1934-01101,965,P,pers,,cfr:80892,Constanța,18:05,cfr:81080,Eforie Sud,18:45,0,40,12.8,19.1,4,185/tab.115,
+1934-01102,967,P,pers,,cfr:80892,Constanța,19:40,cfr:81080,Eforie Sud,20:17,0,37,18.8,30.5,4,186/tab.115,
+1934-01103,969,P,pers,,cfr:80892,Constanța,21:40,cfr:81080,Eforie Sud,22:17,0,37,18.8,30.5,4,186/tab.115,
+1934-01104,951,P,pers,,cfr:80892,Constanța,00:01,cfr:81080,Eforie Sud,00:32,0,31,18.8,36.4,4,186/tab.115,
+1934-01105,972,P,pers,,cfr:81080,Eforie Sud,21:58,cfr:80892,Constanța,22:52,0,54,17.8,19.8,5,187/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01106,906,P,pers,,cfr:80892,Constanța,23:35,cfr:10017,București Nord Gr.A,06:02,1,387,238.1,36.9,35,187/tab.115 189/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01107,952,P,pers,,cfr:81080,Eforie Sud,00:20,cfr:80892,Constanța,01:02,0,42,17.8,25.4,5,187/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01108,912/907,P,pers,,cfr:80892,Constanța,05:00,cfr:80684,Medgidia,05:46,0,46,35.8,46.7,6,187/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01109,98,A,accel,,cfr:80892,Constanța,05:25,cfr:50342,Buzău,10:06,0,281,220.8,47.1,23,187/tab.115 196/tab.121,Carmen Sylva-Constanța-Fetești-
+1934-01110,956,P,pers,,cfr:81080,Eforie Sud,06:10,cfr:80892,Constanța,06:52,0,42,17.8,25.4,5,187/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01111,C.B. a,R,fulger Regele Carol I,,cfr:80892,Constanța,06:20,cfr:80775,Valul lui Traian,06:45,0,25,11.8,28.3,3,187/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01112,C.B.,R,fulger Reg. Carol I,,cfr:80892,Constanța,07:08,cfr:80361,Ciulnița,08:54,0,106,129.6,73.3,7,187/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01113,904a,P,pers,,cfr:80892,Constanța,06:05,cfr:80830,Palas,06:17,0,12,4.8,23.9,2,187/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01114,954,P,pers,,cfr:81080,Eforie Sud,05:23,cfr:80892,Constanța,06:05,0,42,17.8,25.4,5,187/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01115,904,P,pers,,cfr:80892,Constanța,06:20,cfr:10017,București Nord Gr.A,12:25,0,365,243.5,40.0,37,187/tab.115 189/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01116,958,P,pers,,cfr:81080,Eforie Sud,07:55,cfr:80892,Constanța,08:43,0,48,17.8,22.2,5,187/tab.115,Carmen Sylva-Constanța-Fetești-
+1934-01117,960,P,pers,,cfr:81080,Eforie Sud,10:35,cfr:80892,Constanța,11:23,0,48,19.0,23.8,5,188/tab.115,București Est - București Nord
+1934-01118,962,P,pers,,cfr:81080,Eforie Sud,12:50,cfr:80892,Constanța,13:39,0,49,19.0,23.3,5,188/tab.115,București Est - București Nord
+1934-01119,964,P,pers,,cfr:81080,Eforie Sud,14:10,cfr:80892,Constanța,14:58,0,48,19.0,23.8,5,188/tab.115,București Est - București Nord
+1934-01120,966,P,pers,,cfr:81080,Eforie Sud,17:55,cfr:80892,Constanța,18:44,0,49,19.0,23.3,5,188/tab.115,București Est - București Nord
+1934-01121,968,P,pers,,cfr:81080,Eforie Sud,18:27,cfr:80892,Constanța,19:12,0,45,19.0,25.4,5,188/tab.115,București Est - București Nord
+1934-01122,970,P,pers,,cfr:81080,Eforie Sud,19:30,cfr:80892,Constanța,20:19,0,49,19.0,23.3,5,188/tab.115,București Est - București Nord
+1934-01123,902,P,pers,,cfr:80892,Constanța,15:35,cfr:10017,București Nord Gr.A,21:18,0,343,295.7,51.7,38,188/tab.115 190/tab.115,București Est - București Nord
+1934-01124,918,P,pers,,cfr:80892,Constanța,16:00,cfr:50342,Buzău,21:34,0,334,229.7,41.3,27,188/tab.115 196/tab.121,București Est - București Nord
+1934-01125,910,P,pers,,cfr:80892,Constanța,18:35,cfr:80581,Cernavodă Pod,20:00,0,85,69.4,49.0,11,188/tab.115,București Est - București Nord
+1934-01126,92,A,accel,,cfr:80892,Constanța,19:05,cfr:10017,București Nord Gr.A,22:50,0,225,261.8,69.8,10,188/tab.115 190/tab.115,București Est - București Nord
+1934-01127,94,A,accel,,cfr:80892,Constanța,19:30,cfr:10017,București Nord Gr.A,23:15,0,225,263.3,70.2,10,188/tab.115 190/tab.115,București Est - București Nord
+1934-01128,Regele Carol I,R,fulger,,cfr:80361,Ciulnița,09:01,cfr:10017,București Nord Gr.A,10:25,0,84,126.8,90.6,2,189/tab.115,
+1934-01129,973,P,pers,,cfr:81080,Eforie Sud,07:26,loc:13315,Techirghiol,07:36,0,10,6.3,37.8,2,191/tab.116,Eforie - Techirghiol
+1934-01130,975,P,pers,,cfr:81080,Eforie Sud,09:18,loc:13315,Techirghiol,09:28,0,10,6.3,37.8,2,191/tab.116,Eforie - Techirghiol
+1934-01131,977,P,pers,,cfr:81080,Eforie Sud,11:59,loc:13315,Techirghiol,12:09,0,10,6.3,37.8,2,191/tab.116,Eforie - Techirghiol
+1934-01132,979,P,pers,,cfr:81080,Eforie Sud,13:33,loc:13315,Techirghiol,13:43,0,10,6.3,37.8,2,191/tab.116,Eforie - Techirghiol
+1934-01133,981,P,pers,,cfr:81080,Eforie Sud,14:50,loc:13315,Techirghiol,15:00,0,10,6.3,37.8,2,191/tab.116,Eforie - Techirghiol
+1934-01134,983,P,pers,,cfr:81080,Eforie Sud,18:42,loc:13315,Techirghiol,18:52,0,10,6.3,37.8,2,191/tab.116,Eforie - Techirghiol
+1934-01135,985,P,pers,,cfr:81080,Eforie Sud,20:14,loc:13315,Techirghiol,20:24,0,10,6.3,37.8,2,191/tab.116,Eforie - Techirghiol
+1934-01136,969a,P,pers,,cfr:81080,Eforie Sud,22:13,loc:13315,Techirghiol,22:23,0,10,6.3,37.8,2,191/tab.116,Eforie - Techirghiol
+1934-01137,952a,P,pers,,loc:13315,Techirghiol,00:05,cfr:81080,Eforie Sud,00:17,0,12,6.3,31.5,2,191/tab.116,Techirghiol - Eforie
+1934-01138,974,P,pers,,loc:13315,Techirghiol,07:48,cfr:81080,Eforie Sud,08:00,0,12,6.3,31.5,2,191/tab.116,Techirghiol - Eforie
+1934-01139,976,P,pers,,loc:13315,Techirghiol,10:25,cfr:81080,Eforie Sud,10:37,0,12,6.3,31.5,2,191/tab.116,Techirghiol - Eforie
+1934-01140,978,P,pers,,loc:13315,Techirghiol,12:40,cfr:81080,Eforie Sud,12:52,0,12,6.3,31.5,2,191/tab.116,Techirghiol - Eforie
+1934-01141,980,P,pers,,loc:13315,Techirghiol,14:03,cfr:81080,Eforie Sud,14:15,0,12,6.3,31.5,2,191/tab.116,Techirghiol - Eforie
+1934-01142,982,P,pers,,loc:13315,Techirghiol,17:48,cfr:81080,Eforie Sud,18:00,0,12,6.3,31.5,2,191/tab.116,Techirghiol - Eforie
+1934-01143,984,P,pers,,loc:13315,Techirghiol,19:20,cfr:81080,Eforie Sud,19:32,0,12,6.3,31.5,2,191/tab.116,Techirghiol - Eforie
+1934-01144,986,P,pers,,loc:13315,Techirghiol,21:35,cfr:81080,Eforie Sud,21:47,0,12,6.3,31.5,2,191/tab.116,Techirghiol - Eforie
+1934-01145,987,P,pers,,cfr:80892,Constanța,07:00,loc:13286,Mamaia,07:31,0,31,11.3,21.8,5,191/tab.117,Constanța - Mamaia
+1934-01146,991,P,pers,,cfr:80892,Constanța,08:00,loc:13286,Mamaia,08:30,0,30,11.3,22.5,5,191/tab.117,Constanța - Mamaia
+1934-01147,993,P,pers,,cfr:80892,Constanța,09:00,loc:13286,Mamaia,09:28,0,28,11.3,24.2,5,191/tab.117,Constanța - Mamaia
+1934-01148,995,P,pers,,cfr:80892,Constanța,10:52,loc:13286,Mamaia,11:19,0,27,11.3,25.1,5,191/tab.117,Constanța - Mamaia
+1934-01149,997,P,pers,,cfr:80892,Constanța,11:32,loc:13286,Mamaia,12:01,0,29,11.3,23.3,5,191/tab.117,Constanța - Mamaia
+1934-01150,991a,P,pers,,cfr:80892,Constanța,12:59,loc:13286,Mamaia,13:26,0,27,11.3,25.1,5,191/tab.117,Constanța - Mamaia
+1934-01151,99,P,pers,,cfr:80892,Constanța,15:30,loc:13286,Mamaia,15:57,0,27,11.3,25.1,5,191/tab.117,Constanța - Mamaia
+1934-01152,989,P,pers,,cfr:80892,Constanța,16:05,loc:13286,Mamaia,16:36,0,31,11.3,21.8,5,191/tab.117,Constanța - Mamaia
+1934-01153,988,P,pers,,loc:13286,Mamaia,08:56,cfr:80892,Constanța,09:27,0,31,9.0,17.4,5,191/tab.117,Mamaia - Constanța
+1934-01154,992,P,pers,,loc:13286,Mamaia,10:20,cfr:80892,Constanța,10:50,0,30,9.0,18.0,5,191/tab.117,Mamaia - Constanța
+1934-01155,994,P,pers,,loc:13286,Mamaia,11:30,cfr:80892,Constanța,11:58,0,28,9.0,19.3,5,191/tab.117,Mamaia - Constanța
+1934-01156,996,P,pers,,loc:13286,Mamaia,12:30,cfr:80892,Constanța,12:58,0,28,9.0,19.3,5,191/tab.117,Mamaia - Constanța
+1934-01157,998,P,pers,,loc:13286,Mamaia,13:30,cfr:80892,Constanța,13:58,0,28,9.0,19.3,5,191/tab.117,Mamaia - Constanța
+1934-01158,992a,P,pers,,loc:13286,Mamaia,14:30,cfr:80892,Constanța,15:00,0,30,9.0,18.0,5,191/tab.117,Mamaia - Constanța
+1934-01159,1000,P,pers,,loc:13286,Mamaia,17:30,cfr:80892,Constanța,17:58,0,28,9.0,19.3,5,191/tab.117,Mamaia - Constanța
+1934-01160,990,P,pers,,loc:13286,Mamaia,18:24,cfr:80892,Constanța,18:55,0,31,9.0,17.4,5,191/tab.117,Mamaia - Constanța
+1934-01161,801,P,pers,,cfr:10017,București Nord Gr.A,00:20,cfr:50017,Ploiești Sud,01:37,0,77,60.7,47.3,8,193/tab.118,București Nord -
+1934-01162,391,P,pers,,cfr:10017,București Nord Gr.A,05:50,cfr:30691,Brașov,10:40,0,290,177.0,36.6,19,193/tab.118 63/tab.29,București Nord -
+1934-01163,301,P,pers,,cfr:10017,București Nord Gr.A,06:05,cfr:50017,Ploiești Sud,07:20,0,75,60.7,48.6,8,193/tab.118,București Nord -
+1934-01164,501,P,pers,,cfr:10017,București Nord Gr.A,07:08,cfr:50017,Ploiești Sud,08:24,0,76,60.7,47.9,8,193/tab.118,București Nord -
+1934-01165,31,A,accl,,cfr:10017,București Nord Gr.A,08:20,cfr:31645,Teiuș,17:38,0,558,405.1,43.6,33,193/tab.118 63/tab.29 65/tab.29,București Nord -
+1934-01166,303,P,pers,,cfr:10017,București Nord Gr.A,09:20,cfr:50017,Ploiești Sud,10:35,0,75,60.7,48.6,8,193/tab.118,București Nord -
+1934-01167,503,P,pers,,cfr:10017,București Nord Gr.A,12:03,cfr:50017,Ploiești Sud,13:18,0,75,60.7,48.6,8,193/tab.118,București Nord -
+1934-01168,393,P,pers.,,cfr:10017,București Nord Gr.A,14:10,cfr:30615,Predeal,18:08,0,238,151.0,38.1,14,193/tab.118 63/tab.29,București Nord -
+1934-01169,305,P,pers.,,cfr:10017,București Nord Gr.A,15:05,cfr:50017,Ploiești Sud,16:21,0,76,60.7,47.9,8,193/tab.118,București Nord -
+1934-01170,803,P,pers,,cfr:10017,București Nord Gr.A,16:40,cfr:50017,Ploiești Sud,17:58,0,78,60.7,46.7,8,193/tab.118,București Nord -
+1934-01171,,R,Lux,,cfr:10017,București Nord Gr.A,17:40,cfr:30304,Ploiești Vest,18:28,0,48,66.9,83.6,2,194/tab.118,Ploiești (Sud și Vest)
+1934-01172,21,R,rap,,cfr:10017,București Nord Gr.A,18:45,cfr:09461,Lokoshaza,08:10,1,805,704.3,52.5,42,194/tab.118 64/tab.29 66/tab.29 68/tab.29 70/tab.29,Ploiești (Sud și Vest)
+1934-01173,505,P,pers,,cfr:10017,București Nord Gr.A,19:00,cfr:50017,Ploiești Sud,20:16,0,76,71.8,56.7,8,194/tab.118,Ploiești (Sud și Vest)
+1934-01174,41,A,accl,,cfr:10017,București Nord Gr.A,20:55,cfr:31645,Teiuș,06:08,1,553,440.4,47.8,30,194/tab.118 64/tab.29 66/tab.29,Ploiești (Sud și Vest)
+1934-01175,23,A,accl,,cfr:10017,București Nord Gr.A,23:35,cfr:21834,Arad,14:04,1,869,709.7,49.0,56,194/tab.118 64/tab.29 66/tab.29 68/tab.29,Ploiești (Sud și Vest)
+1934-01176,307,P,pers,,cfr:10017,București Nord Gr.A,23:50,cfr:50017,Ploiești Sud,01:05,1,75,71.8,57.4,8,194/tab.118,Ploiești (Sud și Vest)
+1934-01177,,R,Lux,,cfr:30304,Ploiești Vest,14:06,cfr:10017,București Nord Gr.A,14:55,0,49,66.9,81.9,2,194/tab.118,București Nord
+1934-01178,9105,P,mixt,,cfr:80361,Ciulnița,03:20,cfr:82072,Slobozia Veche,03:59,0,39,17.5,26.9,3,195/tab.119,Ciulnița - Slobozia Veche
+1934-01179,929,P,pers,,cfr:80361,Ciulnița,10:08,cfr:82072,Slobozia Veche,10:33,0,25,17.5,42.0,3,195/tab.119,Ciulnița - Slobozia Veche
+1934-01180,931,P,pers,,cfr:80361,Ciulnița,19:42,cfr:82072,Slobozia Veche,20:07,0,25,17.5,42.0,3,195/tab.119,Ciulnița - Slobozia Veche
+1934-01181,933,P,pers,,cfr:80361,Ciulnița,21:33,cfr:82072,Slobozia Veche,21:58,0,25,17.5,42.0,3,195/tab.119,Ciulnița - Slobozia Veche
+1934-01182,930,P,pers,,cfr:82072,Slobozia Veche,02:05,cfr:80361,Ciulnița,02:33,0,28,19.4,41.5,3,195/tab.119,Ciulnița - Slobozia Veche
+1934-01183,932,P,pers,,cfr:82072,Slobozia Veche,08:12,cfr:80361,Ciulnița,08:40,0,28,19.4,41.5,3,195/tab.119,Ciulnița - Slobozia Veche
+1934-01184,9106,P,mixt,,cfr:82072,Slobozia Veche,15:37,cfr:80361,Ciulnița,16:20,0,43,19.4,27.0,3,195/tab.119,Ciulnița - Slobozia Veche
+1934-01185,934,P,pers,,cfr:82072,Slobozia Veche,20:32,cfr:80361,Ciulnița,21:00,0,28,19.4,41.5,3,195/tab.119,Ciulnița - Slobozia Veche
+1934-01186,9103,P,mixt,,cfr:80361,Ciulnița,03:15,loc:13815,Călărași,06:40,0,205,32.8,9.6,4,195/tab.120,Ciulnița - Călărași Port
+1934-01187,923,P,pers,,cfr:80361,Ciulnița,10:10,loc:13815,Călărași,11:25,0,75,32.8,26.3,4,195/tab.120,Ciulnița - Călărași Port
+1934-01188,925,P,pers,,cfr:80361,Ciulnița,16:55,loc:13815,Călărași,18:16,0,81,32.8,24.3,4,195/tab.120,Ciulnița - Călărași Port
+1934-01189,927,P,pers,,cfr:80361,Ciulnița,19:40,cfr:82204,Călărași Sud,22:32,0,172,89.8,31.3,6,195/tab.120,Ciulnița - Călărași Port
+1934-01190,924,P,pers,,cfr:82204,Călărași Sud,01:40,cfr:80361,Ciulnița,02:40,0,60,27.0,27.0,3,195/tab.120,Ciulnița - Călărași Port
+1934-01191,926,P,pers,,loc:13815,Călărași,07:25,cfr:80361,Ciulnița,08:45,0,80,29.3,22.0,4,195/tab.120,Ciulnița - Călărași Port
+1934-01192,9104,P,mixt,,loc:13815,Călărași,14:50,cfr:80361,Ciulnița,16:15,0,85,29.3,20.7,4,195/tab.120,Ciulnița - Călărași Port
+1934-01193,920/921,P,pers,,cfr:82204,Călărași Sud,16:48,cfr:50017,Ploiești Sud,22:10,0,322,165.5,30.8,23,195/tab.120 195/tab.119 179/tab.109,Ciulnița - Călărași Port
+1934-01194,928,P,pers,,loc:13815,Călărași,17:55,cfr:80361,Ciulnița,19:12,0,77,29.3,22.8,4,195/tab.120,Ciulnița - Călărași Port
+1934-01195,934,P,pers,,loc:13815,Călărași,19:45,cfr:80361,Ciulnița,21:02,0,77,29.3,22.8,4,195/tab.120,Ciulnița - Călărași Port
+1934-01196,815,P,pers,,cfr:70512,Făurei,01:25,cfr:80505,Fetești,03:48,0,143,92.5,38.8,11,196/tab.121,Buzău - Făurei - Fetești
+1934-01197,8105,P,mixt,,cfr:70512,Făurei,21:52,cfr:80505,Fetești,01:31,1,219,92.5,25.3,11,196/tab.121,Buzău - Făurei - Fetești
+1934-01198,816,P,pers,,cfr:80505,Fetești,02:06,cfr:70512,Făurei,04:16,0,130,91.6,42.3,11,196/tab.121,Buzău - Făurei - Fetești
+1934-01199,8106,P,mixt,,cfr:80505,Fetești,12:28,cfr:70512,Făurei,16:23,0,235,91.6,23.4,11,196/tab.121,Buzău - Făurei - Fetești
+1934-01200,9109,P,mixt,,cfr:80684,Medgidia,06:00,cfr:83090,Babadag,10:45,0,285,105.7,22.2,12,197/tab.122,Medjidia - Babadag
+1934-01201,915,P,pers,,cfr:80684,Medgidia,19:35,cfr:83090,Babadag,22:39,0,184,105.7,34.5,12,197/tab.122,Medjidia - Babadag
+1934-01202,916,P,pers,,cfr:83090,Babadag,04:00,cfr:80684,Medgidia,07:08,0,188,105.3,33.6,12,197/tab.122,Medjidia - Babadag
+1934-01203,9110,P,mixt,,cfr:83090,Babadag,18:10,cfr:80684,Medgidia,23:20,0,310,105.3,20.4,12,197/tab.122,Medjidia - Babadag
+1934-01204,913,P,pers,,cfr:80684,Medgidia,12:05,cfr:82589,Casicea H,13:35,0,90,46.5,31.0,8,197/tab.123,Medjidia - Bazargic - Oboriște
+1934-01205,9107,P,mixt,,cfr:80684,Medgidia,17:00,cfr:82589,Casicea H,19:35,0,155,46.5,18.0,8,197/tab.123,Medjidia - Bazargic - Oboriște
+1934-01206,9108,P,mixt,,cfr:82589,Casicea H,09:24,est:medjidia,Medjidia,11:35,0,131,46.0,21.1,8,197/tab.123,Medjidia - Bazargic - Oboriște
+1934-01207,914,P,pers,,cfr:82589,Casicea H,14:41,loc:13304,Remus Opreanu,15:59,0,78,40.0,30.8,7,197/tab.123,Medjidia - Bazargic - Oboriște
+1934-01208,908/911,P,pers,,cfr:12417,Boteni h.,17:36,loc:13304,Remus Opreanu,23:30,0,354,126.0,21.4,8,197/tab.123,Medjidia - Bazargic - Oboriște
+1934-01209,836/833,P,pers,,cfr:71059,Galați,00:05,cfr:50811,Adjud,04:51,0,286,130.5,27.4,22,199/tab.124,Galați - Mărășești - Adjud - Tg. Mureș - Războieni
+1934-01210,838,P,pers,,cfr:71059,Galați,05:15,cfr:50691,Mărășești,08:20,0,185,104.5,33.9,19,199/tab.124,Galați - Mărășești - Adjud - Tg. Mureș - Războieni
+1934-01211,441a,P,pers,,cfr:50691,Mărășești,08:28,cfr:53069,Târgu Ocna Hm.,10:25,0,117,78.6,40.3,11,199/tab.124,Galați - Mărășești - Adjud - Tg. Mureș - Războieni
+1934-01212,408/405,P,pers,,cfr:71059,Galați,09:02,cfr:53411,Nădejdea Hm.,18:28,0,566,270.8,28.7,44,199/tab.124 200/tab.124,Galați - Mărășești - Adjud - Tg. Mureș - Războieni
+1934-01213,412/409,P,pers,,cfr:71059,Galați,14:15,cfr:53411,Nădejdea Hm.,23:36,0,561,270.8,29.0,44,199/tab.124 200/tab.124,Galați - Mărășești - Adjud - Tg. Mureș - Războieni
+1934-01214,404/401,P,pers,,cfr:71059,Galați,21:15,cfr:53411,Nădejdea Hm.,06:08,1,533,270.8,30.5,44,199/tab.124 200/tab.124,Galați - Mărășești - Adjud - Tg. Mureș - Războieni
+1934-01215,485,P,pers,,cfr:50811,Adjud,04:57,cfr:53291,Ghimeș,08:24,0,207,111.3,32.3,17,199/tab.124 200/tab.124,Galați - Mărășești - Adjud - Tg. Mureș - Războieni
+1934-01216,415,P,pers,,cfr:40403,Racu hc,16:21,cfr:31774,Războieni,22:40,0,379,237.3,37.6,48,200/tab.124 201/tab.124,
+1934-01217,417,P,pers,,cfr:40403,Racu hc,00:37,cfr:31774,Războieni,06:45,0,368,238.9,38.9,46,200/tab.124 201/tab.124,
+1934-01218,4101,P,mixt,,cfr:40579,Gheorgheni,03:20,cfr:31774,Războieni,10:17,0,417,192.3,27.7,41,200/tab.124 201/tab.124,
+1934-01219,413,P,pers,,cfr:40403,Racu hc,08:36,cfr:31774,Războieni,15:07,0,391,238.9,36.7,48,200/tab.124 201/tab.124,
+1934-01220,4223,P,mixt,,cfr:53291,Ghimeș,09:17,cfr:53411,Nădejdea Hm.,10:45,0,88,29.0,19.8,4,200/tab.124,
+1934-01221,4103,P,mixt,,cfr:42606,Târgu Mureș,11:05,cfr:31774,Războieni,13:35,0,150,59.6,23.9,15,201/tab.124,
+1934-01222,419,P,pers,,cfr:42606,Târgu Mureș,16:40,cfr:31774,Războieni,18:12,0,92,59.6,38.9,15,201/tab.124,
+1934-01223,416,P,pers,,cfr:31774,Războieni,14:08,cfr:40403,Racu hc,20:29,0,381,235.6,37.1,47,202/tab.124,Războieni - Tg. Mureș - Adjud - Mărășești - Galați
+1934-01224,4102,P,mixt,,cfr:31774,Războieni,15:40,cfr:40579,Gheorgheni,22:47,0,427,193.2,27.2,41,202/tab.124,Războieni - Tg. Mureș - Adjud - Mărășești - Galați
+1934-01225,4104,P,mixt,,cfr:31774,Războieni,18:40,cfr:42606,Târgu Mureș,20:54,0,134,59.5,26.7,15,202/tab.124,Războieni - Tg. Mureș - Adjud - Mărășești - Galați
+1934-01226,418,P,pers,,cfr:31774,Războieni,23:32,cfr:40403,Racu hc,06:22,1,410,235.6,34.5,47,202/tab.124,Războieni - Tg. Mureș - Adjud - Mărășești - Galați
+1934-01227,414,P,pers,,cfr:31774,Războieni,07:05,cfr:40403,Racu hc,13:23,0,378,235.6,37.4,48,202/tab.124,Războieni - Tg. Mureș - Adjud - Mărășești - Galați
+1934-01228,420,P,pers,,cfr:31774,Războieni,10:40,cfr:42606,Târgu Mureș,12:13,0,93,59.5,38.4,14,202/tab.124,Războieni - Tg. Mureș - Adjud - Mărășești - Galați
+1934-01229,4224,P,mixt,,cfr:53411,Nădejdea Hm.,17:18,cfr:53291,Ghimeș,18:55,0,97,29.0,17.9,5,203/tab.124,
+1934-01230,402/403,P,pers,,cfr:53411,Nădejdea Hm.,21:12,cfr:71059,Galați,05:38,1,506,270.7,32.1,44,203/tab.124,
+1934-01231,486,P,pers,,cfr:53411,Nădejdea Hm.,00:57,cfr:50811,Adjud,04:42,0,225,136.0,36.3,22,203/tab.124,
+1934-01232,834/835,P,pers,,cfr:50811,Adjud,05:07,cfr:71059,Galați,08:26,0,199,134.7,40.6,22,203/tab.124,
+1934-01233,837,P,pers,,cfr:50691,Mărășești,10:23,cfr:71059,Galați,13:12,0,169,106.5,37.8,19,203/tab.124,
+1934-01234,406/407,P,pers,,cfr:53411,Nădejdea Hm.,08:53,cfr:71059,Galați,16:25,0,452,270.7,35.9,45,203/tab.124,
+1934-01235,410/411,P,pers,,cfr:53411,Nădejdea Hm.,14:04,cfr:71059,Galați,22:00,0,476,270.7,34.1,45,203/tab.124,
+1934-01236,4225,P,mixt,,cfr:53174,Comănești,07:15,osm:n1879634465,Moinești,07:40,0,25,7.7,18.4,2,204/tab.125,Comănești-Moinești
+1934-01237,4227,P,mixt,,cfr:53174,Comănești,11:10,osm:n1879634465,Moinești,11:35,0,25,7.7,18.4,2,204/tab.125,Comănești-Moinești
+1934-01238,4229,P,mixt,,cfr:53174,Comănești,16:21,osm:n1879634465,Moinești,16:46,0,25,7.7,18.4,2,204/tab.125,Comănești-Moinești
+1934-01239,4231,P,mixt,,cfr:53174,Comănești,20:50,osm:n1879634465,Moinești,21:15,0,25,7.7,18.4,2,204/tab.125,Comănești-Moinești
+1934-01240,4233,P,mixt,,cfr:53174,Comănești,23:20,osm:n1879634465,Moinești,23:45,0,25,7.7,18.4,2,204/tab.125,Comănești-Moinești
+1934-01241,4226,P,mixt,,osm:n1879634465,Moinești,02:30,cfr:53174,Comănești,02:50,0,20,7.7,23.0,2,204/tab.125,Comănești-Moinești
+1934-01242,4228,P,mixt,,osm:n1879634465,Moinești,10:30,cfr:53174,Comănești,10:50,0,20,7.7,23.0,2,204/tab.125,Comănești-Moinești
+1934-01243,4230,P,mixt,,osm:n1879634465,Moinești,15:00,cfr:53174,Comănești,15:20,0,20,7.7,23.0,2,204/tab.125,Comănești-Moinești
+1934-01244,4232,P,mixt,,osm:n1879634465,Moinești,20:05,cfr:53174,Comănești,20:27,0,22,7.7,20.9,2,204/tab.125,Comănești-Moinești
+1934-01245,4234,P,mixt,,osm:n1879634465,Moinești,22:40,cfr:53174,Comănești,23:00,0,20,7.7,23.0,2,204/tab.125,Comănești-Moinești
+1934-01246,473,P,pers,,cfr:42606,Târgu Mureș,05:20,osm:n8628739038,Teaca,09:36,0,256,101.0,23.7,18,204/tab.126,Târgu Mureș-Iuda (linie îngustă)
+1934-01247,4113,P,mixt,,cfr:42606,Târgu Mureș,13:40,loc:9551,Bereni,13:59,0,19,19.8,62.6,3,204/tab.126,Târgu Mureș-Iuda (linie îngustă)
+1934-01248,475,P,pers,,cfr:42606,Târgu Mureș,16:22,osm:n8628739038,Teaca,20:26,0,244,101.0,24.8,18,204/tab.126,Târgu Mureș-Iuda (linie îngustă)
+1934-01249,4114,P,mixt,,loc:9323,Band,06:48,cfr:42606,Târgu Mureș,08:18,0,90,20.4,13.6,7,204/tab.126,Târgu Mureș-Iuda (linie îngustă)
+1934-01250,474,P,pers,,osm:n8628739038,Teaca,05:58,cfr:42606,Târgu Mureș,10:14,0,256,68.4,16.0,18,204/tab.126,Târgu Mureș-Iuda (linie îngustă)
+1934-01251,476,P,pers,,osm:n8628739038,Teaca,12:49,cfr:42606,Târgu Mureș,16:57,0,248,68.4,16.6,18,204/tab.126,Târgu Mureș-Iuda (linie îngustă)
+1934-01252,4114,P,mixt,,cfr:82993,Mihai Viteazu Hm.,04:45,cfr:32338,Negreni h.,06:05,0,80,654.6,491.0,2,205/tab.127,Band - Mihai Viteazu (linie îngustă)
+1934-01253,469,P,pers,,cfr:42606,Târgu Mureș,05:38,cfr:32584,Săcădat h.,09:28,0,230,75.3,19.6,10,205/tab.128,Târgu Mureș - Praid (linie îngustă)
+1934-01254,471,P,pers,,cfr:42606,Târgu Mureș,17:20,cfr:32584,Săcădat h.,21:08,0,228,75.3,19.8,10,205/tab.128,Târgu Mureș - Praid (linie îngustă)
+1934-01255,470,P,pers,,cfr:34233,Praid,05:28,cfr:42606,Târgu Mureș,09:55,0,267,81.4,18.3,24,205/tab.128,Târgu Mureș - Praid (linie îngustă)
+1934-01256,472,P,pers,,cfr:34233,Praid,17:02,cfr:42606,Târgu Mureș,21:30,0,268,81.4,18.2,24,205/tab.128,Târgu Mureș - Praid (linie îngustă)
+1934-01257,4115,P,mixt,,cfr:42814,Luduș,01:10,cfr:42955,Bistrița h.,07:10,0,360,1152.3,192.1,22,206/tab.129,Luduș - Bistrița
+1934-01258,4117,P,mixt,,cfr:42814,Luduș,16:30,cfr:42955,Bistrița h.,22:14,0,344,1152.3,201.0,22,206/tab.129,Luduș - Bistrița
+1934-01259,4116,P,mixt,,cfr:42955,Bistrița h.,00:22,cfr:42814,Luduș,06:00,0,338,191.7,34.0,22,206/tab.129,Luduș - Bistrița
+1934-01260,4118,P,mixt,,cfr:42955,Bistrița h.,15:55,cfr:42814,Luduș,21:35,0,340,191.7,33.8,22,206/tab.129,Luduș - Bistrița
+1934-01261,945,P,pers,,cfr:10017,București Nord Gr.A,06:55,cfr:81846,Oltenița,08:47,0,112,85.3,45.7,16,206/tab.130,București Nord - București Est - Oltenița Port
+1934-01262,M. 921,P,auto pers,,osm:n255388736,București Obor,11:00,cfr:81846,Oltenița,12:27,0,87,64.0,44.1,13,206/tab.130,București Nord - București Est - Oltenița Port
+1934-01263,947,P,pers,,cfr:10017,București Nord Gr.A,13:30,cfr:81846,Oltenița,15:23,0,113,85.3,45.3,16,206/tab.130,București Nord - București Est - Oltenița Port
+1934-01264,949,P,pers,,cfr:10017,București Nord Gr.A,17:35,cfr:81846,Oltenița,19:28,0,113,85.3,45.3,16,206/tab.130,București Nord - București Est - Oltenița Port
+1934-01265,946,P,pers,,cfr:81846,Oltenița,07:11,cfr:10017,București Nord Gr.A,09:05,0,114,77.0,40.5,16,206/tab.130,București Nord - București Est - Oltenița Port
+1934-01266,948,P,pers,,cfr:81846,Oltenița,13:49,cfr:10017,București Nord Gr.A,15:45,0,116,77.0,39.8,16,206/tab.130,București Nord - București Est - Oltenița Port
+1934-01267,M. 922,P,auto pers,,cfr:81846,Oltenița,16:11,osm:n255388736,București Obor,17:40,0,89,63.0,42.5,13,206/tab.130,București Nord - București Est - Oltenița Port
+1934-01268,950,P,pers,,cfr:81846,Oltenița,18:18,cfr:10017,București Nord Gr.A,20:13,0,115,77.0,40.2,16,206/tab.130,București Nord - București Est - Oltenița Port
+1934-01269,935,P,pers,,cfr:10017,București Nord Gr.A,07:25,cfr:14049,Giurgiu,09:38,0,133,74.0,33.4,13,207/tab.131,București Nord - București Sud - Giurgiu Port
+1934-01270,937,P,pers,,cfr:10017,București Nord Gr.A,13:40,cfr:14049,Giurgiu,15:46,0,126,74.0,35.2,13,207/tab.131,București Nord - București Sud - Giurgiu Port
+1934-01271,939,P,pers,,cfr:10017,București Nord Gr.A,18:30,cfr:14049,Giurgiu,20:35,0,125,74.0,35.5,13,207/tab.131,București Nord - București Sud - Giurgiu Port
+1934-01272,936,P,pers,,cfr:14049,Giurgiu,06:25,cfr:10017,București Nord Gr.A,08:35,0,130,74.0,34.2,13,207/tab.131,București Nord - București Sud - Giurgiu Port
+1934-01273,938,P,pers,,cfr:14049,Giurgiu,13:52,cfr:10017,București Nord Gr.A,16:05,0,133,74.0,33.4,13,207/tab.131,București Nord - București Sud - Giurgiu Port
+1934-01274,940,P,pers,,cfr:14049,Giurgiu,19:10,cfr:10017,București Nord Gr.A,21:25,0,135,74.0,32.9,13,207/tab.131,București Nord - București Sud - Giurgiu Port
+1934-01275,9113,P,mixt,,cfr:14049,Giurgiu,11:00,cfr:10287,Videle,13:45,0,165,64.9,23.6,9,207/tab.132,Giurgiu - Videle
+1934-01276,941,P,pers,,cfr:14049,Giurgiu,20:50,cfr:10287,Videle,22:30,0,100,64.9,39.0,9,207/tab.132,Giurgiu - Videle
+1934-01277,942,P,pers,,cfr:10287,Videle,04:40,cfr:14049,Giurgiu,06:10,0,90,66.1,44.0,9,207/tab.132,Giurgiu - Videle
+1934-01278,9114,P,mixt,,cfr:10287,Videle,16:10,cfr:14049,Giurgiu,18:50,0,160,66.1,24.8,9,207/tab.132,Giurgiu - Videle
+1934-01279,1007/1004,P,cursă,,cfr:12431,Titu,04:25,cfr:10017,București Nord Gr.A,07:05,0,160,67.2,25.2,15,208/tab.133 208/tab.133,București (Bm. Stație) - Titu - Mătăsaru - Pitești
+1934-01280,1001,P,cursă,,cfr:10017,București Nord Gr.A,08:20,cfr:12613,Pitești,11:32,0,192,109.5,34.2,20,208/tab.133,București (Bm. Stație) - Titu - Mătăsaru - Pitești
+1934-01281,1003/1008,P,cursă,,cfr:10017,București Nord Gr.A,16:35,cfr:12431,Titu,19:13,0,158,71.7,27.2,15,208/tab.133 208/tab.133,București (Bm. Stație) - Titu - Mătăsaru - Pitești
+1934-01282,1005/1010,P,cursă,,cfr:10017,București Nord Gr.A,20:10,cfr:12431,Titu,22:20,0,130,71.7,33.1,15,208/tab.133 208/tab.133,București (Bm. Stație) - Titu - Mătăsaru - Pitești
+1934-01283,1002,P,cursă,,cfr:12613,Pitești,14:52,cfr:10017,București Nord Gr.A,17:55,0,183,105.5,34.6,20,208/tab.133,București (Bm. Stație) - Titu - Mătăsaru - Pitești
+1934-01284,9001,P,cursă,,cfr:10017,București Nord Gr.A,16:50,cfr:12144,București Vest,17:14,0,24,9.6,24.1,6,208/tab.134,București Nord - București Sud
+1934-01285,9002,P,cursă,,cfr:12144,București Vest,17:20,cfr:10017,București Nord Gr.A,17:42,0,22,7.2,19.5,6,208/tab.134,București Nord - București Sud
+1934-01286,9024/9009,P,cursă,,cfr:30110,Chitila,11:40,cfr:17479,București Triaj hc.,11:49,0,9,5.6,37.3,3,209/tab.135,Chitila - București Triaj - Regie (haltă)
+1934-01287,9028/9013,P,cursă,,cfr:30110,Chitila,16:10,cfr:17479,București Triaj hc.,16:19,0,9,5.6,37.3,3,209/tab.135,Chitila - București Triaj - Regie (haltă)
+1934-01288,9008/9021,P,cursă,,cfr:17479,București Triaj hc.,10:04,cfr:30110,Chitila,10:13,0,9,5.6,37.3,3,209/tab.135,Chitila - București Triaj - Regie (haltă)
+1934-01289,9012/9025,P,cursă,,cfr:17479,București Triaj hc.,14:00,cfr:30110,Chitila,14:09,0,9,5.6,37.3,3,209/tab.135,Chitila - București Triaj - Regie (haltă)
+1934-01290,5001,P,cursă,,cfr:30251,Ploiești Triaj,08:35,cfr:50213,Mizil,09:48,0,73,37.5,30.8,8,209/tab.136,Ploiești Triaj - Mizil
+1934-01291,5003,P,cursă,,cfr:30251,Ploiești Triaj,19:35,cfr:50213,Mizil,20:48,0,73,37.5,30.8,8,209/tab.136,Ploiești Triaj - Mizil
+1934-01292,5002,P,cursă,,cfr:50213,Mizil,06:50,cfr:30251,Ploiești Triaj,08:00,0,70,39.3,33.7,8,209/tab.136,Ploiești Triaj - Mizil
+1934-01293,5004,P,cursă,,cfr:50213,Mizil,18:00,cfr:30251,Ploiești Triaj,19:10,0,70,39.3,33.7,8,209/tab.136,Ploiești Triaj - Mizil
+1934-01294,9039,P,cursă,,cfr:80830,Palas,12:58,cfr:80892,Constanța,13:10,0,12,4.8,23.9,2,209/tab.137,Palas Constanța-Scări-Constanța
+1934-01295,9040,P,cursă,,cfr:80892,Constanța,13:30,cfr:80830,Palas,13:43,0,13,4.0,18.7,3,209/tab.137,Palas Constanța-Scări-Constanța
+1934-01296,1,P,pers,,cfr:50017,Ploiești Sud,08:50,cfr:52156,Măneciu,10:50,0,120,49.8,24.9,13,210/tab.151,Ploiești Sud - Văleni - Măneciu
+1934-01297,3,P,pers,,cfr:50017,Ploiești Sud,14:40,cfr:52156,Măneciu,16:40,0,120,49.8,24.9,13,210/tab.151,Ploiești Sud - Văleni - Măneciu
+1934-01298,5,P,pers,,cfr:50017,Ploiești Sud,20:30,cfr:52156,Măneciu,22:27,0,117,49.8,25.5,13,210/tab.151,Ploiești Sud - Văleni - Măneciu
+1934-01299,51,P,mixt,,cfr:51932,Ploiești Nord,05:50,cfr:52156,Măneciu,08:50,0,180,45.8,15.3,12,210/tab.151,Ploiești Sud - Văleni - Măneciu
+1934-01300,2,P,pers,,cfr:52156,Măneciu,05:15,cfr:50017,Ploiești Sud,07:20,0,125,51.0,24.5,13,210/tab.151,Ploiești Sud - Văleni - Măneciu
+1934-01301,4,P,pers,,cfr:52156,Măneciu,11:10,cfr:50017,Ploiești Sud,13:10,0,120,51.0,25.5,13,210/tab.151,Ploiești Sud - Văleni - Măneciu
+1934-01302,6,P,pers,,cfr:52156,Măneciu,17:30,cfr:50017,Ploiești Sud,19:30,0,120,51.0,25.5,13,210/tab.151,Ploiești Sud - Văleni - Măneciu
+1934-01303,52,P,mixt,,cfr:52156,Măneciu,18:30,cfr:51932,Ploiești Nord,21:30,0,180,44.0,14.7,12,210/tab.151,Ploiești Sud - Văleni - Măneciu
+1934-01304,1,P,mixt,,cfr:50342,Buzău,06:15,cfr:52546,Nehoiașu,09:48,0,213,75.4,21.2,19,212/tab.155,Buzău - Nehoiașu
+1934-01305,3,P,mixt,,cfr:50342,Buzău,16:00,cfr:52546,Nehoiașu,19:38,0,218,75.4,20.7,19,212/tab.155,Buzău - Nehoiașu
+1934-01306,4,P,mixt,,cfr:52546,Nehoiașu,04:30,cfr:50342,Buzău,07:43,0,193,73.8,22.9,19,212/tab.155,Buzău - Nehoiașu
+1934-01307,2,P,mixt,,cfr:52546,Nehoiașu,16:05,cfr:50342,Buzău,19:17,0,192,73.8,23.1,19,212/tab.155,Buzău - Nehoiașu
+1934-01308,B.P.,R,Express,,cfr:10017,București Nord Gr.A,17:40,tl:6994,Salzburg,19:35,1,1555,1503.3,58.0,16,215/tab.,București-Paris-Express-Orient-Express. București N. - Budapest ny. p. u. - Wien West - München - Strasbourg - Paris
+1934-01309,P.B.,R,Express,,osm:n4253452673,Cegléd,23:13,tl:7116,Kehl,03:20,2,1687,2696.8,95.9,16,215/tab.,București-Paris-Express-Orient-Express. București N. - Budapest ny. p. u. - Wien West - München - Strasbourg - Paris
+1934-01310,Rapide Simplon 1,R,rap,,cfr:10017,București Nord Gr.A,08:00,tl:19095,Zidani Most,06:33,1,1353,1214.6,53.9,13,216/tab.,Rapide Simplon București-N.-Timișoara-Zagreb-Trieste-Venezia-Milano-Lausanne-Paris
+1934-01311,Rapide Simplon 2,R,rap,,tl:66429,Rakek,22:54,cfr:12613,Pitești,23:25,1,1471,1168.8,47.7,12,216/tab.,Rapide Simplon București-N.-Timișoara-Zagreb-Trieste-Venezia-Milano-Lausanne-Paris
+1934-01312,3,R,rapide,,cfr:10017,București Nord Gr.A,13:50,tl:6994,Salzburg,16:40,1,1610,1503.3,56.0,16,217/tab.,Rapide „Ardeal“ (Arlberg Orient Express) București N.-Budapest k.p.u.-Wien-Innsbruck-Zürich-Bâle-Paris Est
+1934-01313,4,R,rapide,,tl:17491,Feldkirch,07:06,cfr:10017,București Nord Gr.A,18:35,0,689,1828.5,159.2,14,217/tab.,Rapide „Ardeal“ (Arlberg Orient Express) București N.-Budapest k.p.u.-Wien-Innsbruck-Zürich-Bâle-Paris Est
+1934-01314,5,R,Rapide,,cfr:10017,București Nord Gr.A,09:00,tl:32440,Przeworsk,01:39,1,999,1502.8,90.3,13,221/tab.201,București N.-Cernăuți-Warszawa
+1934-01315,53,A,Accéléré,,cfr:10017,București Nord Gr.A,20:15,tl:32440,Przeworsk,16:49,1,1234,1019.4,49.6,13,221/tab.201,București N.-Cernăuți-Warszawa
+1934-01316,522/52,A,Accéléré,,tl:28560,Lublin,02:29,cfr:10017,București Nord Gr.A,06:45,1,1696,1129.8,40.0,13,221/tab.201,București N.-Cernăuți-Warszawa
+1934-01317,6,R,Rapide,,tl:28560,Lublin,18:23,cfr:10017,București Nord Gr.A,17:00,1,1357,1129.8,50.0,13,221/tab.201,București N.-Cernăuți-Warszawa
+1934-01318,,R,Exp. B. P.,,cfr:10017,București Nord Gr.A,17:40,tl:7721,Wiesbaden,02:34,2,1974,1934.2,58.8,9,222/tab.202,București N.-Budapest-Wien-Passau-Köln-Ostende
+1934-01319,21,R,Rapide,,cfr:10017,București Nord Gr.A,18:45,tl:17561,Wien Westbahnhof,22:55,1,1690,1154.0,41.0,7,222/tab.202,București N.-Budapest-Wien-Passau-Köln-Ostende
+1934-01320,23,A,Accéléré,,cfr:10017,București Nord Gr.A,23:35,tl:7561,Köln Hbf,04:24,2,1729,2105.5,73.1,10,222/tab.202 223/tab.202,București N.-Budapest-Wien-Passau-Köln-Ostende
+1934-01321,24,A,Accéléré,,tl:7561,Köln Hbf,02:55,cfr:10017,București Nord Gr.A,07:00,1,1685,2754.1,98.1,8,222/tab.202,București N.-Budapest-Wien-Passau-Köln-Ostende
+1934-01322,22,R,Rapide,,tl:7561,Köln Hbf,12:05,cfr:10017,București Nord Gr.A,12:00,1,1435,2774.5,116.0,7,222/tab.202,București N.-Budapest-Wien-Passau-Köln-Ostende
+1934-01323,,R,Exp. P. B.,,tl:7561,Köln Hbf,01:39,cfr:10017,București Nord Gr.A,14:55,1,2236,2080.6,55.8,9,222/tab.202,București N.-Budapest-Wien-Passau-Köln-Ostende
+1934-01324,3,R,Rapide,,cfr:10017,București Nord Gr.A,13:50,tl:7519,Dresden Hbf,20:40,1,1850,1557.2,50.5,11,223/tab.203 224/tab.203,București N.- Budapest-Bratislava-Praha-Berlin
+1934-01325,23,A,Accéléré,,cfr:10017,București Nord Gr.A,23:35,cfr:21834,Arad,15:01,1,926,613.8,39.8,8,223/tab.203,București N.- Budapest-Bratislava-Praha-Berlin
+1934-01326,24,A,Accéléré,,tl:7519,Dresden Hbf,16:34,cfr:10017,București Nord Gr.A,07:00,1,866,2276.9,157.8,8,223/tab.203,București N.- Budapest-Bratislava-Praha-Berlin
+1934-01327,4,R,Rapide,,tl:7519,Dresden Hbf,10:36,cfr:10017,București Nord Gr.A,18:35,0,479,1520.0,190.4,7,223/tab.203,București N.- Budapest-Bratislava-Praha-Berlin
+1934-01328,71/55,A,Accéléré,,cfr:10017,București Nord Gr.A,13:25,tl:28106,Přerov,16:44,1,1639,1480.6,54.2,13,224/tab.204 225/tab.204,București N. - Cernăuți - Lwów - Kraków - Bohumin - Prerov - Wien
+1934-01329,53,A,Accél.,,cfr:10017,București Nord Gr.A,20:15,tl:28106,Přerov,02:51,2,1836,1480.6,48.4,13,224/tab.204 225/tab.204,București N. - Cernăuți - Lwów - Kraków - Bohumin - Prerov - Wien
+1934-01330,54,A,Accélére,,tl:22628,Břeclav,01:25,cfr:10017,București Nord Gr.A,09:15,1,1910,1550.4,48.7,13,225/tab.204 224/tab.204,
+1934-01331,6,R,Rapide,,tl:22628,Břeclav,12:09,cfr:10017,București Nord Gr.A,17:00,1,1731,1550.4,53.7,13,225/tab.204 224/tab.204,
+1934-01332,5,R,Rapide,,cfr:10017,București Nord Gr.A,09:00,cfr:51358,Pașcani,15:28,0,388,739.7,114.4,9,225/tab.205,București N.-Lwów-Breslau-Berlin-Ostende
+1934-01333,71/55,A,Accéléré,,cfr:10017,București Nord Gr.A,13:25,cfr:51358,Pașcani,20:43,0,438,460.1,63.0,9,225/tab.205,București N.-Lwów-Breslau-Berlin-Ostende
+1934-01334,53,A,Accéléré,,cfr:10017,București Nord Gr.A,20:15,cfr:51358,Pașcani,03:47,1,452,739.7,98.2,9,225/tab.205,București N.-Lwów-Breslau-Berlin-Ostende
+1934-01335,54,A,Accéléré,,cfr:51358,Pașcani,02:24,cfr:10017,București Nord Gr.A,09:15,0,411,460.1,67.2,9,225/tab.205,București N.-Lwów-Breslau-Berlin-Ostende
+1934-01336,6,R,Rapide,,cfr:51358,Pașcani,10:28,cfr:10017,București Nord Gr.A,17:00,0,392,460.1,70.4,9,225/tab.205,București N.-Lwów-Breslau-Berlin-Ostende
+1934-01337,5,R,Rapide,,cfr:51358,Pașcani,15:35,tl:29325,Kraków,05:45,1,850,759.3,53.6,3,226/tab.205,
+1934-01338,71/55,A,Accéléré,,cfr:51358,Pașcani,20:50,est:liege,Liège,07:33,2,2083,1702.8,49.0,5,226/tab.205,
+1934-01339,53,A,Accél.,,cfr:51358,Pașcani,03:54,est:liege,Liège,18:02,0,848,1702.8,120.5,5,226/tab.205,
+1934-01340,54,A,Accéléré,,tl:6698,Aachen,16:02,cfr:51358,Pașcani,02:17,1,615,1979.9,193.2,3,226/tab.205,
+1934-01341,6,R,Rapide,,tl:6698,Aachen,00:49,cfr:51358,Pașcani,10:21,1,2012,1989.7,59.3,4,226/tab.205,
+1934-01342,41,A,Accéléré,,cfr:10017,București Nord Gr.A,20:55,tl:18578,Kolín,06:51,2,2036,1606.2,47.3,21,227/tab.206,București N.-Oradea-Halmei-Kosice-Bohumin-Praha.
+1934-01343,42,A,Accéléré,,tl:28207,Česka Třebová,23:33,cfr:10017,București Nord Gr.A,08:50,2,1997,1495.1,44.9,20,227/tab.206,București N.-Oradea-Halmei-Kosice-Bohumin-Praha.
+1934-01344,23,A,Accéléré,,cfr:10017,București Nord Gr.A,23:35,cfr:09461,Lokoshaza,16:07,1,992,649.6,39.3,13,228/tab.207 70/tab.29,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01345,41/449,R,Trenul,,cfr:32015,Cluj Napoca,08:32,cfr:32742,Episcopia Bihor,15:49,0,437,168.6,23.1,5,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01346,21,R,Rapide Dacia,,cfr:10017,București Nord Gr.A,18:45,cfr:21834,Arad,07:09,1,744,607.9,49.0,8,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01347,B. P.,R,Buc. Paris Express,,cfr:10017,București Nord Gr.A,17:40,cfr:21834,Arad,04:50,1,670,607.9,54.4,8,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01348,,R,Tr. de luxe,,tl:23605,Hegyeshalom,10:26,tl:23606,Wien Westbahnhof (Schleife Süd),12:20,0,114,84.7,44.6,2,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01349,3,R,Rapide-Ardeal,,cfr:10017,București Nord Gr.A,13:50,cfr:09422,Biharkeresztes,02:33,1,763,652.8,51.3,16,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01350,,R,Tr. de luxe,,tl:10464,Innsbruck Hbf,10:00,tl:17561,Wien Westbahnhof,18:01,0,481,479.3,59.8,2,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01351,4,R,Rapide-Ardeal,,cfr:09422,Biharkeresztes,04:35,cfr:10017,București Nord Gr.A,18:35,0,840,652.8,46.6,16,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01352,P. B.,R,Paris Buc. Express,,cfr:21834,Arad,03:48,cfr:10017,București Nord Gr.A,14:55,0,667,607.9,54.7,8,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01353,22,R,Rapide Dacia,,cfr:21834,Arad,23:37,cfr:10017,București Nord Gr.A,12:00,1,743,607.9,49.1,8,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01354,24,A,Accéléré,,cfr:21834,Arad,15:38,cfr:10017,București Nord Gr.A,07:00,1,922,615.1,40.0,11,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01355,440/322,R,Trenul,,cfr:09422,Biharkeresztes,12:32,cfr:32015,Cluj Napoca,19:36,0,424,184.0,26.0,6,228/tab.207,București N.-Budapest-Wien-Zürich - (Paris)-Boulogne
+1934-01356,3,R,Rapide Ardeal,,cfr:10017,București Nord Gr.A,13:50,cfr:32742,Episcopia Bihor,01:58,1,728,637.4,52.5,12,229/tab.208,București N.-Budapest-Wien-München-Strasbourg-Paris (London)
+1934-01357,B.P.,R,Buc.-Paris Expr.,,cfr:10017,București Nord Gr.A,17:40,cfr:21834,Arad,04:45,1,665,607.9,54.9,7,229/tab.208,București N.-Budapest-Wien-München-Strasbourg-Paris (London)
+1934-01358,21,R,Rapide Dacia,,cfr:10017,București Nord Gr.A,18:45,cfr:21834,Arad,06:54,1,729,607.9,50.0,7,229/tab.208,București N.-Budapest-Wien-München-Strasbourg-Paris (London)
+1934-01359,23,A,Accéléré,,cfr:10017,București Nord Gr.A,23:35,cfr:21834,Arad,15:01,1,926,615.1,39.9,11,229/tab.208 230/tab.208,București N.-Budapest-Wien-München-Strasbourg-Paris (London)
+1934-01360,24,A,Accéléré,,cfr:21834,Arad,16:41,cfr:10017,București Nord Gr.A,07:00,1,859,615.1,43.0,10,229/tab.208,București N.-Budapest-Wien-München-Strasbourg-Paris (London)
+1934-01361,P.B.,R,Paris-Buc. Expr.,,cfr:21834,Arad,03:53,cfr:10017,București Nord Gr.A,14:55,0,662,607.9,55.1,7,229/tab.208,București N.-Budapest-Wien-München-Strasbourg-Paris (London)
+1934-01362,4,R,Rapide Ardeal,,cfr:32742,Episcopia Bihor,06:10,cfr:10017,București Nord Gr.A,18:35,0,745,637.4,51.3,12,229/tab.208,București N.-Budapest-Wien-München-Strasbourg-Paris (London)
+1934-01363,3,R,Rapide Ardeal,,tl:23605,Hegyeshalom,10:26,tl:7665,Karlsruhe,04:10,1,1064,822.3,46.4,8,230/tab.208,
+1934-01364,B. P.,R,Buc.-Paris Express,,cfr:21834,Arad,04:50,tl:7665,Karlsruhe,02:30,1,1300,1275.1,58.9,3,230/tab.208,
+1934-01365,21,R,Rapide Dacia,,cfr:21834,Arad,07:09,tl:7665,Karlsruhe,12:10,1,1741,1284.7,44.3,3,230/tab.208,
+1934-01366,24,A,Accéléré,,tl:7665,Karlsruhe,07:54,cfr:21834,Arad,15:38,0,464,1270.6,164.3,3,230/tab.208,
+1934-01367,22,R,Rapide Dacia,,tl:7665,Karlsruhe,16:49,cfr:21834,Arad,23:37,0,408,1270.6,186.8,3,230/tab.208,
+1934-01368,P. B.,R,Paris-Buc. Express,,tl:7665,Karlsruhe,04:22,tl:7665,Karlsruhe,04:30,0,8,0.0,0.0,2,230/tab.208,
+1934-01369,4,R,Rapide Ardeal,,tl:7665,Karlsruhe,02:11,tl:23605,Hegyeshalom,19:03,0,1012,819.5,48.6,3,230/tab.208,
+1934-01370,1,R,Rapide Simplon,,cfr:10017,București Nord Gr.A,08:00,tl:19094,Ljubljana,07:45,1,1425,1255.1,52.8,10,231/tab.209,București N.-Timișoara-Trieste-Venezia-Milano-Paris
+1934-01371,11,A,Accéléré,,cfr:10017,București Nord Gr.A,13:10,tl:32557,Subotica,07:36,1,1106,763.8,41.4,10,231/tab.209,București N.-Timișoara-Trieste-Venezia-Milano-Paris
+1934-01372,15,A,Accéléré,,cfr:10017,București Nord Gr.A,19:20,tl:32557,Subotica,13:45,1,1105,763.8,41.5,10,231/tab.209,București N.-Timișoara-Trieste-Venezia-Milano-Paris
+1934-01373,2,R,Rapide Simplon,,tl:66429,Rakek,18:09,cfr:10017,București Nord Gr.A,23:25,0,316,1213.0,230.3,4,231/tab.209,București N.-Timișoara-Trieste-Venezia-Milano-Paris
+1934-01374,12,A,Accéléré,,tl:19094,Ljubljana,09:00,cfr:10017,București Nord Gr.A,19:00,0,600,1248.9,124.9,6,231/tab.209,București N.-Timișoara-Trieste-Venezia-Milano-Paris
+1934-01375,16,A,Accéléré,,tl:66429,Rakek,03:20,cfr:10017,București Nord Gr.A,10:00,1,1840,1272.5,41.5,10,231/tab.209,București N.-Timișoara-Trieste-Venezia-Milano-Paris
+1934-01376,935,P,Voyag.,,cfr:10017,București Nord Gr.A,07:25,osm:n331849033,Sofia,21:50,0,865,677.2,47.0,4,232/tab.210,București N. Giurgiu-Roussé-Sofia
+1934-01377,339,P,Voyag.,,cfr:10017,București Nord Gr.A,18:30,osm:n331849033,Sofia,08:35,1,845,677.2,48.1,4,232/tab.210,București N. Giurgiu-Roussé-Sofia
+1934-01378,940,P,Voyag.,,osm:n331849033,Sofia,08:00,cfr:10017,București Nord Gr.A,21:25,0,805,677.2,50.5,4,232/tab.210,București N. Giurgiu-Roussé-Sofia
+1934-01379,905/907,P,Voyag.,,cfr:10017,București Nord Gr.A,00:05,cfr:12417,Boteni h.,12:48,0,763,355.5,28.0,12,232/tab.211 197/tab.123,București N. Medjidia-Bazargic-Oborichté-Sofia
+1934-01380,906/908,P,Voyag.,,cfr:80684,Medgidia,23:42,cfr:10017,București Nord Gr.A,06:05,1,383,224.1,35.1,4,232/tab.211,București N. Medjidia-Bazargic-Oborichté-Sofia
+1934-01381,,A,NFR,,loc:13151,Măcin,06:30,cfr:71059,Galați,15:55,0,565,116.0,12.3,8,248/tab.301,
+1934-01382,,A,NFR,,cfr:70706,Brăila,09:00,cfr:71059,Galați,10:15,0,75,24.9,19.9,2,248/tab.301,
+1934-01383,,R,NFR,,cfr:70706,Brăila,11:30,est:chilia_noua,Chilia Nouă,07:45,1,1215,160.9,7.9,5,248/tab.301,
+1934-01384,,A,NFR,,cfr:70706,Brăila,12:30,loc:13148,Isaccea,23:50,0,680,76.7,6.8,5,248/tab.301,
+1934-01385,,R,NFR,,cfr:81846,Oltenița,06:45,cfr:71059,Galați,19:30,1,2205,649.6,17.7,14,248/tab.301,
+1934-01386,,A,NFR,,cfr:14049,Giurgiu,13:30,cfr:71059,Galați,08:15,1,1125,381.7,20.4,15,248/tab.301,
+1934-01387,,R,NFR,,cfr:81846,Oltenița,17:50,loc:13184,Chilia Veche,17:40,1,1430,369.5,15.5,8,248/tab.301,
+1934-01388,,A,NFR,,loc:13184,Chilia Veche,05:15,cfr:70706,Brăila,19:35,0,860,176.6,12.3,9,248/tab.301,
+1934-01389,,R,NFR,,cfr:71059,Galați,06:00,cfr:14049,Giurgiu,09:50,1,1670,371.3,13.3,9,248/tab.301,
+1934-01390,,R,NFR,,loc:13164,Periprava,11:50,cfr:82204,Călărași Sud,10:45,1,1375,364.8,15.9,9,248/tab.301,
+1934-01391,,R,NFR,,cfr:71059,Galați,07:30,cfr:81846,Oltenița,19:45,0,735,422.1,34.5,9,248/tab.301,
+1934-01392,,A,NFR,,cfr:71059,Galați,16:40,loc:13151,Măcin,21:05,0,265,43.6,9.9,4,248/tab.301,
+1934-01393,,A,NFR,,cfr:71059,Galați,18:30,cfr:70706,Brăila,19:30,0,60,24.9,24.9,2,248/tab.301,
