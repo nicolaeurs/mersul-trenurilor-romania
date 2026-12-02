@@ -72,7 +72,7 @@ Corecturile sunt binevenite, ca issue sau pull request.
 - **Orarele** (`<an>/trenuri.csv`, `<an>/opriri.csv`, `<an>/citire_bruta.csv`) și `gari/nume_gari.csv`: [Creative Commons Atribuire 4.0 Internațional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ro). Textul licenței e în `LICENSE`.
 - **Coordonatele gărilor** (`gari/gari.csv`): [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), pentru că o parte vin din OpenStreetMap și din trainline-eu/stations, care sunt sub ODbL. Textul licenței e în `gari/LICENSE-ODbL.txt`.
 
-**Cum se citează:** Nicolae Urs, *Mersul trenurilor din România, 1914–2026*, România Interactivă, 2026, <https://github.com/…>.
+**Cum se citează:** Nicolae Urs, *Mersul trenurilor din România, 1914–2026*, România Interactivă, 2026, <https://github.com/nicolaeurs/mersul-trenurilor-romania>.
 
 ## Surse
 

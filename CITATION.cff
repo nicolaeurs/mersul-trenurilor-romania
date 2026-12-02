@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Dacă folosiți aceste date, citați-le astfel. / If you use these data, please cite them as below."
+type: dataset
+title: "Mersul trenurilor din România, 1914–2026"
+authors:
+  - family-names: Urs
+    given-names: Nicolae
+    affiliation: "Facultatea de Științe Politice, Administrative și ale Comunicării, Universitatea Babeș-Bolyai"
+version: "1.0"
+date-released: 2026-12-02
+license: CC-BY-4.0
+repository-code: "https://github.com/nicolaeurs/mersul-trenurilor-romania"
+url: "https://nicolaeurs.ro/trenul/"
+abstract: "Orarele trenurilor de călători din România în nouă ani (1914, 1934, 1954, 1974, 1994, 2003, 2014, 2024, 2026), cu opririle, orele, distanța și rangul fiecărui tren, și gările unificate între ani, cu coordonate. 1914–2003 citite automat din cărțile scanate ale mersului trenurilor; 2014–2026 din datele deschise de pe data.gov.ro. Coordonatele gărilor (gari/gari.csv) sunt sub licența ODbL 1.0."
+keywords:
+  - România
+  - mersul trenurilor
+  - căi ferate
+  - railway timetables
+  - historical data
+  - open data
